@@ -10,7 +10,9 @@ import { AssistantBubble, Landing, SignIn, ThemeToggle, useTheme } from "./compo
 import { NotificationBell } from "./components/Notifications";
 
 // Pages hidden from the menu in presentation mode open the overview instead, even by typing their address.
-const PRESENT_HIDDEN = new Set(["build-status", "admin-integrations", "data"]);
+// Not-built screens are listed too, so they stay hidden even where the server cannot read docs/feature_status.csv.
+const PRESENT_HIDDEN = new Set(["build-status", "admin-integrations", "data",
+  "verify-queue", "uc1b-pdf-import", "handoff", "uc2-hvac", "uc3-rules", "uc3-ratios", "admin-users"]);
 
 function currentRoute() {
   const r = window.location.hash.replace(/^#/, "") || "overview";
