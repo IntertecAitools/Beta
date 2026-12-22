@@ -1,0 +1,13 @@
+rule_id,group,metric,op,value,note
+AP-01,1,total_value_aed,<,100000,
+AP-01,1,margin_pct,>=,0.12,Margin floor (to confirm with Beta)
+AP-02,1,total_value_aed,>=,100000,
+AP-02,1,total_value_aed,<,500000,
+AP-03,1,total_value_aed,>=,500000,
+AP-04,1,margin_pct,<,0.12,Floor to confirm with Beta
+AP-05,1,margin_pct,<,0.08,Floor to confirm with Beta
+AP-06,1,has_special_price,==,1,Any special price
+AP-06,2,max_customer_discount_pct,>,0.10,Customer discount above 10% on a line
+AP-07,1,payment_terms_over_standard_days,>,0,Payment terms longer than the customer's standard
+AP-07,2,over_credit_limit_aed,>,0,Order above the customer's credit limit
+AP-08,1,is_export,==,1,Customer outside UAE

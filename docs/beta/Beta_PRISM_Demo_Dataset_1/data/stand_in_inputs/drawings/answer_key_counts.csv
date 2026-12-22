@@ -1,0 +1,26 @@
+drawing_no,level,symbol,description,in_legend,block_inserts_on_plan,duplicate_inserts,true_count,expected_flag
+SH-EL-LT-L07,LEVEL 07,BL,LED bollard 700 mm,True,0,0,0,"In legend, not used on this level"
+SH-EL-LT-L07,LEVEL 07,DL,"LED downlight 12 W, 3000 K",True,88,1,87,1 stacked duplicate(s) to ignore
+SH-EL-LT-L07,LEVEL 07,DL-EM,LED downlight 12 W with 3 h emergency battery,True,10,0,10,
+SH-EL-LT-L07,LEVEL 07,DL-IP,"LED downlight 10 W, IP65 (wet areas)",False,13,0,13,Not in legend: count it and flag it
+SH-EL-LT-L07,LEVEL 07,EX,"Exit sign, LED, maintained, 3 h",True,4,0,4,
+SH-EL-LT-L07,LEVEL 07,KP,"KNX keypad, 4 buttons",True,3,0,3,
+SH-EL-LT-L07,LEVEL 07,LC,Lighting control module (KNX switch actuator),True,2,0,2,
+SH-EL-LT-L07,LEVEL 07,LCP,Lighting control panel,True,1,0,1,
+SH-EL-LT-L07,LEVEL 07,LP,"Linear LED profile 1200 mm, 18 W/m",True,14,0,14,
+SH-EL-LT-L07,LEVEL 07,MS,"Motion sensor, ceiling PIR 360 deg",True,13,3,10,3 stacked duplicate(s) to ignore
+SH-EL-LT-L07,LEVEL 07,PD,"KNX presence detector 360 deg, 8 m",True,5,0,5,
+SH-EL-LT-L07,LEVEL 07,SW1,"Light switch, 1 gang",True,29,0,29,
+SH-EL-LT-L07,LEVEL 07,SW2,"Light switch, 2 gang",True,10,0,10,
+SH-EL-LT-L07,LEVEL 07,WL,"LED wall light 8 W, IP54",True,10,0,10,
+SH-EL-LT-B01,BASEMENT 01,BT,"LED batten 1200 mm, 36 W, IP65",True,91,2,89,2 stacked duplicate(s) to ignore
+SH-EL-LT-B01,BASEMENT 01,BT-EM,LED batten 1200 mm with 3 h emergency,True,19,0,19,
+SH-EL-LT-B01,BASEMENT 01,DL,"LED downlight 12 W, 3000 K",True,1,0,1,
+SH-EL-LT-B01,BASEMENT 01,DL-EM,LED downlight 12 W with 3 h emergency battery,True,3,0,3,
+SH-EL-LT-B01,BASEMENT 01,EX,"Exit sign, LED, maintained, 3 h",True,5,0,5,
+SH-EL-LT-B01,BASEMENT 01,HB,"KNX high-bay presence detector, 10 m",True,23,1,22,1 stacked duplicate(s) to ignore
+SH-EL-LT-B01,BASEMENT 01,LC,Lighting control module (KNX switch actuator),True,3,0,3,
+SH-EL-LT-B01,BASEMENT 01,LCP,Lighting control panel,True,1,0,1,
+SH-EL-LT-B01,BASEMENT 01,MS,"Motion sensor, ceiling PIR 360 deg",True,3,0,3,
+SH-EL-LT-B01,BASEMENT 01,PD,"KNX presence detector 360 deg, 8 m",True,0,0,0,"In legend, not used on this level"
+SH-EL-LT-B01,BASEMENT 01,SW1,"Light switch, 1 gang",True,2,0,2,

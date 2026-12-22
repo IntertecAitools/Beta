@@ -1,0 +1,11 @@
+beta_model,family,pattern,duty,size_rule,status,note
+SLRB16,Linear grilles,"0 deg, 12 mm spacing",Supply,linear,"INT-08: Intertec interpretation, to confirm with Beta","SLRB read as SLR; the linear table lists SLR, SLG, RLR, RLG (0 deg, 12 mm spacing). Is '16' a blade spacing? Agreement with Beta's own specimen 3 values is shown on the acceptance panel."
+SLG16,Linear grilles,"0 deg, 12 mm spacing",Supply,linear,"INT-08: Intertec interpretation, to confirm with Beta","SLG is listed in the linear table. Is '16' a blade spacing? Agreement with specimen 3 is shown on the acceptance panel."
+SLRB12,Linear grilles,"0 deg, 12 mm spacing",Supply,linear,"INT-08: Intertec interpretation, to confirm with Beta",SLRB read as SLR.
+SLG12,Linear grilles,"0 deg, 12 mm spacing",Supply,linear,"INT-08: Intertec interpretation, to confirm with Beta",SLG is listed in the linear table.
+SAG,Grilles and registers,0 deg,Supply,grid,Listed in the performance data,"SAG is in 'SAR, SAG, RAR, RAG (one tested curve)'."
+SARB,Grilles and registers,0 deg,Supply,grid,"INT-08: Intertec interpretation, to confirm with Beta","SARB read as SAR, which is in 'SAR, SAG, RAR, RAG (one tested curve)'."
+SADB,,,,none,No data,performance_families.csv: SADB and RAD tables are still needed from Beta (the 4WSAD table is not used for SADB).
+RAD,,,,none,No data,performance_families.csv: SADB and RAD tables are still needed from Beta; no return sheet (FR-1B-03).
+SLD45,,,,none,No data,performance_families.csv: linear slot diffusers have no performance table yet (specimen results only).
+RLD45,,,,none,No data,performance_families.csv: linear slot diffusers have no performance table yet (specimen results only).

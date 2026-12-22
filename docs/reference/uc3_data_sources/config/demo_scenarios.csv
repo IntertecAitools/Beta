@@ -1,0 +1,10 @@
+scenario_id,name,customer_id,project_id,salesrep_id,margin_pct,supplier_discount_pct,tc_allowance_aed,payment_terms_days,expected_route,seed_status,seed_date,story
+S1,Beta sample (acceptance test),C0001,SP-01,,0.15,0.50,40000,,GM Sales,Approved,2026-11-10,Beta's real costing sheet: 7 lighting-control items. Grand total must be 348423.53. Value 100k-500k so GM Sales approves.
+S2,Small lighting job,C0006,PR0001,,0.15,0.50,5000,,Sales manager,Approved,2026-11-12,Same items at smaller quantities. Below AED 100000 with a healthy margin so the Sales manager can approve alone.
+S3,Large tower (two blocks),C0001,SP-01,,0.15,0.50,40000,,Managing Director,Pending approval,2026-12-02,Double the sample quantities. AED 500000 or more goes to the Managing Director.
+S4,Small job at low margin,C0006,PR0001,,0.10,0.50,5000,,GM Sales,,,The small job priced at 10% margin. Still below 100k but under the 12% floor so it escalates to GM Sales.
+S5,Export customer (Nigeria),C0002,PR0002,,0.15,0.50,40000,,Export sales manager > GM Sales,Pending approval,2026-12-04,Sample quantities for a customer outside the UAE. Export sales manager signs first then the value-band approver.
+S6,Special price on push buttons,C0006,PR0001,,0.15,0.50,5000,,GM Sales,Approved,2026-11-20,Small job but the push buttons get a special unit price of 240. Any special price needs GM Sales even when the margin stays healthy.
+S7,HVAC air outlets (Beta-made),C0007,PR0005,,0.15,0.50,0,,Sales manager,Approved,2026-11-25,Beta-manufactured grilles and registers. No supplier price so the cost is the standard cost. Scope becomes HVAC air outlets.
+S8,Order above credit limit,C0006,PR0001,,0.15,0.50,40000,,Finance manager > GM Sales,Approved,2026-11-27,Sample quantities for a customer with a 250000 credit limit. Finance manager signs before GM Sales.
+S9,Discount that eats the margin,C0006,PR0001,,0.15,0.50,5000,,Managing Director,,,Small job with a 12% customer discount on the detectors. Overall margin falls to about 6% (below 8%) so it goes to the Managing Director.

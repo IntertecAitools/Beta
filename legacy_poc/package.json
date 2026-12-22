@@ -1,0 +1,19 @@
+{
+  "name": "beta-industrial-poc",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w frontend && npm run build -w backend",
+    "test": "npm test -w backend",
+    "start": "npm start -w backend",
+    "test:all": "npm test && python -m unittest discover -s drawing-engine/tests -v"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

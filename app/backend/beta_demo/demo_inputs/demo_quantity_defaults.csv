@@ -1,0 +1,6 @@
+item_code,quantity,label,note
+LC-BRT-TMP,2,"Demo default, source unverified","Quantity given by the product owner from the earlier demo (decision Q1); not yet confirmed as Beta's BOQ. Mapping light_sensor = LC-BRT-TMP to confirm with Beta (Q5)."
+LC-PB4G,55,"Demo default, source unverified","Quantity given by the product owner from the earlier demo (decision Q1); not proof of Beta's ratios."
+LC-FR1G,55,"Demo default, source unverified","Quantity given by the product owner from the earlier demo (decision Q1); not proof of Beta's ratios."
+LC-LCP-IP65,52,"Demo default, source unverified","Quantity given by the product owner from the earlier demo (decision Q1); not proof of Beta's ratios."
+LC-CBL-C1219,58,"Demo default, source unverified","Quantity given by the product owner from the earlier demo (decision Q1); not proof of Beta's ratios."

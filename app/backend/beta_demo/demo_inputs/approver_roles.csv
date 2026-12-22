@@ -1,0 +1,6 @@
+approver,rank,step,note
+Sales manager,1,band,Value-band approvers: the highest rank that fires decides
+GM Sales,2,band,
+Managing Director,3,band,
+Export sales manager,,first,Signs before the band approver (AP-08)
+Finance manager,,additional,Separate finance sign-off before the band approver (AP-07) - assumption

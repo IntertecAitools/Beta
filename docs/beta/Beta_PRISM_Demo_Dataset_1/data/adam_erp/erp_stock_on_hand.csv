@@ -1,0 +1,239 @@
+item_code,warehouse_id,warehouse_name,qty_on_hand,qty_reserved,reorder_level,avg_monthly_usage,last_receipt_date,snapshot_date,is_synthetic
+GR-SAR-150X150,WH-RAK,Ras Al Khor factory store,16,4,8,8.6,2026-08-20,2026-11-30,True
+GR-SAR-150X150,WH-AQZ,Al Quoz plant store,13,4,5,5.7,2026-11-13,2026-11-30,True
+GR-SAR-200X150,WH-RAK,Ras Al Khor factory store,13,2,10,10.5,2026-08-24,2026-11-30,True
+GR-SAR-200X150,WH-AQZ,Al Quoz plant store,7,1,7,7.0,2026-09-12,2026-11-30,True
+GR-SAR-300X150,WH-RAK,Ras Al Khor factory store,0,0,0,0.5,2026-09-20,2026-11-30,True
+GR-SAR-300X150,WH-AQZ,Al Quoz plant store,0,0,0,0.3,2026-11-22,2026-11-30,True
+GR-SAR-300X200,WH-RAK,Ras Al Khor factory store,40,3,4,4.5,2026-09-15,2026-11-30,True
+GR-SAR-300X200,WH-AQZ,Al Quoz plant store,6,0,3,3.0,2026-10-04,2026-11-30,True
+GR-SAR-400X200,WH-RAK,Ras Al Khor factory store,2,0,2,2.4,2026-09-30,2026-11-30,True
+GR-SAR-400X200,WH-AQZ,Al Quoz plant store,3,0,1,1.6,2026-11-06,2026-11-30,True
+GR-SAR-450X150,WH-RAK,Ras Al Khor factory store,39,11,7,7.8,2026-08-09,2026-11-30,True
+GR-SAR-450X150,WH-AQZ,Al Quoz plant store,4,0,5,5.2,2026-08-03,2026-11-30,True
+GR-SAR-600X200,WH-RAK,Ras Al Khor factory store,4,0,4,4.6,2026-09-15,2026-11-30,True
+GR-SAR-600X200,WH-AQZ,Al Quoz plant store,3,1,3,3.1,2026-09-15,2026-11-30,True
+GR-SAR-600X300,WH-RAK,Ras Al Khor factory store,14,5,2,2.3,2026-09-03,2026-11-30,True
+GR-SAR-600X300,WH-AQZ,Al Quoz plant store,2,0,1,1.5,2026-10-04,2026-11-30,True
+GR-SAR-800X300,WH-RAK,Ras Al Khor factory store,15,5,3,3.9,2026-10-15,2026-11-30,True
+GR-SAR-800X300,WH-AQZ,Al Quoz plant store,1,0,2,2.6,2026-08-22,2026-11-30,True
+GR-SAR-1000X400,WH-RAK,Ras Al Khor factory store,30,4,7,7.8,2026-11-24,2026-11-30,True
+GR-SAR-1000X400,WH-AQZ,Al Quoz plant store,8,0,5,5.2,2026-11-09,2026-11-30,True
+GR-SAG-150X150,WH-RAK,Ras Al Khor factory store,19,7,3,3.5,2026-08-25,2026-11-30,True
+GR-SAG-150X150,WH-AQZ,Al Quoz plant store,9,2,2,2.3,2026-08-26,2026-11-30,True
+GR-SAG-200X150,WH-RAK,Ras Al Khor factory store,70,0,16,16.0,2026-11-22,2026-11-30,True
+GR-SAG-200X150,WH-AQZ,Al Quoz plant store,72,14,10,10.7,2026-11-08,2026-11-30,True
+GR-SAG-300X150,WH-RAK,Ras Al Khor factory store,13,2,8,8.5,2026-08-04,2026-11-30,True
+GR-SAG-300X150,WH-AQZ,Al Quoz plant store,30,1,5,5.7,2026-09-25,2026-11-30,True
+GR-SAG-300X200,WH-RAK,Ras Al Khor factory store,2,0,2,2.8,2026-08-28,2026-11-30,True
+GR-SAG-300X200,WH-AQZ,Al Quoz plant store,3,0,1,1.9,2026-11-21,2026-11-30,True
+GR-SAG-400X200,WH-RAK,Ras Al Khor factory store,13,1,22,22.2,2026-11-06,2026-11-30,True
+GR-SAG-400X200,WH-AQZ,Al Quoz plant store,25,8,14,14.8,2026-09-01,2026-11-30,True
+GR-SAG-450X150,WH-RAK,Ras Al Khor factory store,29,7,20,20.4,2026-10-25,2026-11-30,True
+GR-SAG-450X150,WH-AQZ,Al Quoz plant store,15,0,13,13.6,2026-11-11,2026-11-30,True
+GR-SAG-600X200,WH-RAK,Ras Al Khor factory store,39,12,23,23.0,2026-11-20,2026-11-30,True
+GR-SAG-600X200,WH-AQZ,Al Quoz plant store,106,7,15,15.3,2026-11-21,2026-11-30,True
+GR-SAG-600X300,WH-RAK,Ras Al Khor factory store,12,2,6,6.7,2026-10-21,2026-11-30,True
+GR-SAG-600X300,WH-AQZ,Al Quoz plant store,4,1,4,4.5,2026-08-04,2026-11-30,True
+GR-SAG-800X300,WH-RAK,Ras Al Khor factory store,2,0,0,0.7,2026-09-07,2026-11-30,True
+GR-SAG-800X300,WH-AQZ,Al Quoz plant store,1,0,0,0.5,2026-09-09,2026-11-30,True
+GR-SAG-1000X400,WH-RAK,Ras Al Khor factory store,71,3,15,15.3,2026-09-29,2026-11-30,True
+GR-SAG-1000X400,WH-AQZ,Al Quoz plant store,52,18,10,10.2,2026-10-31,2026-11-30,True
+GR-RAR-150X150,WH-RAK,Ras Al Khor factory store,13,3,7,7.1,2026-09-18,2026-11-30,True
+GR-RAR-150X150,WH-AQZ,Al Quoz plant store,10,2,4,4.7,2026-08-17,2026-11-30,True
+GR-RAR-200X150,WH-RAK,Ras Al Khor factory store,8,1,4,4.9,2026-10-15,2026-11-30,True
+GR-RAR-200X150,WH-AQZ,Al Quoz plant store,7,0,3,3.3,2026-09-19,2026-11-30,True
+GR-RAR-300X150,WH-RAK,Ras Al Khor factory store,4,0,5,5.3,2026-11-16,2026-11-30,True
+GR-RAR-300X150,WH-AQZ,Al Quoz plant store,8,0,3,3.5,2026-10-21,2026-11-30,True
+GR-RAR-300X200,WH-RAK,Ras Al Khor factory store,25,1,6,6.4,2026-10-11,2026-11-30,True
+GR-RAR-300X200,WH-AQZ,Al Quoz plant store,38,8,4,4.3,2026-11-14,2026-11-30,True
+GR-RAR-400X200,WH-RAK,Ras Al Khor factory store,2,0,3,3.7,2026-08-01,2026-11-30,True
+GR-RAR-400X200,WH-AQZ,Al Quoz plant store,9,2,2,2.5,2026-09-15,2026-11-30,True
+GR-RAR-450X150,WH-RAK,Ras Al Khor factory store,16,4,9,9.1,2026-09-26,2026-11-30,True
+GR-RAR-450X150,WH-AQZ,Al Quoz plant store,27,1,6,6.1,2026-09-13,2026-11-30,True
+GR-RAR-600X200,WH-RAK,Ras Al Khor factory store,16,5,5,5.0,2026-10-16,2026-11-30,True
+GR-RAR-600X200,WH-AQZ,Al Quoz plant store,12,3,3,3.3,2026-11-20,2026-11-30,True
+GR-RAR-600X300,WH-RAK,Ras Al Khor factory store,4,0,1,1.4,2026-08-10,2026-11-30,True
+GR-RAR-600X300,WH-AQZ,Al Quoz plant store,2,0,0,0.9,2026-09-23,2026-11-30,True
+GR-RAR-800X300,WH-RAK,Ras Al Khor factory store,27,9,10,10.5,2026-11-12,2026-11-30,True
+GR-RAR-800X300,WH-AQZ,Al Quoz plant store,24,7,7,7.0,2026-08-23,2026-11-30,True
+GR-RAR-1000X400,WH-RAK,Ras Al Khor factory store,5,0,4,4.1,2026-09-15,2026-11-30,True
+GR-RAR-1000X400,WH-AQZ,Al Quoz plant store,2,0,2,2.7,2026-08-22,2026-11-30,True
+GR-RAG-150X150,WH-RAK,Ras Al Khor factory store,12,3,5,5.5,2026-09-08,2026-11-30,True
+GR-RAG-150X150,WH-AQZ,Al Quoz plant store,5,1,3,3.7,2026-09-06,2026-11-30,True
+GR-RAG-200X150,WH-RAK,Ras Al Khor factory store,2,0,2,2.5,2026-08-30,2026-11-30,True
+GR-RAG-200X150,WH-AQZ,Al Quoz plant store,9,1,1,1.7,2026-09-26,2026-11-30,True
+GR-RAG-300X150,WH-RAK,Ras Al Khor factory store,17,0,12,12.3,2026-09-04,2026-11-30,True
+GR-RAG-300X150,WH-AQZ,Al Quoz plant store,10,1,8,8.2,2026-11-14,2026-11-30,True
+GR-RAG-300X200,WH-RAK,Ras Al Khor factory store,8,0,6,6.1,2026-10-21,2026-11-30,True
+GR-RAG-300X200,WH-AQZ,Al Quoz plant store,18,0,4,4.0,2026-11-22,2026-11-30,True
+GR-RAG-400X200,WH-RAK,Ras Al Khor factory store,22,8,8,8.9,2026-08-04,2026-11-30,True
+GR-RAG-400X200,WH-AQZ,Al Quoz plant store,12,1,5,5.9,2026-08-06,2026-11-30,True
+GR-RAG-450X150,WH-RAK,Ras Al Khor factory store,15,0,12,12.8,2026-09-22,2026-11-30,True
+GR-RAG-450X150,WH-AQZ,Al Quoz plant store,9,1,8,8.5,2026-09-29,2026-11-30,True
+GR-RAG-600X200,WH-RAK,Ras Al Khor factory store,15,0,6,6.2,2026-11-12,2026-11-30,True
+GR-RAG-600X200,WH-AQZ,Al Quoz plant store,11,4,4,4.1,2026-09-09,2026-11-30,True
+GR-RAG-600X300,WH-RAK,Ras Al Khor factory store,3,0,3,3.4,2026-10-01,2026-11-30,True
+GR-RAG-600X300,WH-AQZ,Al Quoz plant store,3,0,2,2.3,2026-08-29,2026-11-30,True
+GR-RAG-800X300,WH-RAK,Ras Al Khor factory store,5,1,5,5.3,2026-09-26,2026-11-30,True
+GR-RAG-800X300,WH-AQZ,Al Quoz plant store,7,0,3,3.5,2026-08-21,2026-11-30,True
+GR-RAG-1000X400,WH-RAK,Ras Al Khor factory store,4,1,7,7.6,2026-11-07,2026-11-30,True
+GR-RAG-1000X400,WH-AQZ,Al Quoz plant store,45,1,5,5.1,2026-08-26,2026-11-30,True
+LG-SLRB12,WH-RAK,Ras Al Khor factory store,12,3,4,4.1,2026-10-31,2026-11-30,True
+LG-SLRB12,WH-AQZ,Al Quoz plant store,7,1,2,2.7,2026-09-22,2026-11-30,True
+LG-SLG12,WH-RAK,Ras Al Khor factory store,14,1,9,9.3,2026-10-31,2026-11-30,True
+LG-SLG12,WH-AQZ,Al Quoz plant store,48,6,6,6.2,2026-08-30,2026-11-30,True
+LG-SLRB16,WH-RAK,Ras Al Khor factory store,49,5,8,8.1,2026-09-16,2026-11-30,True
+LG-SLRB16,WH-AQZ,Al Quoz plant store,5,0,5,5.4,2026-11-16,2026-11-30,True
+LG-SLG16,WH-RAK,Ras Al Khor factory store,11,3,4,4.5,2026-10-12,2026-11-30,True
+LG-SLG16,WH-AQZ,Al Quoz plant store,2,0,3,3.0,2026-08-10,2026-11-30,True
+LS-SLD45-1S-1000,WH-RAK,Ras Al Khor factory store,0,0,1,1.7,2026-09-27,2026-11-30,True
+LS-SLD45-1S-1000,WH-AQZ,Al Quoz plant store,1,0,1,1.1,2026-08-09,2026-11-30,True
+LS-SLD45-1S-1500,WH-RAK,Ras Al Khor factory store,1,0,1,1.4,2026-10-21,2026-11-30,True
+LS-SLD45-1S-1500,WH-AQZ,Al Quoz plant store,2,0,0,0.9,2026-08-16,2026-11-30,True
+LS-SLD45-1S-2000,WH-RAK,Ras Al Khor factory store,13,0,7,7.3,2026-09-07,2026-11-30,True
+LS-SLD45-1S-2000,WH-AQZ,Al Quoz plant store,10,2,4,4.9,2026-10-27,2026-11-30,True
+LS-SLD45-2S-1000,WH-RAK,Ras Al Khor factory store,8,2,5,5.6,2026-11-16,2026-11-30,True
+LS-SLD45-2S-1000,WH-AQZ,Al Quoz plant store,11,2,3,3.7,2026-10-14,2026-11-30,True
+LS-SLD45-2S-1500,WH-RAK,Ras Al Khor factory store,2,0,2,2.7,2026-09-10,2026-11-30,True
+LS-SLD45-2S-1500,WH-AQZ,Al Quoz plant store,4,1,1,1.8,2026-08-30,2026-11-30,True
+LS-SLD45-2S-2000,WH-RAK,Ras Al Khor factory store,12,3,11,11.4,2026-11-23,2026-11-30,True
+LS-SLD45-2S-2000,WH-AQZ,Al Quoz plant store,48,17,7,7.6,2026-09-09,2026-11-30,True
+LS-SLD45-3S-1000,WH-RAK,Ras Al Khor factory store,22,6,6,6.9,2026-11-18,2026-11-30,True
+LS-SLD45-3S-1000,WH-AQZ,Al Quoz plant store,18,1,4,4.6,2026-09-09,2026-11-30,True
+LS-SLD45-3S-1500,WH-RAK,Ras Al Khor factory store,23,1,3,3.4,2026-10-16,2026-11-30,True
+LS-SLD45-3S-1500,WH-AQZ,Al Quoz plant store,6,0,2,2.3,2026-08-28,2026-11-30,True
+LS-SLD45-3S-2000,WH-RAK,Ras Al Khor factory store,31,2,5,5.7,2026-08-12,2026-11-30,True
+LS-SLD45-3S-2000,WH-AQZ,Al Quoz plant store,7,2,3,3.8,2026-08-02,2026-11-30,True
+LS-RLD45-1S-1000,WH-RAK,Ras Al Khor factory store,1,0,1,1.0,2026-11-07,2026-11-30,True
+LS-RLD45-1S-1000,WH-AQZ,Al Quoz plant store,0,0,0,0.7,2026-09-02,2026-11-30,True
+LS-RLD45-1S-1500,WH-RAK,Ras Al Khor factory store,19,5,6,6.5,2026-08-29,2026-11-30,True
+LS-RLD45-1S-1500,WH-AQZ,Al Quoz plant store,5,0,4,4.3,2026-11-04,2026-11-30,True
+LS-RLD45-1S-2000,WH-RAK,Ras Al Khor factory store,22,2,5,5.5,2026-09-04,2026-11-30,True
+LS-RLD45-1S-2000,WH-AQZ,Al Quoz plant store,19,3,3,3.7,2026-08-28,2026-11-30,True
+LS-RLD45-2S-1000,WH-RAK,Ras Al Khor factory store,4,0,2,2.6,2026-08-18,2026-11-30,True
+LS-RLD45-2S-1000,WH-AQZ,Al Quoz plant store,3,0,1,1.7,2026-10-14,2026-11-30,True
+LS-RLD45-2S-1500,WH-RAK,Ras Al Khor factory store,4,0,3,3.1,2026-10-19,2026-11-30,True
+LS-RLD45-2S-1500,WH-AQZ,Al Quoz plant store,4,1,2,2.1,2026-10-21,2026-11-30,True
+LS-RLD45-2S-2000,WH-RAK,Ras Al Khor factory store,2,0,1,1.6,2026-11-14,2026-11-30,True
+LS-RLD45-2S-2000,WH-AQZ,Al Quoz plant store,2,0,1,1.1,2026-09-07,2026-11-30,True
+LS-RLD45-3S-1000,WH-RAK,Ras Al Khor factory store,26,8,12,12.4,2026-10-21,2026-11-30,True
+LS-RLD45-3S-1000,WH-AQZ,Al Quoz plant store,20,3,8,8.3,2026-08-11,2026-11-30,True
+LS-RLD45-3S-1500,WH-RAK,Ras Al Khor factory store,6,0,6,6.6,2026-08-26,2026-11-30,True
+LS-RLD45-3S-1500,WH-AQZ,Al Quoz plant store,10,0,4,4.4,2026-08-18,2026-11-30,True
+LS-RLD45-3S-2000,WH-RAK,Ras Al Khor factory store,22,1,7,7.4,2026-10-26,2026-11-30,True
+LS-RLD45-3S-2000,WH-AQZ,Al Quoz plant store,31,4,4,4.9,2026-10-29,2026-11-30,True
+CD-4WSAD-150X150,WH-RAK,Ras Al Khor factory store,17,4,22,22.6,2026-09-19,2026-11-30,True
+CD-4WSAD-150X150,WH-AQZ,Al Quoz plant store,31,8,15,15.1,2026-09-07,2026-11-30,True
+CD-4WSAD-225X225,WH-RAK,Ras Al Khor factory store,6,0,3,3.7,2026-10-12,2026-11-30,True
+CD-4WSAD-225X225,WH-AQZ,Al Quoz plant store,4,0,2,2.5,2026-08-11,2026-11-30,True
+CD-4WSAD-300X300,WH-RAK,Ras Al Khor factory store,78,20,9,9.8,2026-11-15,2026-11-30,True
+CD-4WSAD-300X300,WH-AQZ,Al Quoz plant store,9,2,6,6.5,2026-11-02,2026-11-30,True
+CD-4WSAD-375X375,WH-RAK,Ras Al Khor factory store,63,11,28,28.8,2026-11-10,2026-11-30,True
+CD-4WSAD-375X375,WH-AQZ,Al Quoz plant store,33,7,19,19.2,2026-08-23,2026-11-30,True
+CD-4WSAD-450X450,WH-RAK,Ras Al Khor factory store,15,1,8,8.4,2026-11-02,2026-11-30,True
+CD-4WSAD-450X450,WH-AQZ,Al Quoz plant store,20,0,5,5.6,2026-08-28,2026-11-30,True
+CD-4WSAD-525X525,WH-RAK,Ras Al Khor factory store,29,0,5,5.7,2026-08-25,2026-11-30,True
+CD-4WSAD-525X525,WH-AQZ,Al Quoz plant store,5,1,3,3.8,2026-09-08,2026-11-30,True
+CD-4WSAD-600X600,WH-RAK,Ras Al Khor factory store,19,3,4,4.8,2026-10-23,2026-11-30,True
+CD-4WSAD-600X600,WH-AQZ,Al Quoz plant store,2,0,3,3.2,2026-10-03,2026-11-30,True
+CD-4WSAD-600X300,WH-RAK,Ras Al Khor factory store,6,0,4,4.4,2026-11-01,2026-11-30,True
+CD-4WSAD-600X300,WH-AQZ,Al Quoz plant store,8,0,2,2.9,2026-08-28,2026-11-30,True
+CD-4WRAD-150X150,WH-RAK,Ras Al Khor factory store,4,0,1,1.9,2026-11-18,2026-11-30,True
+CD-4WRAD-150X150,WH-AQZ,Al Quoz plant store,6,0,1,1.3,2026-11-11,2026-11-30,True
+CD-4WRAD-225X225,WH-RAK,Ras Al Khor factory store,3,0,2,2.9,2026-11-15,2026-11-30,True
+CD-4WRAD-225X225,WH-AQZ,Al Quoz plant store,5,0,1,1.9,2026-08-02,2026-11-30,True
+CD-4WRAD-300X300,WH-RAK,Ras Al Khor factory store,4,1,4,4.1,2026-11-01,2026-11-30,True
+CD-4WRAD-300X300,WH-AQZ,Al Quoz plant store,3,0,2,2.7,2026-08-15,2026-11-30,True
+CD-4WRAD-375X375,WH-RAK,Ras Al Khor factory store,16,2,13,13.6,2026-11-21,2026-11-30,True
+CD-4WRAD-375X375,WH-AQZ,Al Quoz plant store,22,6,9,9.1,2026-08-10,2026-11-30,True
+CD-4WRAD-450X450,WH-RAK,Ras Al Khor factory store,1,0,1,1.6,2026-08-23,2026-11-30,True
+CD-4WRAD-450X450,WH-AQZ,Al Quoz plant store,0,0,1,1.1,2026-09-02,2026-11-30,True
+CD-4WRAD-525X525,WH-RAK,Ras Al Khor factory store,7,1,5,5.2,2026-08-24,2026-11-30,True
+CD-4WRAD-525X525,WH-AQZ,Al Quoz plant store,2,0,3,3.5,2026-10-04,2026-11-30,True
+CD-4WRAD-600X600,WH-RAK,Ras Al Khor factory store,56,16,22,22.4,2026-08-16,2026-11-30,True
+CD-4WRAD-600X600,WH-AQZ,Al Quoz plant store,15,0,14,14.9,2026-10-24,2026-11-30,True
+CD-4WRAD-600X300,WH-RAK,Ras Al Khor factory store,23,2,15,15.7,2026-09-02,2026-11-30,True
+CD-4WRAD-600X300,WH-AQZ,Al Quoz plant store,64,11,10,10.5,2026-10-14,2026-11-30,True
+CD-SADB-150X150,WH-RAK,Ras Al Khor factory store,7,2,6,6.2,2026-08-06,2026-11-30,True
+CD-SADB-150X150,WH-AQZ,Al Quoz plant store,20,6,4,4.1,2026-10-01,2026-11-30,True
+CD-SADB-225X225,WH-RAK,Ras Al Khor factory store,15,5,5,5.0,2026-08-24,2026-11-30,True
+CD-SADB-225X225,WH-AQZ,Al Quoz plant store,4,1,3,3.3,2026-08-17,2026-11-30,True
+CD-SADB-300X300,WH-RAK,Ras Al Khor factory store,3,0,3,3.9,2026-11-23,2026-11-30,True
+CD-SADB-300X300,WH-AQZ,Al Quoz plant store,7,2,2,2.6,2026-11-08,2026-11-30,True
+CD-SADB-375X375,WH-RAK,Ras Al Khor factory store,6,0,7,7.5,2026-08-20,2026-11-30,True
+CD-SADB-375X375,WH-AQZ,Al Quoz plant store,13,2,5,5.0,2026-08-27,2026-11-30,True
+CD-SADB-450X450,WH-RAK,Ras Al Khor factory store,3,0,3,3.0,2026-10-13,2026-11-30,True
+CD-SADB-450X450,WH-AQZ,Al Quoz plant store,9,2,2,2.0,2026-10-03,2026-11-30,True
+CD-RAD-150X150,WH-RAK,Ras Al Khor factory store,5,0,3,3.7,2026-11-16,2026-11-30,True
+CD-RAD-150X150,WH-AQZ,Al Quoz plant store,4,0,2,2.5,2026-11-02,2026-11-30,True
+CD-RAD-225X225,WH-RAK,Ras Al Khor factory store,4,0,4,4.7,2026-09-11,2026-11-30,True
+CD-RAD-225X225,WH-AQZ,Al Quoz plant store,9,0,3,3.1,2026-08-29,2026-11-30,True
+CD-RAD-300X300,WH-RAK,Ras Al Khor factory store,3,1,1,1.5,2026-09-20,2026-11-30,True
+CD-RAD-300X300,WH-AQZ,Al Quoz plant store,2,0,1,1.0,2026-11-26,2026-11-30,True
+CD-RAD-375X375,WH-RAK,Ras Al Khor factory store,1,0,1,1.0,2026-09-13,2026-11-30,True
+CD-RAD-375X375,WH-AQZ,Al Quoz plant store,1,0,0,0.7,2026-09-12,2026-11-30,True
+CD-RAD-450X450,WH-RAK,Ras Al Khor factory store,2,0,1,1.1,2026-08-23,2026-11-30,True
+CD-RAD-450X450,WH-AQZ,Al Quoz plant store,2,0,0,0.7,2026-11-22,2026-11-30,True
+DV-DVR-100,WH-RAK,Ras Al Khor factory store,79,25,15,15.9,2026-11-03,2026-11-30,True
+DV-DVR-100,WH-AQZ,Al Quoz plant store,11,2,10,10.6,2026-10-11,2026-11-30,True
+DV-DVR-125,WH-RAK,Ras Al Khor factory store,23,5,7,7.2,2026-09-28,2026-11-30,True
+DV-DVR-125,WH-AQZ,Al Quoz plant store,2,0,4,4.8,2026-09-11,2026-11-30,True
+DV-DVR-150,WH-RAK,Ras Al Khor factory store,13,3,3,3.6,2026-08-13,2026-11-30,True
+DV-DVR-150,WH-AQZ,Al Quoz plant store,3,0,2,2.4,2026-08-29,2026-11-30,True
+DV-DVR-200,WH-RAK,Ras Al Khor factory store,29,4,5,5.0,2026-11-03,2026-11-30,True
+DV-DVR-200,WH-AQZ,Al Quoz plant store,2,0,3,3.3,2026-08-05,2026-11-30,True
+DM-3VCD-300X300,WH-RAK,Ras Al Khor factory store,7,2,11,11.2,2026-08-24,2026-11-30,True
+DM-3VCD-300X300,WH-AQZ,Al Quoz plant store,10,1,7,7.4,2026-10-09,2026-11-30,True
+DM-3VCD-600X400,WH-RAK,Ras Al Khor factory store,9,1,5,5.2,2026-08-12,2026-11-30,True
+DM-3VCD-600X400,WH-AQZ,Al Quoz plant store,21,6,3,3.5,2026-08-18,2026-11-30,True
+DM-3VCD-1000X500,WH-RAK,Ras Al Khor factory store,27,7,8,8.5,2026-10-21,2026-11-30,True
+DM-3VCD-1000X500,WH-AQZ,Al Quoz plant store,6,0,5,5.7,2026-08-11,2026-11-30,True
+DM-NRD-300X300,WH-RAK,Ras Al Khor factory store,3,1,2,2.0,2026-11-07,2026-11-30,True
+DM-NRD-300X300,WH-AQZ,Al Quoz plant store,4,1,1,1.3,2026-09-10,2026-11-30,True
+FD-FDC-300X300,WH-RAK,Ras Al Khor factory store,2,0,3,3.1,2026-08-02,2026-11-30,True
+FD-FDC-300X300,WH-AQZ,Al Quoz plant store,7,0,2,2.1,2026-11-11,2026-11-30,True
+FD-FDC-600X400,WH-RAK,Ras Al Khor factory store,5,1,2,2.2,2026-09-24,2026-11-30,True
+FD-FDC-600X400,WH-AQZ,Al Quoz plant store,8,1,1,1.5,2026-10-11,2026-11-30,True
+FD-FDC-1000X600,WH-RAK,Ras Al Khor factory store,2,0,1,1.2,2026-10-15,2026-11-30,True
+FD-FDC-1000X600,WH-AQZ,Al Quoz plant store,2,0,0,0.8,2026-10-14,2026-11-30,True
+FD-BMSD-600X400,WH-RAK,Ras Al Khor factory store,18,1,3,3.8,2026-10-12,2026-11-30,True
+FD-BMSD-600X400,WH-AQZ,Al Quoz plant store,20,7,2,2.5,2026-08-07,2026-11-30,True
+VAV-SDV-150,WH-RAK,Ras Al Khor factory store,9,2,9,9.7,2026-11-12,2026-11-30,True
+VAV-SDV-150,WH-AQZ,Al Quoz plant store,20,7,6,6.5,2026-09-23,2026-11-30,True
+VAV-SDV-200,WH-RAK,Ras Al Khor factory store,19,1,5,5.4,2026-08-26,2026-11-30,True
+VAV-SDV-200,WH-AQZ,Al Quoz plant store,4,0,3,3.6,2026-09-20,2026-11-30,True
+VAV-SDV-250,WH-RAK,Ras Al Khor factory store,4,1,3,3.7,2026-09-04,2026-11-30,True
+VAV-SDV-250,WH-AQZ,Al Quoz plant store,4,1,2,2.5,2026-09-16,2026-11-30,True
+VAV-SDV-300,WH-RAK,Ras Al Khor factory store,3,0,0,0.8,2026-09-08,2026-11-30,True
+VAV-SDV-300,WH-AQZ,Al Quoz plant store,0,0,0,0.5,2026-08-23,2026-11-30,True
+SA-RECT-600X400,WH-RAK,Ras Al Khor factory store,2,0,5,5.8,2026-09-03,2026-11-30,True
+SA-RECT-600X400,WH-AQZ,Al Quoz plant store,2,0,3,3.9,2026-10-04,2026-11-30,True
+SA-RECT-1000X600,WH-RAK,Ras Al Khor factory store,23,4,6,6.6,2026-11-17,2026-11-30,True
+SA-RECT-1000X600,WH-AQZ,Al Quoz plant store,10,0,4,4.4,2026-09-20,2026-11-30,True
+LV-STL-M2,WH-RAK,Ras Al Khor factory store,10,3,3,3.3,2026-10-09,2026-11-30,True
+LV-STL-M2,WH-AQZ,Al Quoz plant store,3,0,2,2.2,2026-08-18,2026-11-30,True
+LV-EAL2-M2,WH-RAK,Ras Al Khor factory store,13,2,3,3.3,2026-10-27,2026-11-30,True
+LV-EAL2-M2,WH-AQZ,Al Quoz plant store,2,0,2,2.2,2026-08-01,2026-11-30,True
+FN-VOR-VR150,WH-RAK,Ras Al Khor factory store,2,0,1,1.4,2026-11-17,2026-11-30,True
+FN-VOR-AXK200,WH-RAK,Ras Al Khor factory store,1,0,3,3.3,2026-10-15,2026-11-30,True
+FN-VOR-AC1200,WH-RAK,Ras Al Khor factory store,0,0,1,1.4,2026-08-03,2026-11-30,True
+FN-ROS-FR630,WH-RAK,Ras Al Khor factory store,1,0,1,1.7,2026-08-12,2026-11-30,True
+FN-ROS-KEF400,WH-RAK,Ras Al Khor factory store,6,0,1,1.5,2026-11-28,2026-11-30,True
+FN-EMK-FR500,WH-RAK,Ras Al Khor factory store,7,1,6,6.2,2026-08-19,2026-11-30,True
+FD-AFS-ALU150,WH-RAK,Ras Al Khor factory store,8,0,6,6.2,2026-09-06,2026-11-30,True
+FD-AFS-ALU200,WH-RAK,Ras Al Khor factory store,1,0,0,0.6,2026-11-08,2026-11-30,True
+FN-BOR-ERV500,WH-RAK,Ras Al Khor factory store,23,8,8,8.3,2026-10-13,2026-11-30,True
+FN-AUP-BF100,WH-RAK,Ras Al Khor factory store,41,7,6,6.2,2026-08-13,2026-11-30,True
+LC-PD360-8M,WH-RAK,Ras Al Khor factory store,369,118,458,458.5,2026-11-15,2026-11-30,True
+LC-HB360-10M,WH-RAK,Ras Al Khor factory store,761,289,235,235.3,2026-10-31,2026-11-30,True
+LC-BRT-TMP,WH-RAK,Ras Al Khor factory store,12,2,3,3.8,2026-08-10,2026-11-30,True
+LC-PB4G,WH-RAK,Ras Al Khor factory store,241,80,74,74.4,2026-08-01,2026-11-30,True
+LC-FR1G,WH-RAK,Ras Al Khor factory store,31,4,74,74.4,2026-09-01,2026-11-30,True
+LC-LCP-IP65,WH-RAK,Ras Al Khor factory store,52,17,48,48.3,2026-08-17,2026-11-30,True
+LC-CBL-C1219,WH-RAK,Ras Al Khor factory store,198,36,60,60.0,2026-08-06,2026-11-30,True
+LC-ESY-PD360,WH-RAK,Ras Al Khor factory store,15,0,12,12.6,2026-09-08,2026-11-30,True
+LC-ESY-MD-SA,WH-RAK,Ras Al Khor factory store,8,1,5,5.7,2026-09-12,2026-11-30,True
+LC-KNX-ACT8,WH-RAK,Ras Al Khor factory store,11,1,10,10.7,2026-11-18,2026-11-30,True
+LC-KNX-PS640,WH-RAK,Ras Al Khor factory store,16,6,3,3.8,2026-10-03,2026-11-30,True
+LC-KNX-IPR,WH-RAK,Ras Al Khor factory store,14,0,3,3.0,2026-11-19,2026-11-30,True

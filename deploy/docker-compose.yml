@@ -1,0 +1,250 @@
+# Beta Industrial platform: the whole stack in one compose file.
+#
+#   storage    Ozone (scm, om, datanode, s3g, recon) + a one-shot bucket init      s3://warehouse/...
+#   ingest     NiFi, flow "Beta bronze ingest" (made by tools/nifi_bronze_flow.py)  bronze
+#   compute    Spark master + worker (tools/spark/beta_silver_transform.py)         silver
+#   query      Trino: hive (bronze) and iceberg (silver, gold) catalogs             gold views
+#   dashboards Superset (D1 to D6, made by tools/superset_dashboards.py)
+#   ERP        Odoo 18 + its Postgres (tools/odoo/setup.py makes the database)
+#   app        backend (FastAPI, :8000) and frontend (nginx, :3000), profile "app"; on a laptop run.py serves both
+#
+# Every port is published on 127.0.0.1 only; put a reverse proxy with TLS in front when hosting.
+# Secrets come from ../.env (made by tools/stack_env.py; never committed, never printed).
+#
+#   python -I tools/stack_env.py                                   # once: fills the missing secrets in .env
+#   docker compose --env-file .env -f deploy/docker-compose.yml up -d
+#   python -I tools/prism_load.py                                  # loads Beta's dataset: bronze, silver, gold
+#   python -I tools/superset_dashboards.py                         # dashboards D1 to D6
+#   python -I tools/odoo/setup.py                                  # the Odoo database and API key
+#   docker compose --env-file .env -f deploy/docker-compose.yml --profile app up -d --build   # hosted app
+
+name: beta-platform
+
+x-restart: &restart
+  restart: unless-stopped
+
+# Single-node Ozone without security: the S3 gateway accepts any key pair; Trino uses the pair from .env.
+x-ozone-env: &ozone-env
+  OZONE-SITE.XML_ozone.scm.names: ozone-scm
+  OZONE-SITE.XML_ozone.scm.client.address: ozone-scm
+  OZONE-SITE.XML_ozone.scm.block.client.address: ozone-scm
+  OZONE-SITE.XML_ozone.scm.http-address: ozone-scm:9876
+  OZONE-SITE.XML_ozone.om.address: ozone-om
+  OZONE-SITE.XML_ozone.om.http-address: ozone-om:9874
+  OZONE-SITE.XML_ozone.recon.address: ozone-recon:9891
+  OZONE-SITE.XML_ozone.recon.http-address: 0.0.0.0:9888
+  OZONE-SITE.XML_ozone.metadata.dirs: /data/metadata
+  OZONE-SITE.XML_ozone.recon.db.dir: /data/metadata/recon
+  OZONE-SITE.XML_ozone.scm.datanode.id.dir: /data/metadata
+  OZONE-SITE.XML_hdds.datanode.dir: /data/hdds
+  OZONE-SITE.XML_ozone.replication: "1"
+  OZONE-SITE.XML_ozone.server.default.replication: "1"
+  OZONE-SITE.XML_ozone.server.default.replication.type: RATIS
+  OZONE-SITE.XML_ozone.datanode.pipeline.limit: "1"
+  OZONE-SITE.XML_ozone.scm.pipeline.owner.container.count: "1"
+  OZONE-SITE.XML_ozone.scm.pipeline.creation.interval: 30s
+  OZONE-SITE.XML_ozone.scm.container.size: 1GB
+  OZONE-SITE.XML_ozone.scm.block.size: 1MB
+  OZONE-SITE.XML_ozone.scm.datanode.ratis.volume.free-space.min: 10MB
+  OZONE-SITE.XML_hdds.scmclient.max.retry.timeout: 30s
+  OZONE-SITE.XML_hdds.container.report.interval: 60s
+  OZONE-SITE.XML_hdds.heartbeat.interval: 5s
+  OZONE-SITE.XML_ozone.scm.stale.node.interval: 30s
+  OZONE-SITE.XML_ozone.scm.dead.node.interval: 45s
+  OZONE_OPTS: -Xmx512m
+  no_proxy: ozone-om,ozone-scm,ozone-s3g,ozone-recon,ozone-datanode,localhost,127.0.0.1
+
+services:
+  # ------------------------------------------------------------------ storage (Ozone)
+  ozone-scm:
+    <<: *restart
+    image: apache/ozone:2.0.0
+    container_name: beta-ozone-scm
+    command: ["ozone", "scm"]
+    environment:
+      <<: *ozone-env
+      ENSURE_SCM_INITIALIZED: /data/metadata/scm/current/VERSION
+    volumes: [ozone-scm:/data]
+
+  ozone-om:
+    <<: *restart
+    image: apache/ozone:2.0.0
+    container_name: beta-ozone-om
+    command: ["ozone", "om"]
+    depends_on: [ozone-scm]
+    environment:
+      <<: *ozone-env
+      ENSURE_OM_INITIALIZED: /data/metadata/om/current/VERSION
+      WAITFOR: ozone-scm:9876
+    volumes: [ozone-om:/data]
+
+  ozone-datanode:
+    <<: *restart
+    image: apache/ozone:2.0.0
+    container_name: beta-ozone-datanode
+    command: ["ozone", "datanode"]
+    depends_on: [ozone-scm]
+    environment:
+      <<: *ozone-env
+    volumes: [ozone-datanode:/data]
+
+  ozone-s3g:
+    <<: *restart
+    image: apache/ozone:2.0.0
+    container_name: beta-ozone-s3g
+    command: ["ozone", "s3g"]
+    depends_on: [ozone-om]
+    environment:
+      <<: *ozone-env
+    ports: ["127.0.0.1:9878:9878"]
+
+  ozone-recon:
+    <<: *restart
+    image: apache/ozone:2.0.0
+    container_name: beta-ozone-recon
+    command: ["ozone", "recon"]
+    depends_on: [ozone-om]
+    environment:
+      <<: *ozone-env
+    volumes: [ozone-recon:/data]
+    ports: ["127.0.0.1:9888:9888"]
+
+  # One-shot: makes the "warehouse" bucket (replication ONE: one datanode), then exits. Safe to run again.
+  ozone-init:
+    image: apache/ozone:2.0.0
+    container_name: beta-ozone-init
+    restart: "no"
+    depends_on: [ozone-om, ozone-datanode]
+    environment:
+      <<: *ozone-env
+    command:
+      - sh
+      - -c
+      - |
+        for i in $$(seq 1 60); do ozone sh volume info /s3v > /dev/null 2>&1 && break; sleep 5; done
+        ozone sh bucket info /s3v/warehouse > /dev/null 2>&1 || ozone sh bucket create --type RATIS --replication ONE /s3v/warehouse
+        ozone sh bucket list /s3v | grep '"name"'
+
+  # ------------------------------------------------------------------ ingest (NiFi)
+  nifi:
+    <<: *restart
+    image: apache/nifi:2.4.0
+    container_name: beta-nifi
+    environment:
+      SINGLE_USER_CREDENTIALS_USERNAME: admin
+      SINGLE_USER_CREDENTIALS_PASSWORD: ${NIFI_PASSWORD:?run tools/stack_env.py first}
+      NIFI_WEB_HTTPS_PORT: "8443"
+    volumes:
+      - nifi-conf:/opt/nifi/nifi-current/conf
+      - nifi-state:/opt/nifi/nifi-current/state
+    ports: ["127.0.0.1:8443:8443"]
+
+  # ------------------------------------------------------------------ compute (Spark)
+  spark-master:
+    <<: *restart
+    image: apache/spark:4.0.0
+    container_name: beta-spark-master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    environment:
+      HOME: /opt/spark/work-dir
+    ports: ["127.0.0.1:8080:8080"]
+
+  spark-worker:
+    <<: *restart
+    image: apache/spark:4.0.0
+    container_name: beta-spark-worker
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    depends_on: [spark-master]
+    environment:
+      HOME: /opt/spark/work-dir
+
+  # ------------------------------------------------------------------ query (Trino)
+  trino:
+    <<: *restart
+    image: trinodb/trino:latest
+    container_name: beta-trino
+    environment:
+      BETA_S3_ACCESS_KEY: ${BETA_S3_ACCESS_KEY:?run tools/stack_env.py first}
+      BETA_S3_SECRET_KEY: ${BETA_S3_SECRET_KEY:?run tools/stack_env.py first}
+    volumes: ["./trino/catalog:/etc/trino/catalog:ro"]
+    ports: ["127.0.0.1:8085:8080"]
+
+  # ------------------------------------------------------------------ dashboards (Superset + the Trino driver)
+  superset:
+    <<: *restart
+    build: ./superset
+    image: ${BETA_SUPERSET_IMAGE:-beta/superset:latest}
+    container_name: beta-superset
+    depends_on: [trino]
+    environment:
+      SUPERSET_SECRET_KEY: ${SUPERSET_SECRET_KEY:?run tools/stack_env.py first}
+      SUPERSET_ADMIN_USERNAME: admin
+      SUPERSET_ADMIN_PASSWORD: ${SUPERSET_ADMIN_PASSWORD:?run tools/stack_env.py first}
+      SERVER_WORKER_AMOUNT: "1"
+    volumes: [superset-home:/app/superset_home]
+    ports: ["127.0.0.1:8088:8088"]
+
+  # ------------------------------------------------------------------ ERP (Odoo)
+  odoo-db:
+    <<: *restart
+    image: postgres:17-alpine
+    container_name: beta-odoo-db
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: ${ODOO_DB_PASSWORD:?run tools/stack_env.py first}
+      POSTGRES_DB: postgres
+    volumes: [odoo-db:/var/lib/postgresql/data]
+    mem_limit: 256m
+
+  odoo:
+    <<: *restart
+    image: odoo:18
+    container_name: beta-odoo
+    depends_on: [odoo-db]
+    environment:
+      HOST: odoo-db
+      USER: odoo
+      PASSWORD: ${ODOO_DB_PASSWORD:?run tools/stack_env.py first}
+    command: ["--workers=0", "--db-filter=^beta$$", "--limit-memory-hard=0"]
+    volumes: [odoo-data:/var/lib/odoo]
+    ports: ["127.0.0.1:8069:8069"]
+    mem_limit: 768m
+
+  # ------------------------------------------------------------------ the Beta application (for hosting)
+  # Backend (FastAPI) and frontend (React built, served by nginx, which forwards /api to the backend).
+  backend:
+    <<: *restart
+    profiles: [app]
+    build: { context: .., dockerfile: deploy/backend/Dockerfile }
+    image: beta/backend:latest
+    container_name: beta-backend
+    depends_on: [trino, odoo]
+    # serve.py reads .env itself (values kept exactly, no ${} expansion); these settings win over it.
+    environment:
+      BETA_TRINO_URL: http://trino:8080
+      ODOO_URL: http://odoo:8069
+      BETA_STATE_DIR: /data/state
+    volumes: ["../.env:/srv/.env:ro", "app-state:/data/state"]
+    ports: ["127.0.0.1:8000:8000"]
+
+  frontend:
+    <<: *restart
+    profiles: [app]
+    build: { context: .., dockerfile: deploy/frontend/Dockerfile }
+    image: beta/frontend:latest
+    container_name: beta-frontend
+    depends_on: [backend]
+    ports: ["127.0.0.1:3000:80"]
+
+volumes:
+  ozone-scm:
+  ozone-om:
+  ozone-datanode:
+  ozone-recon:
+  nifi-conf:
+  nifi-state:
+  superset-home:
+  app-state:
+  # Same volumes the earlier tools/odoo compose made, so Odoo keeps its data when it moves here.
+  odoo-db: { name: beta-odoo_odoo-db }
+  odoo-data: { name: beta-odoo_odoo-data }

@@ -1,0 +1,331 @@
+request_id,partner_id,received_at,channel,country,scope,attachments,fields_missing_count,completeness_pct,first_response_hours,info_request_cycles,days_to_quote,status,handled_by,is_synthetic
+PRQ00001,PT023,2025-12-16T17:02,Portal,Kenya,HVAC air outlets,5,0,100.0,28.4,0,5.2,Quoted,Sales Rep 06,True
+PRQ00002,PT011,2025-12-21T11:08,Portal,Nigeria,HVAC air outlets,7,0,100.0,20.3,0,4.2,Quoted,Sales Rep 06,True
+PRQ00003,PT006,2026-06-23T08:12,Email,Bahrain,Lighting control,4,0,100.0,35.8,0,4.2,Lost,Sales Rep 06,True
+PRQ00004,PT015,2026-07-17T10:49,Portal,UAE,HVAC air outlets,2,1,90.0,13.7,3,19.1,Quoted,Partner desk 2,True
+PRQ00005,PT006,2025-11-27T14:15,Portal,Bahrain,Lighting control,2,0,100.0,7.4,0,7.2,Quoted,Partner desk 1,True
+PRQ00006,PT014,2025-06-14T09:57,Portal,UAE,HVAC air outlets,5,0,100.0,2.7,0,7.5,Won,Partner desk 2,True
+PRQ00007,PT018,2025-04-05T12:27,Portal,UAE,Fans and ventilation,3,0,100.0,19.9,0,2.4,Won,Partner desk 2,True
+PRQ00008,PT021,2026-10-30T08:16,Portal,KSA,HVAC air outlets,4,0,100.0,10.4,0,5.6,Lost,Partner desk 1,True
+PRQ00009,PT022,2025-05-31T09:19,Portal,Oman,Mixed,7,0,100.0,6.7,0,2.9,Quoted,Sales Rep 07,True
+PRQ00010,PT013,2026-03-13T08:23,Portal,Rwanda,Mixed,1,2,80.0,45.9,1,13.4,Won,Partner desk 2,True
+PRQ00011,PT007,2026-08-19T18:35,Email,Jordan,HVAC air outlets,6,0,100.0,31.5,0,6.2,Quoted,Partner desk 1,True
+PRQ00012,PT004,2025-03-21T11:55,Portal,Oman,HVAC air outlets,4,0,100.0,7.1,0,12.8,Quoted,Partner desk 1,True
+PRQ00013,PT011,2026-01-30T12:18,Portal,Nigeria,HVAC air outlets,3,0,100.0,8.6,0,7.3,Won,Partner desk 1,True
+PRQ00014,PT015,2026-03-11T07:43,Portal,UAE,HVAC air outlets,7,0,100.0,34.4,0,3.1,Quoted,Sales Rep 07,True
+PRQ00015,PT001,2025-09-26T09:40,Portal,KSA,Fans and ventilation,3,1,90.0,56.2,2,5.4,Won,Partner desk 1,True
+PRQ00016,PT018,2026-10-01T11:51,Email,UAE,HVAC air outlets,1,1,90.0,24.3,2,12.4,Quoted,Partner desk 1,True
+PRQ00017,PT011,2026-06-22T13:13,Portal,Nigeria,HVAC air outlets,5,1,90.0,4.4,1,10.5,Lost,Partner desk 2,True
+PRQ00018,PT002,2025-11-30T10:11,Portal,KSA,Fans and ventilation,5,0,100.0,12.9,0,5.8,Quoted,Partner desk 1,True
+PRQ00019,PT020,2025-12-31T14:23,Portal,UAE,HVAC air outlets,7,0,100.0,7.9,0,3.8,Won,Partner desk 1,True
+PRQ00020,PT018,2026-09-26T13:12,Portal,UAE,Fans and ventilation,8,1,90.0,65.7,3,12.1,Quoted,Sales Rep 06,True
+PRQ00021,PT015,2026-02-01T13:12,Portal,UAE,Lighting control,3,0,100.0,32.3,0,3.7,Quoted,Partner desk 2,True
+PRQ00022,PT014,2026-10-01T12:29,Portal,UAE,Fans and ventilation,3,0,100.0,47.5,0,14.1,Lost,Partner desk 1,True
+PRQ00023,PT002,2025-11-22T14:35,Portal,KSA,HVAC air outlets,8,1,90.0,10.3,1,8.9,Quoted,Sales Rep 07,True
+PRQ00024,PT019,2025-08-26T09:32,Portal,UAE,Lighting control,6,0,100.0,6.5,0,5.9,Lost,Sales Rep 06,True
+PRQ00025,PT012,2025-10-26T16:36,Portal,Tanzania,Lighting control,4,0,100.0,11.7,0,4.4,Lost,Sales Rep 06,True
+PRQ00026,PT012,2026-02-18T13:04,Portal,Tanzania,HVAC air outlets,3,0,100.0,29.8,0,3.4,Lost,Sales Rep 06,True
+PRQ00027,PT013,2025-12-01T17:14,Email,Rwanda,Mixed,8,2,80.0,14.7,2,12.8,Won,Sales Rep 07,True
+PRQ00028,PT007,2026-07-26T17:55,Portal,Jordan,Fans and ventilation,2,0,100.0,7.9,0,6.6,Quoted,Sales Rep 07,True
+PRQ00029,PT004,2026-07-30T09:49,Portal,Oman,HVAC air outlets,1,1,90.0,17.1,3,15.4,Won,Partner desk 1,True
+PRQ00030,PT010,2025-11-01T07:30,Email,Nigeria,HVAC air outlets,7,0,100.0,47.6,0,8.7,Lost,Partner desk 1,True
+PRQ00031,PT012,2026-10-02T12:22,Portal,Tanzania,Mixed,7,0,100.0,17.3,0,5.2,Quoted,Sales Rep 06,True
+PRQ00032,PT006,2026-05-04T14:08,Email,Bahrain,HVAC air outlets,4,0,100.0,12.9,0,7.4,Won,Partner desk 1,True
+PRQ00033,PT022,2025-01-15T17:46,Portal,Oman,Lighting control,8,0,100.0,23.6,0,15.0,Lost,Sales Rep 06,True
+PRQ00034,PT001,2025-12-18T10:50,Portal,KSA,HVAC air outlets,5,2,80.0,12.0,1,5.9,Quoted,Sales Rep 06,True
+PRQ00035,PT018,2026-05-11T13:38,Email,UAE,HVAC air outlets,3,0,100.0,23.8,0,2.4,Won,Sales Rep 07,True
+PRQ00036,PT003,2025-04-28T16:16,Portal,KSA,Lighting control,7,2,80.0,7.3,2,6.7,Won,Partner desk 1,True
+PRQ00037,PT007,2025-09-11T07:57,Email,Jordan,Fans and ventilation,4,0,100.0,11.3,0,7.5,Won,Partner desk 2,True
+PRQ00038,PT020,2025-06-15T13:50,Portal,UAE,Fans and ventilation,4,0,100.0,33.8,0,6.9,Won,Sales Rep 07,True
+PRQ00039,PT013,2026-06-19T17:09,Portal,Rwanda,HVAC air outlets,8,0,100.0,21.3,0,6.9,Quoted,Partner desk 1,True
+PRQ00040,PT002,2026-08-16T11:40,Portal,KSA,Mixed,7,0,100.0,15.1,0,9.4,Won,Sales Rep 07,True
+PRQ00041,PT001,2026-05-04T10:39,Portal,KSA,Mixed,5,1,90.0,9.0,3,10.5,Lost,Sales Rep 07,True
+PRQ00042,PT024,2025-01-29T14:05,Email,UAE,HVAC air outlets,8,0,100.0,37.4,0,4.2,Won,Sales Rep 06,True
+PRQ00043,PT018,2025-03-30T09:53,Portal,UAE,Mixed,8,0,100.0,40.5,0,12.5,Quoted,Sales Rep 06,True
+PRQ00044,PT019,2026-01-25T18:16,Portal,UAE,HVAC air outlets,8,0,100.0,14.6,0,3.6,Won,Partner desk 1,True
+PRQ00045,PT008,2026-07-18T14:18,Portal,Kenya,Mixed,6,1,90.0,5.3,1,4.8,Quoted,Sales Rep 07,True
+PRQ00046,PT009,2025-02-07T13:26,Portal,Kenya,Fans and ventilation,7,0,100.0,10.7,0,9.5,Won,Sales Rep 07,True
+PRQ00047,PT001,2026-08-14T09:49,Email,KSA,Fans and ventilation,4,0,100.0,55.6,0,2.6,Lost,Sales Rep 07,True
+PRQ00048,PT011,2025-11-30T11:03,Portal,Nigeria,Fans and ventilation,3,1,90.0,17.3,1,17.8,Lost,Sales Rep 07,True
+PRQ00049,PT009,2025-11-03T11:05,Portal,Kenya,Fans and ventilation,3,0,100.0,12.9,0,9.4,Lost,Partner desk 2,True
+PRQ00050,PT011,2025-07-22T13:36,Portal,Nigeria,HVAC air outlets,5,1,90.0,28.7,2,7.9,Quoted,Sales Rep 07,True
+PRQ00051,PT004,2025-05-03T07:19,Portal,Oman,HVAC air outlets,3,1,90.0,15.2,2,8.8,Lost,Partner desk 2,True
+PRQ00052,PT020,2025-06-06T11:44,Email,UAE,Fans and ventilation,1,0,100.0,12.8,0,9.9,Won,Partner desk 1,True
+PRQ00053,PT015,2026-04-09T15:15,Portal,UAE,Fans and ventilation,1,0,100.0,11.5,0,12.7,Won,Partner desk 1,True
+PRQ00054,PT004,2026-06-10T17:49,Portal,Oman,HVAC air outlets,2,1,90.0,20.1,2,14.8,Quoted,Sales Rep 06,True
+PRQ00055,PT011,2025-05-27T11:29,Portal,Nigeria,HVAC air outlets,5,1,90.0,11.3,2,10.3,Lost,Sales Rep 06,True
+PRQ00056,PT019,2025-11-10T07:09,Email,UAE,Mixed,2,1,90.0,39.3,1,7.1,Quoted,Partner desk 2,True
+PRQ00057,PT019,2026-08-04T13:14,Portal,UAE,HVAC air outlets,2,0,100.0,9.9,0,5.4,Won,Partner desk 2,True
+PRQ00058,PT024,2025-03-16T16:15,Portal,UAE,Mixed,8,1,90.0,16.6,1,4.6,Quoted,Partner desk 1,True
+PRQ00059,PT021,2026-05-16T14:57,Portal,KSA,Mixed,6,0,100.0,8.5,0,5.2,Won,Sales Rep 07,True
+PRQ00060,PT021,2025-09-27T14:03,Portal,KSA,Lighting control,8,0,100.0,15.1,0,6.5,Quoted,Sales Rep 06,True
+PRQ00061,PT007,2025-01-29T18:28,Email,Jordan,Mixed,5,0,100.0,10.7,0,6.2,Quoted,Sales Rep 07,True
+PRQ00062,PT009,2025-07-08T10:29,Portal,Kenya,Fans and ventilation,6,1,90.0,35.2,2,14.5,Lost,Sales Rep 07,True
+PRQ00063,PT005,2025-05-19T13:44,Portal,Qatar,HVAC air outlets,7,1,90.0,18.5,2,12.5,Quoted,Sales Rep 07,True
+PRQ00064,PT013,2026-06-15T16:08,Email,Rwanda,HVAC air outlets,3,0,100.0,23.5,0,5.2,Quoted,Sales Rep 06,True
+PRQ00065,PT013,2025-10-22T07:56,Portal,Rwanda,Lighting control,1,1,90.0,38.0,1,10.5,Quoted,Sales Rep 07,True
+PRQ00066,PT018,2025-04-22T10:15,Portal,UAE,HVAC air outlets,7,0,100.0,15.9,0,4.6,Won,Sales Rep 07,True
+PRQ00067,PT024,2025-09-22T17:29,Portal,UAE,HVAC air outlets,8,0,100.0,34.5,0,3.6,Won,Partner desk 2,True
+PRQ00068,PT005,2026-10-19T11:23,Portal,Qatar,Lighting control,7,0,100.0,22.9,0,4.5,Quoted,Sales Rep 07,True
+PRQ00069,PT011,2025-08-18T08:27,Email,Nigeria,Fans and ventilation,8,0,100.0,33.3,0,6.2,Quoted,Partner desk 1,True
+PRQ00070,PT017,2026-07-15T07:11,Portal,UAE,HVAC air outlets,7,1,90.0,44.8,1,2.4,Quoted,Partner desk 1,True
+PRQ00071,PT023,2025-01-01T15:49,Portal,Kenya,HVAC air outlets,4,1,90.0,38.3,1,6.4,Quoted,Sales Rep 06,True
+PRQ00072,PT014,2025-12-20T08:14,Portal,UAE,HVAC air outlets,8,1,90.0,16.2,2,10.5,Won,Partner desk 2,True
+PRQ00073,PT019,2026-02-01T09:49,Portal,UAE,HVAC air outlets,8,1,90.0,17.6,3,8.8,Quoted,Sales Rep 06,True
+PRQ00074,PT012,2026-05-19T18:12,Portal,Tanzania,HVAC air outlets,7,2,80.0,44.8,1,6.7,Lost,Sales Rep 07,True
+PRQ00075,PT009,2026-09-08T14:34,Portal,Kenya,Lighting control,1,1,90.0,19.8,2,10.4,Won,Sales Rep 07,True
+PRQ00076,PT011,2025-12-22T10:13,Email,Nigeria,HVAC air outlets,5,0,100.0,17.8,0,9.9,Won,Partner desk 1,True
+PRQ00077,PT016,2025-10-13T13:42,Portal,UAE,Lighting control,7,1,90.0,56.2,1,9.1,Quoted,Partner desk 2,True
+PRQ00078,PT022,2026-06-19T14:58,Portal,Oman,Fans and ventilation,5,0,100.0,62.4,0,10.3,Won,Sales Rep 06,True
+PRQ00079,PT009,2026-06-15T18:06,Portal,Kenya,HVAC air outlets,1,1,90.0,30.2,2,10.6,Quoted,Sales Rep 06,True
+PRQ00080,PT018,2025-09-18T08:30,Email,UAE,HVAC air outlets,5,1,90.0,45.4,1,8.5,Won,Sales Rep 07,True
+PRQ00081,PT014,2026-06-06T16:05,Portal,UAE,Lighting control,6,1,90.0,20.2,3,9.0,Won,Partner desk 1,True
+PRQ00082,PT001,2025-03-14T17:12,Portal,KSA,Lighting control,6,1,90.0,16.1,1,3.4,Won,Partner desk 1,True
+PRQ00083,PT014,2025-09-16T12:04,Portal,UAE,Fans and ventilation,8,2,80.0,9.7,1,13.3,Quoted,Partner desk 2,True
+PRQ00084,PT004,2026-01-26T12:13,Portal,Oman,Lighting control,6,0,100.0,11.7,0,9.4,Won,Partner desk 1,True
+PRQ00085,PT024,2026-02-08T14:02,Email,UAE,HVAC air outlets,6,1,90.0,13.8,2,7.2,Quoted,Sales Rep 07,True
+PRQ00086,PT017,2026-11-24T18:37,Portal,UAE,HVAC air outlets,4,2,80.0,15.9,1,9.4,Won,Sales Rep 07,True
+PRQ00087,PT010,2026-06-07T12:16,Email,Nigeria,Fans and ventilation,2,0,100.0,14.0,0,7.7,Quoted,Sales Rep 07,True
+PRQ00088,PT008,2025-07-19T08:48,Portal,Kenya,Mixed,1,0,100.0,23.5,0,5.0,Won,Sales Rep 07,True
+PRQ00089,PT018,2026-04-14T09:45,Portal,UAE,HVAC air outlets,3,1,90.0,7.4,2,4.9,Quoted,Sales Rep 07,True
+PRQ00090,PT016,2026-10-28T11:57,Portal,UAE,Fans and ventilation,4,0,100.0,7.2,0,9.6,Won,Partner desk 1,True
+PRQ00091,PT017,2026-04-15T09:42,Email,UAE,Lighting control,1,1,90.0,10.9,1,11.7,Won,Sales Rep 06,True
+PRQ00092,PT018,2025-01-18T08:59,Portal,UAE,Lighting control,1,1,90.0,5.8,2,8.2,Won,Partner desk 2,True
+PRQ00093,PT011,2025-06-04T16:45,Portal,Nigeria,HVAC air outlets,3,0,100.0,18.3,0,5.0,Quoted,Partner desk 1,True
+PRQ00094,PT010,2025-07-18T07:26,Portal,Nigeria,Lighting control,2,1,90.0,50.8,2,6.6,Won,Partner desk 2,True
+PRQ00095,PT006,2025-07-01T13:24,Portal,Bahrain,HVAC air outlets,1,0,100.0,33.1,0,4.1,Quoted,Partner desk 2,True
+PRQ00096,PT011,2025-04-21T16:10,Email,Nigeria,Fans and ventilation,7,0,100.0,8.7,0,3.8,Won,Sales Rep 06,True
+PRQ00097,PT002,2026-10-17T07:16,Portal,KSA,HVAC air outlets,6,0,100.0,25.2,0,5.9,Lost,Sales Rep 06,True
+PRQ00098,PT020,2026-07-04T10:07,Portal,UAE,HVAC air outlets,8,1,90.0,56.4,2,15.1,Quoted,Sales Rep 07,True
+PRQ00099,PT004,2025-05-12T12:10,Portal,Oman,Lighting control,7,3,70.0,17.0,2,11.6,Quoted,Sales Rep 07,True
+PRQ00100,PT019,2025-10-30T12:35,Portal,UAE,Fans and ventilation,3,2,80.0,15.3,2,16.0,Lost,Sales Rep 07,True
+PRQ00101,PT023,2026-05-16T10:05,Email,Kenya,Mixed,3,0,100.0,11.9,0,5.5,Quoted,Partner desk 1,True
+PRQ00102,PT015,2025-06-20T13:45,Email,UAE,HVAC air outlets,2,1,90.0,31.1,3,16.1,Lost,Sales Rep 07,True
+PRQ00103,PT008,2025-01-24T14:18,Email,Kenya,Lighting control,3,1,90.0,4.5,1,6.8,Quoted,Sales Rep 06,True
+PRQ00104,PT016,2026-10-31T16:14,Portal,UAE,HVAC air outlets,5,0,100.0,50.7,0,5.1,Quoted,Partner desk 2,True
+PRQ00105,PT003,2025-12-26T18:03,Portal,KSA,Lighting control,4,1,90.0,17.8,2,13.0,Quoted,Partner desk 1,True
+PRQ00106,PT018,2025-04-19T13:23,Email,UAE,Fans and ventilation,5,1,90.0,16.2,3,6.3,Quoted,Sales Rep 06,True
+PRQ00107,PT009,2026-05-18T07:27,Portal,Kenya,Fans and ventilation,2,0,100.0,6.3,0,7.3,Quoted,Partner desk 1,True
+PRQ00108,PT020,2025-08-26T16:52,Portal,UAE,HVAC air outlets,3,1,90.0,12.5,2,5.3,Quoted,Partner desk 2,True
+PRQ00109,PT024,2026-04-22T16:39,Portal,UAE,HVAC air outlets,1,1,90.0,68.2,2,7.9,Quoted,Partner desk 1,True
+PRQ00110,PT023,2025-11-27T09:51,Email,Kenya,HVAC air outlets,7,1,90.0,25.5,2,10.7,Quoted,Sales Rep 06,True
+PRQ00111,PT013,2026-01-12T12:53,Email,Rwanda,Fans and ventilation,2,0,100.0,25.8,0,3.7,Won,Partner desk 2,True
+PRQ00112,PT012,2025-11-28T08:19,Email,Tanzania,HVAC air outlets,2,0,100.0,13.7,0,8.5,Quoted,Sales Rep 07,True
+PRQ00113,PT002,2025-11-15T18:18,Email,KSA,Lighting control,2,0,100.0,35.9,0,2.4,Quoted,Partner desk 2,True
+PRQ00114,PT009,2026-04-05T12:20,Email,Kenya,HVAC air outlets,1,0,100.0,31.4,0,5.1,Won,Sales Rep 06,True
+PRQ00115,PT024,2025-08-05T16:04,Portal,UAE,HVAC air outlets,4,2,80.0,27.5,3,19.7,Quoted,Sales Rep 06,True
+PRQ00116,PT006,2025-09-18T18:29,Portal,Bahrain,HVAC air outlets,6,0,100.0,40.2,0,8.5,Quoted,Sales Rep 06,True
+PRQ00117,PT004,2026-02-24T08:33,Portal,Oman,HVAC air outlets,3,0,100.0,39.8,0,5.5,Won,Sales Rep 07,True
+PRQ00118,PT020,2026-06-23T18:08,Portal,UAE,HVAC air outlets,1,1,90.0,57.5,2,8.2,Quoted,Partner desk 2,True
+PRQ00119,PT006,2025-03-02T18:57,Portal,Bahrain,Fans and ventilation,2,2,80.0,8.0,2,10.3,Won,Sales Rep 07,True
+PRQ00120,PT008,2026-06-18T13:58,Portal,Kenya,HVAC air outlets,4,1,90.0,10.8,2,14.2,Quoted,Partner desk 2,True
+PRQ00121,PT008,2025-10-24T11:39,Portal,Kenya,HVAC air outlets,5,1,90.0,43.1,2,13.6,Quoted,Partner desk 2,True
+PRQ00122,PT009,2025-09-30T08:03,Portal,Kenya,Fans and ventilation,1,0,100.0,16.3,0,5.8,Quoted,Partner desk 2,True
+PRQ00123,PT018,2025-04-03T18:08,Portal,UAE,HVAC air outlets,2,1,90.0,12.6,1,5.6,Lost,Sales Rep 06,True
+PRQ00124,PT024,2025-09-07T18:20,Email,UAE,Lighting control,7,3,70.0,22.4,2,17.5,Quoted,Sales Rep 06,True
+PRQ00125,PT008,2026-11-01T10:20,Portal,Kenya,Lighting control,8,1,90.0,9.8,1,14.5,Quoted,Partner desk 1,True
+PRQ00126,PT020,2026-02-27T11:00,Portal,UAE,Mixed,5,0,100.0,10.2,0,6.4,Lost,Partner desk 2,True
+PRQ00127,PT009,2025-06-12T09:24,Portal,Kenya,Fans and ventilation,1,2,80.0,21.7,2,11.7,Lost,Partner desk 2,True
+PRQ00128,PT019,2025-07-29T09:33,Email,UAE,Fans and ventilation,2,1,90.0,30.4,1,11.2,Quoted,Sales Rep 06,True
+PRQ00129,PT013,2025-06-09T07:54,Portal,Rwanda,Mixed,5,1,90.0,41.6,2,8.1,Quoted,Sales Rep 06,True
+PRQ00130,PT014,2025-12-27T09:26,Portal,UAE,Mixed,7,1,90.0,5.7,1,5.8,Won,Partner desk 1,True
+PRQ00131,PT021,2026-09-11T15:40,Portal,KSA,HVAC air outlets,7,1,90.0,51.8,2,9.9,Won,Sales Rep 06,True
+PRQ00132,PT009,2025-07-16T16:46,Portal,Kenya,Mixed,8,0,100.0,18.7,0,6.3,Quoted,Partner desk 1,True
+PRQ00133,PT006,2025-01-25T11:03,Portal,Bahrain,Fans and ventilation,3,0,100.0,15.8,0,3.5,Won,Sales Rep 06,True
+PRQ00134,PT009,2025-09-09T07:17,Email,Kenya,Lighting control,3,2,80.0,96.7,2,32.5,Quoted,Partner desk 1,True
+PRQ00135,PT018,2026-06-24T07:56,Portal,UAE,Fans and ventilation,4,1,90.0,19.0,1,3.8,Quoted,Sales Rep 06,True
+PRQ00136,PT024,2025-03-19T15:18,Email,UAE,Fans and ventilation,4,0,100.0,41.8,0,3.9,Lost,Partner desk 2,True
+PRQ00137,PT001,2026-05-26T12:57,Portal,KSA,Mixed,2,0,100.0,18.8,0,10.7,Won,Partner desk 2,True
+PRQ00138,PT023,2025-01-30T08:13,Email,Kenya,Fans and ventilation,6,0,100.0,8.5,0,7.2,Won,Partner desk 2,True
+PRQ00139,PT010,2026-09-26T12:23,Email,Nigeria,Mixed,8,3,70.0,22.5,1,7.0,Won,Partner desk 2,True
+PRQ00140,PT003,2025-02-12T11:51,Email,KSA,Fans and ventilation,5,1,90.0,45.6,2,4.5,Lost,Partner desk 1,True
+PRQ00141,PT013,2025-05-29T14:52,Email,Rwanda,HVAC air outlets,7,0,100.0,4.2,0,5.8,Quoted,Partner desk 1,True
+PRQ00142,PT002,2025-06-10T11:50,Email,KSA,Lighting control,4,1,90.0,29.6,3,9.8,Quoted,Partner desk 1,True
+PRQ00143,PT001,2026-11-13T18:02,Email,KSA,Mixed,1,0,100.0,19.6,0,5.8,Quoted,Sales Rep 06,True
+PRQ00144,PT001,2025-09-01T15:34,Email,KSA,Mixed,4,2,80.0,36.7,1,6.3,Lost,Partner desk 1,True
+PRQ00145,PT009,2025-11-30T11:44,Portal,Kenya,HVAC air outlets,8,1,90.0,9.0,1,10.7,Quoted,Sales Rep 06,True
+PRQ00146,PT011,2025-11-06T15:24,Portal,Nigeria,HVAC air outlets,6,0,100.0,10.0,0,2.9,Lost,Partner desk 1,True
+PRQ00147,PT022,2025-09-30T17:02,Portal,Oman,HVAC air outlets,7,1,90.0,29.4,2,15.2,Won,Sales Rep 06,True
+PRQ00148,PT014,2025-07-01T13:14,Portal,UAE,Fans and ventilation,7,0,100.0,26.4,0,6.4,Quoted,Sales Rep 07,True
+PRQ00149,PT003,2026-02-05T07:00,Portal,KSA,HVAC air outlets,1,0,100.0,17.3,0,5.4,Quoted,Sales Rep 07,True
+PRQ00150,PT019,2026-11-02T16:07,Portal,UAE,Fans and ventilation,7,0,100.0,19.2,0,11.1,Quoted,Partner desk 1,True
+PRQ00151,PT023,2026-03-23T14:36,Email,Kenya,HVAC air outlets,6,1,90.0,95.6,1,4.7,Quoted,Sales Rep 07,True
+PRQ00152,PT019,2026-11-16T11:55,Portal,UAE,HVAC air outlets,2,0,100.0,29.6,0,4.4,Lost,Partner desk 1,True
+PRQ00153,PT008,2026-06-24T11:43,Email,Kenya,Lighting control,5,2,80.0,11.1,1,4.9,Won,Sales Rep 06,True
+PRQ00154,PT012,2025-01-25T17:38,Portal,Tanzania,Lighting control,4,0,100.0,12.7,0,2.7,Quoted,Partner desk 1,True
+PRQ00155,PT012,2025-11-25T11:55,Portal,Tanzania,HVAC air outlets,5,0,100.0,25.7,0,3.7,Won,Sales Rep 07,True
+PRQ00156,PT004,2025-11-26T11:18,Portal,Oman,HVAC air outlets,6,0,100.0,27.0,0,3.4,Lost,Sales Rep 07,True
+PRQ00157,PT009,2025-10-20T12:28,Portal,Kenya,Fans and ventilation,4,0,100.0,8.0,0,8.9,Quoted,Partner desk 1,True
+PRQ00158,PT013,2026-01-08T07:40,Portal,Rwanda,Mixed,2,0,100.0,22.5,0,4.4,Lost,Partner desk 2,True
+PRQ00159,PT001,2025-08-04T08:00,Portal,KSA,Mixed,6,1,90.0,28.4,3,10.5,Lost,Partner desk 1,True
+PRQ00160,PT018,2025-11-12T15:09,Portal,UAE,HVAC air outlets,7,1,90.0,10.0,1,11.0,Quoted,Sales Rep 07,True
+PRQ00161,PT012,2026-04-09T09:45,Portal,Tanzania,HVAC air outlets,6,0,100.0,19.8,0,3.7,Quoted,Partner desk 1,True
+PRQ00162,PT012,2025-02-06T08:32,Email,Tanzania,HVAC air outlets,7,1,90.0,13.2,2,13.6,Lost,Partner desk 2,True
+PRQ00163,PT018,2025-06-07T08:03,Portal,UAE,HVAC air outlets,3,2,80.0,33.9,3,9.9,Lost,Sales Rep 07,True
+PRQ00164,PT013,2025-07-14T16:34,Email,Rwanda,Fans and ventilation,5,0,100.0,27.6,0,6.3,Quoted,Partner desk 1,True
+PRQ00165,PT020,2025-03-03T17:31,Email,UAE,Fans and ventilation,2,0,100.0,74.1,0,6.0,Lost,Partner desk 1,True
+PRQ00166,PT001,2026-10-19T14:05,Portal,KSA,HVAC air outlets,2,1,90.0,15.1,3,9.4,Quoted,Sales Rep 07,True
+PRQ00167,PT019,2025-04-30T14:09,Portal,UAE,Lighting control,5,0,100.0,31.4,0,4.2,Won,Partner desk 1,True
+PRQ00168,PT021,2026-08-25T12:19,Portal,KSA,HVAC air outlets,1,0,100.0,21.3,0,3.2,Won,Sales Rep 06,True
+PRQ00169,PT018,2026-08-27T18:58,Email,UAE,HVAC air outlets,6,1,90.0,113.9,3,17.0,Quoted,Partner desk 2,True
+PRQ00170,PT008,2025-04-23T16:07,Portal,Kenya,HVAC air outlets,2,1,90.0,31.1,2,11.6,Won,Partner desk 1,True
+PRQ00171,PT001,2026-03-18T11:09,Portal,KSA,HVAC air outlets,6,0,100.0,44.0,0,8.1,Won,Partner desk 2,True
+PRQ00172,PT003,2026-09-25T08:59,Portal,KSA,Mixed,1,0,100.0,18.3,0,5.8,Won,Sales Rep 07,True
+PRQ00173,PT012,2026-11-05T13:55,Email,Tanzania,HVAC air outlets,1,0,100.0,32.9,0,3.7,Quoted,Partner desk 2,True
+PRQ00174,PT020,2025-01-10T11:03,Portal,UAE,Mixed,6,1,90.0,24.6,1,4.3,Quoted,Partner desk 1,True
+PRQ00175,PT018,2025-06-16T18:50,Portal,UAE,Mixed,4,1,90.0,53.4,2,20.1,Won,Partner desk 1,True
+PRQ00176,PT024,2026-03-31T15:14,Email,UAE,Mixed,5,1,90.0,93.7,2,8.1,Won,Partner desk 2,True
+PRQ00177,PT020,2026-09-14T18:45,Portal,UAE,Lighting control,5,0,100.0,8.7,0,1.7,Quoted,Sales Rep 07,True
+PRQ00178,PT013,2025-06-22T15:34,Portal,Rwanda,Lighting control,6,0,100.0,5.5,0,6.9,Quoted,Sales Rep 07,True
+PRQ00179,PT015,2025-10-31T15:46,Portal,UAE,Lighting control,1,1,90.0,48.8,2,13.7,Quoted,Partner desk 2,True
+PRQ00180,PT011,2026-11-01T10:37,Portal,Nigeria,Lighting control,2,0,100.0,43.1,0,8.3,Won,Partner desk 1,True
+PRQ00181,PT016,2025-02-09T16:16,Portal,UAE,HVAC air outlets,7,0,100.0,30.6,0,4.4,Quoted,Sales Rep 06,True
+PRQ00182,PT002,2026-10-14T14:28,Portal,KSA,HVAC air outlets,8,1,90.0,26.7,2,7.0,Lost,Partner desk 2,True
+PRQ00183,PT002,2025-06-05T18:48,Portal,KSA,Mixed,5,1,90.0,35.0,3,7.3,Won,Sales Rep 07,True
+PRQ00184,PT022,2025-05-18T11:50,Email,Oman,HVAC air outlets,1,0,100.0,20.9,0,4.4,Quoted,Partner desk 2,True
+PRQ00185,PT016,2026-10-26T16:25,Portal,UAE,HVAC air outlets,7,2,80.0,18.8,1,6.2,Quoted,Partner desk 1,True
+PRQ00186,PT017,2025-04-11T16:04,Portal,UAE,Fans and ventilation,1,0,100.0,21.0,0,2.4,Quoted,Sales Rep 07,True
+PRQ00187,PT012,2026-09-29T08:51,Email,Tanzania,Fans and ventilation,2,1,90.0,33.1,1,7.5,Quoted,Sales Rep 07,True
+PRQ00188,PT024,2025-08-13T14:29,Portal,UAE,HVAC air outlets,1,2,80.0,15.5,2,9.6,Quoted,Sales Rep 06,True
+PRQ00189,PT001,2025-04-29T08:21,Portal,KSA,Mixed,6,0,100.0,22.2,0,9.6,Quoted,Sales Rep 06,True
+PRQ00190,PT001,2025-10-11T12:04,Portal,KSA,Fans and ventilation,4,0,100.0,68.2,0,9.0,Quoted,Sales Rep 06,True
+PRQ00191,PT013,2026-03-07T10:33,Portal,Rwanda,HVAC air outlets,2,0,100.0,11.5,0,5.1,Quoted,Sales Rep 07,True
+PRQ00192,PT015,2026-06-07T13:12,Email,UAE,HVAC air outlets,4,1,90.0,18.0,2,6.9,Lost,Sales Rep 07,True
+PRQ00193,PT011,2026-10-05T12:56,Portal,Nigeria,Lighting control,8,1,90.0,5.8,1,13.1,Quoted,Partner desk 2,True
+PRQ00194,PT010,2025-02-11T16:33,Email,Nigeria,HVAC air outlets,5,1,90.0,19.5,3,7.2,Won,Sales Rep 06,True
+PRQ00195,PT013,2025-10-27T15:28,Portal,Rwanda,Lighting control,3,1,90.0,11.8,3,14.1,Won,Sales Rep 07,True
+PRQ00196,PT009,2025-11-26T16:28,Portal,Kenya,Fans and ventilation,8,0,100.0,25.4,0,2.6,Lost,Sales Rep 07,True
+PRQ00197,PT015,2025-10-14T10:33,Portal,UAE,HVAC air outlets,5,0,100.0,9.5,0,3.8,Quoted,Partner desk 1,True
+PRQ00198,PT017,2026-09-22T14:07,Portal,UAE,Lighting control,6,1,90.0,25.8,2,21.1,Quoted,Sales Rep 07,True
+PRQ00199,PT001,2026-06-05T18:29,Email,KSA,Lighting control,8,1,90.0,37.6,2,8.4,Quoted,Sales Rep 06,True
+PRQ00200,PT015,2025-05-22T07:05,Portal,UAE,HVAC air outlets,3,0,100.0,14.6,0,2.8,Quoted,Sales Rep 06,True
+PRQ00201,PT018,2025-07-28T16:33,Portal,UAE,Lighting control,8,1,90.0,16.1,3,10.2,Quoted,Partner desk 1,True
+PRQ00202,PT022,2025-05-11T09:25,Portal,Oman,Mixed,3,0,100.0,45.6,0,4.9,Quoted,Sales Rep 07,True
+PRQ00203,PT005,2026-04-04T10:32,Portal,Qatar,Mixed,1,0,100.0,30.7,0,8.3,Lost,Sales Rep 07,True
+PRQ00204,PT007,2026-04-20T10:15,Email,Jordan,Lighting control,3,0,100.0,29.6,0,5.0,Quoted,Sales Rep 07,True
+PRQ00205,PT009,2025-04-20T15:30,Portal,Kenya,Mixed,2,0,100.0,17.1,0,4.3,Quoted,Sales Rep 06,True
+PRQ00206,PT007,2025-08-27T09:57,Email,Jordan,Fans and ventilation,5,0,100.0,13.2,0,5.0,Lost,Partner desk 1,True
+PRQ00207,PT006,2026-02-08T10:43,Portal,Bahrain,Lighting control,7,1,90.0,29.6,1,14.3,Lost,Sales Rep 06,True
+PRQ00208,PT012,2026-01-10T16:29,Email,Tanzania,Lighting control,5,0,100.0,20.4,0,4.4,Lost,Sales Rep 06,True
+PRQ00209,PT007,2026-09-02T18:58,Email,Jordan,HVAC air outlets,7,0,100.0,11.5,0,4.0,Quoted,Sales Rep 07,True
+PRQ00210,PT019,2025-05-12T13:18,Portal,UAE,Lighting control,5,3,70.0,7.7,3,18.7,Lost,Sales Rep 07,True
+PRQ00211,PT009,2026-03-07T17:09,Email,Kenya,Mixed,8,0,100.0,41.7,0,8.6,Quoted,Partner desk 1,True
+PRQ00212,PT013,2026-06-26T10:32,Portal,Rwanda,HVAC air outlets,8,0,100.0,20.1,0,9.1,Lost,Sales Rep 07,True
+PRQ00213,PT012,2025-01-20T07:33,Email,Tanzania,Mixed,5,0,100.0,10.8,0,9.8,Lost,Partner desk 1,True
+PRQ00214,PT014,2025-05-05T13:49,Portal,UAE,HVAC air outlets,5,1,90.0,37.4,2,11.1,Quoted,Partner desk 1,True
+PRQ00215,PT016,2026-08-19T17:51,Portal,UAE,Mixed,8,1,90.0,6.5,2,15.7,Quoted,Partner desk 1,True
+PRQ00216,PT008,2026-05-21T10:16,Portal,Kenya,HVAC air outlets,2,0,100.0,5.4,0,6.4,Won,Sales Rep 06,True
+PRQ00217,PT010,2026-01-01T13:55,Portal,Nigeria,Lighting control,7,0,100.0,10.1,0,2.5,Quoted,Partner desk 2,True
+PRQ00218,PT005,2026-03-22T10:01,Portal,Qatar,Mixed,8,0,100.0,26.7,0,8.2,Quoted,Partner desk 1,True
+PRQ00219,PT009,2026-01-28T12:48,Portal,Kenya,Mixed,7,2,80.0,22.1,1,26.4,Quoted,Sales Rep 06,True
+PRQ00220,PT010,2026-04-24T18:11,Portal,Nigeria,Fans and ventilation,5,0,100.0,46.8,0,3.3,Lost,Partner desk 2,True
+PRQ00221,PT002,2025-07-01T08:10,Portal,KSA,HVAC air outlets,3,2,80.0,29.6,1,7.6,Quoted,Sales Rep 06,True
+PRQ00222,PT004,2026-02-10T11:53,Portal,Oman,HVAC air outlets,8,1,90.0,11.6,2,13.2,Won,Sales Rep 06,True
+PRQ00223,PT015,2025-03-21T07:17,Portal,UAE,Lighting control,2,2,80.0,52.7,1,10.7,Won,Partner desk 1,True
+PRQ00224,PT006,2025-02-18T07:28,Portal,Bahrain,HVAC air outlets,6,0,100.0,6.1,0,4.1,Lost,Sales Rep 07,True
+PRQ00225,PT003,2025-04-25T10:50,Portal,KSA,Fans and ventilation,5,1,90.0,34.1,2,10.3,Quoted,Partner desk 1,True
+PRQ00226,PT021,2025-05-08T13:13,Portal,KSA,Fans and ventilation,7,0,100.0,36.3,0,8.2,Quoted,Sales Rep 07,True
+PRQ00227,PT016,2025-10-14T08:52,Email,UAE,HVAC air outlets,4,1,90.0,30.2,2,9.8,Quoted,Sales Rep 07,True
+PRQ00228,PT024,2026-05-27T08:44,Portal,UAE,Lighting control,8,1,90.0,18.9,2,9.7,Lost,Sales Rep 07,True
+PRQ00229,PT005,2026-01-24T09:25,Portal,Qatar,Mixed,3,1,90.0,28.0,2,9.7,Quoted,Partner desk 1,True
+PRQ00230,PT022,2025-08-27T15:57,Portal,Oman,Lighting control,8,1,90.0,10.1,2,10.4,Won,Sales Rep 07,True
+PRQ00231,PT008,2025-06-01T11:29,Portal,Kenya,HVAC air outlets,1,0,100.0,9.1,0,8.0,Won,Sales Rep 07,True
+PRQ00232,PT014,2026-05-20T15:03,Portal,UAE,Fans and ventilation,7,0,100.0,19.0,0,3.2,Quoted,Sales Rep 06,True
+PRQ00233,PT021,2025-02-21T08:22,Portal,KSA,HVAC air outlets,2,1,90.0,28.4,3,9.4,Quoted,Sales Rep 06,True
+PRQ00234,PT024,2026-03-05T12:27,Portal,UAE,Lighting control,6,0,100.0,65.5,0,4.2,Quoted,Sales Rep 06,True
+PRQ00235,PT015,2025-01-29T10:07,Portal,UAE,HVAC air outlets,5,1,90.0,45.7,1,12.9,Won,Partner desk 2,True
+PRQ00236,PT009,2026-04-20T13:56,Portal,Kenya,Fans and ventilation,1,1,90.0,106.6,3,28.8,Quoted,Sales Rep 07,True
+PRQ00237,PT012,2025-11-09T15:07,Portal,Tanzania,Lighting control,3,1,90.0,47.3,1,10.1,Quoted,Partner desk 2,True
+PRQ00238,PT007,2026-11-26T09:19,Portal,Jordan,HVAC air outlets,3,2,80.0,10.8,2,,Info requested,Partner desk 2,True
+PRQ00239,PT017,2025-05-21T07:24,Portal,UAE,Mixed,1,0,100.0,56.1,0,5.2,Quoted,Sales Rep 07,True
+PRQ00240,PT005,2026-10-13T13:42,Portal,Qatar,Mixed,5,0,100.0,66.1,0,7.1,Quoted,Sales Rep 06,True
+PRQ00241,PT020,2026-08-15T17:50,Portal,UAE,HVAC air outlets,6,1,90.0,20.4,1,5.2,Quoted,Sales Rep 06,True
+PRQ00242,PT012,2025-08-07T15:36,Portal,Tanzania,HVAC air outlets,5,1,90.0,16.1,1,4.5,Lost,Partner desk 2,True
+PRQ00243,PT020,2025-03-05T15:46,Email,UAE,Fans and ventilation,6,0,100.0,42.1,0,5.3,Won,Partner desk 2,True
+PRQ00244,PT009,2026-03-09T15:28,Email,Kenya,HVAC air outlets,2,1,90.0,9.6,1,8.0,Lost,Partner desk 1,True
+PRQ00245,PT024,2025-11-23T14:51,Portal,UAE,Lighting control,8,1,90.0,7.9,3,11.9,Won,Sales Rep 06,True
+PRQ00246,PT005,2026-11-30T12:53,Portal,Qatar,HVAC air outlets,3,0,100.0,17.2,0,,Complete,Sales Rep 06,True
+PRQ00247,PT004,2026-02-14T13:36,Portal,Oman,Lighting control,7,0,100.0,37.9,0,10.1,Won,Sales Rep 06,True
+PRQ00248,PT021,2026-01-19T08:03,Portal,KSA,Mixed,8,0,100.0,47.3,0,2.2,Won,Sales Rep 06,True
+PRQ00249,PT021,2026-11-21T15:21,Portal,KSA,Mixed,2,0,100.0,15.4,0,5.4,Quoted,Sales Rep 07,True
+PRQ00250,PT023,2026-09-28T16:05,Portal,Kenya,Mixed,5,1,90.0,15.8,2,10.1,Quoted,Partner desk 2,True
+PRQ00251,PT007,2025-05-06T18:52,Email,Jordan,HVAC air outlets,1,1,90.0,13.0,1,6.5,Quoted,Partner desk 2,True
+PRQ00252,PT012,2026-11-21T17:45,Email,Tanzania,HVAC air outlets,3,0,100.0,13.2,0,13.7,Quoted,Partner desk 2,True
+PRQ00253,PT013,2026-07-06T18:48,Portal,Rwanda,HVAC air outlets,2,1,90.0,26.6,2,8.8,Lost,Partner desk 1,True
+PRQ00254,PT007,2026-08-13T17:23,Email,Jordan,Fans and ventilation,1,0,100.0,88.7,0,6.7,Quoted,Partner desk 2,True
+PRQ00255,PT008,2025-11-13T16:43,Portal,Kenya,Mixed,5,0,100.0,18.3,0,3.1,Quoted,Sales Rep 07,True
+PRQ00256,PT008,2025-07-29T12:15,Email,Kenya,Fans and ventilation,7,1,90.0,11.1,3,16.7,Quoted,Sales Rep 06,True
+PRQ00257,PT018,2025-11-18T13:43,Portal,UAE,Mixed,8,2,80.0,31.6,1,4.9,Lost,Partner desk 2,True
+PRQ00258,PT006,2026-01-30T08:34,Portal,Bahrain,Lighting control,6,0,100.0,14.3,0,4.4,Quoted,Sales Rep 06,True
+PRQ00259,PT019,2026-01-23T16:25,Portal,UAE,HVAC air outlets,2,0,100.0,45.1,0,7.8,Quoted,Sales Rep 06,True
+PRQ00260,PT017,2026-09-29T09:15,Portal,UAE,Fans and ventilation,6,1,90.0,8.4,1,4.2,Quoted,Partner desk 2,True
+PRQ00261,PT011,2026-01-10T14:34,Portal,Nigeria,Lighting control,7,2,80.0,22.1,1,5.7,Lost,Sales Rep 06,True
+PRQ00262,PT015,2026-08-06T11:31,Portal,UAE,Mixed,4,1,90.0,40.2,1,6.1,Lost,Partner desk 2,True
+PRQ00263,PT016,2025-07-12T16:57,Portal,UAE,HVAC air outlets,3,0,100.0,6.5,0,6.7,Quoted,Partner desk 1,True
+PRQ00264,PT021,2026-03-16T12:09,Email,KSA,Fans and ventilation,3,0,100.0,20.3,0,5.4,Won,Partner desk 2,True
+PRQ00265,PT018,2026-06-07T10:45,Portal,UAE,HVAC air outlets,5,0,100.0,14.1,0,5.2,Quoted,Partner desk 2,True
+PRQ00266,PT017,2026-06-04T15:33,Portal,UAE,HVAC air outlets,6,2,80.0,45.3,1,4.3,Lost,Partner desk 1,True
+PRQ00267,PT022,2026-06-04T18:30,Portal,Oman,HVAC air outlets,4,0,100.0,34.1,0,2.5,Quoted,Partner desk 2,True
+PRQ00268,PT016,2026-11-26T11:14,Portal,UAE,Mixed,2,1,90.0,64.2,1,3.5,Lost,Sales Rep 06,True
+PRQ00269,PT003,2026-11-12T18:24,Portal,KSA,Lighting control,8,1,90.0,26.6,1,5.7,Won,Sales Rep 06,True
+PRQ00270,PT003,2025-06-25T15:47,Portal,KSA,HVAC air outlets,2,0,100.0,20.5,0,6.8,Lost,Partner desk 2,True
+PRQ00271,PT002,2026-04-23T18:12,Email,KSA,HVAC air outlets,8,1,90.0,14.9,1,14.8,Quoted,Sales Rep 07,True
+PRQ00272,PT002,2026-06-12T11:19,Portal,KSA,Fans and ventilation,2,1,90.0,63.5,1,9.1,Quoted,Sales Rep 07,True
+PRQ00273,PT023,2025-08-14T09:22,Email,Kenya,Mixed,8,0,100.0,42.0,0,13.9,Quoted,Partner desk 1,True
+PRQ00274,PT001,2026-06-30T16:14,Portal,KSA,HVAC air outlets,4,2,80.0,8.5,3,9.9,Quoted,Partner desk 1,True
+PRQ00275,PT010,2026-11-01T11:06,Portal,Nigeria,HVAC air outlets,7,1,90.0,21.1,1,4.7,Quoted,Sales Rep 07,True
+PRQ00276,PT020,2026-08-20T16:05,Portal,UAE,Lighting control,1,1,90.0,9.1,1,15.6,Won,Partner desk 1,True
+PRQ00277,PT019,2025-03-31T13:03,Portal,UAE,HVAC air outlets,8,1,90.0,23.4,3,11.7,Won,Partner desk 1,True
+PRQ00278,PT021,2026-08-17T18:50,Email,KSA,HVAC air outlets,1,1,90.0,22.0,1,3.0,Quoted,Partner desk 1,True
+PRQ00279,PT022,2026-04-27T16:50,Portal,Oman,Mixed,1,1,90.0,32.7,1,5.0,Lost,Sales Rep 06,True
+PRQ00280,PT018,2025-05-07T08:16,Portal,UAE,Mixed,2,1,90.0,42.1,1,4.7,Lost,Partner desk 2,True
+PRQ00281,PT010,2025-04-10T12:27,Portal,Nigeria,Fans and ventilation,3,1,90.0,21.5,3,15.3,Won,Sales Rep 07,True
+PRQ00282,PT009,2026-04-25T10:51,Portal,Kenya,HVAC air outlets,2,3,70.0,10.5,1,4.6,Won,Partner desk 2,True
+PRQ00283,PT005,2025-08-26T15:30,Portal,Qatar,HVAC air outlets,2,0,100.0,9.3,0,4.8,Won,Partner desk 1,True
+PRQ00284,PT015,2025-09-07T16:41,Portal,UAE,HVAC air outlets,1,1,90.0,4.5,1,6.2,Quoted,Sales Rep 07,True
+PRQ00285,PT024,2025-02-22T16:43,Portal,UAE,HVAC air outlets,5,0,100.0,8.0,0,4.1,Quoted,Sales Rep 06,True
+PRQ00286,PT003,2026-08-08T13:49,Email,KSA,HVAC air outlets,2,0,100.0,43.6,0,3.3,Quoted,Partner desk 2,True
+PRQ00287,PT011,2026-03-24T08:12,Portal,Nigeria,HVAC air outlets,5,2,80.0,88.3,3,19.1,Quoted,Partner desk 2,True
+PRQ00288,PT003,2026-02-28T15:58,Email,KSA,HVAC air outlets,3,0,100.0,72.6,0,12.5,Won,Partner desk 1,True
+PRQ00289,PT019,2025-12-18T08:54,Portal,UAE,Fans and ventilation,1,1,90.0,26.6,1,12.7,Quoted,Partner desk 2,True
+PRQ00290,PT003,2026-07-22T07:17,Portal,KSA,HVAC air outlets,3,0,100.0,24.7,0,8.5,Quoted,Sales Rep 07,True
+PRQ00291,PT002,2026-03-06T17:10,Portal,KSA,Mixed,7,0,100.0,27.1,0,2.9,Quoted,Partner desk 2,True
+PRQ00292,PT014,2026-01-24T09:29,Portal,UAE,Mixed,4,0,100.0,17.1,0,8.7,Won,Partner desk 2,True
+PRQ00293,PT009,2025-06-28T09:50,Portal,Kenya,Lighting control,4,0,100.0,33.4,0,2.8,Quoted,Sales Rep 07,True
+PRQ00294,PT013,2026-02-04T12:32,Portal,Rwanda,Fans and ventilation,2,0,100.0,25.7,0,4.4,Quoted,Partner desk 2,True
+PRQ00295,PT015,2026-04-24T10:59,Portal,UAE,HVAC air outlets,4,0,100.0,4.7,0,5.1,Lost,Partner desk 2,True
+PRQ00296,PT007,2025-09-10T15:36,Email,Jordan,HVAC air outlets,2,2,80.0,24.7,2,23.3,Quoted,Sales Rep 06,True
+PRQ00297,PT004,2026-09-17T15:36,Portal,Oman,Mixed,5,0,100.0,17.2,0,11.1,Quoted,Partner desk 1,True
+PRQ00298,PT018,2025-06-22T16:12,Portal,UAE,Mixed,5,0,100.0,26.7,0,5.7,Quoted,Sales Rep 07,True
+PRQ00299,PT001,2025-07-25T12:22,Portal,KSA,Fans and ventilation,6,0,100.0,7.5,0,7.0,Lost,Sales Rep 07,True
+PRQ00300,PT011,2026-02-16T13:59,Portal,Nigeria,HVAC air outlets,4,1,90.0,16.7,2,19.7,Quoted,Partner desk 1,True
+PRQ00301,PT016,2026-05-20T13:54,Portal,UAE,Fans and ventilation,4,0,100.0,18.1,0,6.7,Quoted,Sales Rep 06,True
+PRQ00302,PT016,2025-05-23T14:25,Portal,UAE,HVAC air outlets,5,0,100.0,32.1,0,10.9,Quoted,Partner desk 2,True
+PRQ00303,PT006,2025-10-15T11:19,Portal,Bahrain,Mixed,6,2,80.0,19.2,1,5.4,Lost,Partner desk 2,True
+PRQ00304,PT004,2025-01-31T13:22,Portal,Oman,HVAC air outlets,2,0,100.0,17.0,0,5.1,Quoted,Sales Rep 07,True
+PRQ00305,PT020,2025-06-24T11:41,Portal,UAE,HVAC air outlets,2,1,90.0,22.3,2,13.5,Quoted,Partner desk 1,True
+PRQ00306,PT009,2026-09-01T17:02,Email,Kenya,HVAC air outlets,5,0,100.0,12.4,0,2.9,Won,Sales Rep 07,True
+PRQ00307,PT017,2025-09-08T13:43,Portal,UAE,Mixed,3,1,90.0,93.2,1,4.7,Lost,Sales Rep 06,True
+PRQ00308,PT001,2025-12-19T07:15,Portal,KSA,HVAC air outlets,3,1,90.0,47.2,3,9.2,Quoted,Sales Rep 06,True
+PRQ00309,PT008,2026-02-16T18:41,Portal,Kenya,Mixed,8,0,100.0,30.0,0,8.3,Quoted,Partner desk 1,True
+PRQ00310,PT003,2026-03-27T09:15,Portal,KSA,Fans and ventilation,6,2,80.0,37.5,2,6.8,Quoted,Partner desk 2,True
+PRQ00311,PT020,2025-11-03T11:01,Portal,UAE,HVAC air outlets,3,0,100.0,29.8,0,6.4,Quoted,Partner desk 2,True
+PRQ00312,PT004,2025-02-08T09:42,Email,Oman,Mixed,5,0,100.0,30.6,0,11.5,Won,Sales Rep 07,True
+PRQ00313,PT015,2026-10-23T14:59,Portal,UAE,Mixed,2,0,100.0,24.9,0,7.0,Quoted,Partner desk 2,True
+PRQ00314,PT020,2025-06-21T11:06,Portal,UAE,HVAC air outlets,6,0,100.0,46.3,0,4.9,Won,Sales Rep 07,True
+PRQ00315,PT016,2026-03-23T08:55,Portal,UAE,Mixed,2,2,80.0,22.4,2,10.7,Lost,Sales Rep 06,True
+PRQ00316,PT020,2026-11-06T07:46,Portal,UAE,HVAC air outlets,4,0,100.0,23.2,0,7.2,Won,Partner desk 1,True
+PRQ00317,PT011,2025-09-22T11:37,Email,Nigeria,HVAC air outlets,1,0,100.0,22.5,0,3.7,Won,Sales Rep 07,True
+PRQ00318,PT005,2026-08-08T14:41,Portal,Qatar,HVAC air outlets,8,1,90.0,78.2,3,22.8,Quoted,Sales Rep 06,True
+PRQ00319,PT013,2026-09-25T14:30,Portal,Rwanda,HVAC air outlets,1,1,90.0,9.7,1,5.5,Lost,Sales Rep 07,True
+PRQ00320,PT024,2025-03-09T17:34,Portal,UAE,Lighting control,6,0,100.0,15.8,0,6.7,Quoted,Sales Rep 07,True
+PRQ00321,PT006,2025-12-22T09:54,Email,Bahrain,Lighting control,3,0,100.0,17.3,0,9.8,Quoted,Sales Rep 07,True
+PRQ00322,PT019,2026-05-15T09:13,Portal,UAE,HVAC air outlets,5,0,100.0,28.7,0,9.8,Quoted,Sales Rep 07,True
+PRQ00323,PT018,2026-02-18T13:54,Portal,UAE,Fans and ventilation,3,0,100.0,55.2,0,6.2,Won,Sales Rep 07,True
+PRQ00324,PT023,2025-08-02T17:58,Email,Kenya,Mixed,7,1,90.0,47.1,2,8.6,Quoted,Sales Rep 06,True
+PRQ00325,PT019,2026-01-07T17:19,Portal,UAE,HVAC air outlets,3,2,80.0,15.9,1,11.3,Quoted,Sales Rep 06,True
+PRQ00326,PT013,2025-02-08T18:46,Portal,Rwanda,HVAC air outlets,7,1,90.0,32.4,2,20.4,Lost,Partner desk 2,True
+PRQ00327,PT008,2025-04-09T14:03,Portal,Kenya,HVAC air outlets,1,0,100.0,8.9,0,3.8,Quoted,Sales Rep 07,True
+PRQ00328,PT011,2025-01-21T10:09,Portal,Nigeria,HVAC air outlets,8,0,100.0,18.4,0,1.9,Quoted,Sales Rep 07,True
+PRQ00329,PT005,2026-07-22T18:09,Email,Qatar,Mixed,3,1,90.0,17.5,3,10.4,Won,Partner desk 1,True
+PRQ00330,PT023,2025-02-17T14:16,Portal,Kenya,Lighting control,3,2,80.0,36.0,2,11.1,Won,Sales Rep 06,True

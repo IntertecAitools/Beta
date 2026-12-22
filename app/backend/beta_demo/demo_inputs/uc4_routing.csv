@@ -1,0 +1,5 @@
+scope,use_case,screen,owner,rule
+HVAC air outlets,UC1B,uc1b-schedule,Sales Rep 07,"Demo rule: HVAC outlets go to air outlet selection (UC1B); owner = the most frequent handler of this scope in ptl_request (41 of 147)"
+Lighting control,UC1A,uc1a,Sales Rep 06,"Demo rule: lighting control starts with the drawing take-off (UC1A, then UC2 SCH and UC3); owner = the most frequent handler of this scope in ptl_request (19 of 58)"
+Fans and ventilation,UC3,uc3-costing,Sales Rep 07,"Demo rule: no fan selection tool is built, so fans go straight to costing (UC3); owner = the most frequent handler of this scope in ptl_request (19 of 62)"
+Mixed,UC1A,uc1a,Partner desk 1,"Demo rule: mixed scopes start with the drawing take-off (UC1A); owner = the most frequent handler of this scope in ptl_request (17 of 63, tied with Sales Rep 07; ties go to the first name alphabetically)"

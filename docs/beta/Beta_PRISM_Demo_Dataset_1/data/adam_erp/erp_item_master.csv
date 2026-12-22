@@ -1,0 +1,131 @@
+item_id,item_code,description,division,category,family,brand,model_code,size,uom,origin,supplier_list_price_aed,supplier_discount_pct,customs_pct,std_cost_aed,list_price_aed,lead_time_days,price_source,active
+1001,GR-SAR-150X150,"Supply air register, double deflection with OBD 150x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,150x150,EA,Local,,,,48.65,90.45,10,synthetic,True
+1002,GR-SAR-200X150,"Supply air register, double deflection with OBD 200x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,200x150,EA,Local,,,,59.92,102.6,10,synthetic,True
+1003,GR-SAR-300X150,"Supply air register, double deflection with OBD 300x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,300x150,EA,Local,,,,71.92,126.9,10,synthetic,True
+1004,GR-SAR-300X200,"Supply air register, double deflection with OBD 300x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,300x200,EA,Local,,,,84.23,151.2,10,synthetic,True
+1005,GR-SAR-400X200,"Supply air register, double deflection with OBD 400x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,400x200,EA,Local,,,,101.99,183.6,10,synthetic,True
+1006,GR-SAR-450X150,"Supply air register, double deflection with OBD 450x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,450x150,EA,Local,,,,97.86,163.35,10,synthetic,True
+1007,GR-SAR-600X200,"Supply air register, double deflection with OBD 600x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,600x200,EA,Local,,,,151.65,248.4,10,synthetic,True
+1008,GR-SAR-600X300,"Supply air register, double deflection with OBD 600x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,600x300,EA,Local,,,,185.84,345.6,10,synthetic,True
+1009,GR-SAR-800X300,"Supply air register, double deflection with OBD 800x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,800x300,EA,Local,,,,259.16,442.8,10,synthetic,True
+1010,GR-SAR-1000X400,"Supply air register, double deflection with OBD 1000x400 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAR,1000x400,EA,Local,,,,385.98,702.0,10,synthetic,True
+1011,GR-SAG-150X150,"Supply air grille, double deflection 150x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,150x150,EA,Local,,,,41.32,67.0,10,synthetic,True
+1012,GR-SAG-200X150,"Supply air grille, double deflection 200x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,200x150,EA,Local,,,,46.51,76.0,10,synthetic,True
+1013,GR-SAG-300X150,"Supply air grille, double deflection 300x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,300x150,EA,Local,,,,54.86,94.0,10,synthetic,True
+1014,GR-SAG-300X200,"Supply air grille, double deflection 300x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,300x200,EA,Local,,,,66.67,112.0,10,synthetic,True
+1015,GR-SAG-400X200,"Supply air grille, double deflection 400x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,400x200,EA,Local,,,,77.73,136.0,10,synthetic,True
+1016,GR-SAG-450X150,"Supply air grille, double deflection 450x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,450x150,EA,Local,,,,72.91,121.0,10,synthetic,True
+1017,GR-SAG-600X200,"Supply air grille, double deflection 600x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,600x200,EA,Local,,,,103.93,184.0,10,synthetic,True
+1018,GR-SAG-600X300,"Supply air grille, double deflection 600x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,600x300,EA,Local,,,,141.79,256.0,10,synthetic,True
+1019,GR-SAG-800X300,"Supply air grille, double deflection 800x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,800x300,EA,Local,,,,179.68,328.0,10,synthetic,True
+1020,GR-SAG-1000X400,"Supply air grille, double deflection 1000x400 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,SAG,1000x400,EA,Local,,,,282.17,520.0,10,synthetic,True
+1021,GR-RAR-150X150,"Return air register with OBD 150x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,150x150,EA,Local,,,,47.95,83.75,10,synthetic,True
+1022,GR-RAR-200X150,"Return air register with OBD 200x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,200x150,EA,Local,,,,53.49,95.0,10,synthetic,True
+1023,GR-RAR-300X150,"Return air register with OBD 300x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,300x150,EA,Local,,,,68.89,117.5,10,synthetic,True
+1024,GR-RAR-300X200,"Return air register with OBD 300x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,300x200,EA,Local,,,,72.98,140.0,10,synthetic,True
+1025,GR-RAR-400X200,"Return air register with OBD 400x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,400x200,EA,Local,,,,96.01,170.0,10,synthetic,True
+1026,GR-RAR-450X150,"Return air register with OBD 450x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,450x150,EA,Local,,,,84.17,151.25,10,synthetic,True
+1027,GR-RAR-600X200,"Return air register with OBD 600x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,600x200,EA,Local,,,,124.09,230.0,10,synthetic,True
+1028,GR-RAR-600X300,"Return air register with OBD 600x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,600x300,EA,Local,,,,185.44,320.0,10,synthetic,True
+1029,GR-RAR-800X300,"Return air register with OBD 800x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,800x300,EA,Local,,,,231.05,410.0,10,synthetic,True
+1030,GR-RAR-1000X400,"Return air register with OBD 1000x400 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAR,1000x400,EA,Local,,,,357.5,650.0,10,synthetic,True
+1031,GR-RAG-150X150,"Return air grille, fixed blade 150x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,150x150,EA,Local,,,,32.62,60.3,10,synthetic,True
+1032,GR-RAG-200X150,"Return air grille, fixed blade 200x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,200x150,EA,Local,,,,41.55,68.4,10,synthetic,True
+1033,GR-RAG-300X150,"Return air grille, fixed blade 300x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,300x150,EA,Local,,,,50.74,84.6,10,synthetic,True
+1034,GR-RAG-300X200,"Return air grille, fixed blade 300x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,300x200,EA,Local,,,,58.53,100.8,10,synthetic,True
+1035,GR-RAG-400X200,"Return air grille, fixed blade 400x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,400x200,EA,Local,,,,67.87,122.4,10,synthetic,True
+1036,GR-RAG-450X150,"Return air grille, fixed blade 450x150 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,450x150,EA,Local,,,,66.94,108.9,10,synthetic,True
+1037,GR-RAG-600X200,"Return air grille, fixed blade 600x200 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,600x200,EA,Local,,,,95.44,165.6,10,synthetic,True
+1038,GR-RAG-600X300,"Return air grille, fixed blade 600x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,600x300,EA,Local,,,,129.78,230.4,10,synthetic,True
+1039,GR-RAG-800X300,"Return air grille, fixed blade 800x300 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,800x300,EA,Local,,,,180.09,295.2,10,synthetic,True
+1040,GR-RAG-1000X400,"Return air grille, fixed blade 1000x400 mm, aluminium, powder coated",Manufacture,Grilles & Registers,Grilles & Registers,Beta,RAG,1000x400,EA,Local,,,,258.31,468.0,10,synthetic,True
+1041,LG-SLRB12,"Linear grille SLRB12, hidden frame, per metre",Manufacture,Linear Grilles & Registers,Linear Grilles,Beta,SLRB12,per m,M,Local,,,,126.65,220.0,12,synthetic,True
+1042,LG-SLG12,"Linear grille SLG12, hidden frame, per metre",Manufacture,Linear Grilles & Registers,Linear Grilles,Beta,SLG12,per m,M,Local,,,,98.12,180.0,12,synthetic,True
+1043,LG-SLRB16,"Linear grille SLRB16, hidden frame, per metre",Manufacture,Linear Grilles & Registers,Linear Grilles,Beta,SLRB16,per m,M,Local,,,,135.23,250.0,12,synthetic,True
+1044,LG-SLG16,"Linear grille SLG16, hidden frame, per metre",Manufacture,Linear Grilles & Registers,Linear Grilles,Beta,SLG16,per m,M,Local,,,,115.21,200.0,12,synthetic,True
+1045,LS-SLD45-1S-1000,"Linear slot diffuser SLD45, 1 slot, 20 mm, 1000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,1000x1S-20,EA,Local,,,,125.47,240.0,14,synthetic,True
+1046,LS-SLD45-1S-1500,"Linear slot diffuser SLD45, 1 slot, 20 mm, 1500 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,1500x1S-20,EA,Local,,,,181.27,330.0,14,synthetic,True
+1047,LS-SLD45-1S-2000,"Linear slot diffuser SLD45, 1 slot, 20 mm, 2000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,2000x1S-20,EA,Local,,,,234.36,420.0,14,synthetic,True
+1048,LS-SLD45-2S-1000,"Linear slot diffuser SLD45, 2 slot, 20 mm, 1000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,1000x2S-20,EA,Local,,,,160.86,310.0,14,synthetic,True
+1049,LS-SLD45-2S-1500,"Linear slot diffuser SLD45, 2 slot, 20 mm, 1500 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,1500x2S-20,EA,Local,,,,249.31,435.0,14,synthetic,True
+1050,LS-SLD45-2S-2000,"Linear slot diffuser SLD45, 2 slot, 20 mm, 2000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,2000x2S-20,EA,Local,,,,310.72,560.0,14,synthetic,True
+1051,LS-SLD45-3S-1000,"Linear slot diffuser SLD45, 3 slot, 20 mm, 1000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,1000x3S-20,EA,Local,,,,213.62,380.0,14,synthetic,True
+1052,LS-SLD45-3S-1500,"Linear slot diffuser SLD45, 3 slot, 20 mm, 1500 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,1500x3S-20,EA,Local,,,,290.1,540.0,14,synthetic,True
+1053,LS-SLD45-3S-2000,"Linear slot diffuser SLD45, 3 slot, 20 mm, 2000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,SLD45,2000x3S-20,EA,Local,,,,379.41,700.0,14,synthetic,True
+1054,LS-RLD45-1S-1000,"Linear slot diffuser RLD45, 1 slot, 20 mm, 1000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,1000x1S-20,EA,Local,,,,121.99,222.0,14,synthetic,True
+1055,LS-RLD45-1S-1500,"Linear slot diffuser RLD45, 1 slot, 20 mm, 1500 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,1500x1S-20,EA,Local,,,,165.74,303.0,14,synthetic,True
+1056,LS-RLD45-1S-2000,"Linear slot diffuser RLD45, 1 slot, 20 mm, 2000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,2000x1S-20,EA,Local,,,,217.94,384.0,14,synthetic,True
+1057,LS-RLD45-2S-1000,"Linear slot diffuser RLD45, 2 slot, 20 mm, 1000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,1000x2S-20,EA,Local,,,,158.95,285.0,14,synthetic,True
+1058,LS-RLD45-2S-1500,"Linear slot diffuser RLD45, 2 slot, 20 mm, 1500 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,1500x2S-20,EA,Local,,,,215.3,397.5,14,synthetic,True
+1059,LS-RLD45-2S-2000,"Linear slot diffuser RLD45, 2 slot, 20 mm, 2000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,2000x2S-20,EA,Local,,,,255.09,510.0,14,synthetic,True
+1060,LS-RLD45-3S-1000,"Linear slot diffuser RLD45, 3 slot, 20 mm, 1000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,1000x3S-20,EA,Local,,,,201.63,348.0,14,synthetic,True
+1061,LS-RLD45-3S-1500,"Linear slot diffuser RLD45, 3 slot, 20 mm, 1500 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,1500x3S-20,EA,Local,,,,271.55,492.0,14,synthetic,True
+1062,LS-RLD45-3S-2000,"Linear slot diffuser RLD45, 3 slot, 20 mm, 2000 mm with plenum",Manufacture,Linear Slot Diffusers,Linear Slot Diffusers,Beta,RLD45,2000x3S-20,EA,Local,,,,338.77,636.0,14,synthetic,True
+1063,CD-4WSAD-150X150,"Ceiling diffuser 4WSAD, 4-way, 150x150 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,150x150,EA,Local,,,,59.12,107.5,10,synthetic,True
+1064,CD-4WSAD-225X225,"Ceiling diffuser 4WSAD, 4-way, 225x225 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,225x225,EA,Local,,,,69.08,135.62,10,synthetic,True
+1065,CD-4WSAD-300X300,"Ceiling diffuser 4WSAD, 4-way, 300x300 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,300x300,EA,Local,,,,103.33,175.0,10,synthetic,True
+1066,CD-4WSAD-375X375,"Ceiling diffuser 4WSAD, 4-way, 375x375 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,375x375,EA,Local,,,,135.14,225.62,10,synthetic,True
+1067,CD-4WSAD-450X450,"Ceiling diffuser 4WSAD, 4-way, 450x450 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,450x450,EA,Local,,,,145.44,287.5,10,synthetic,True
+1068,CD-4WSAD-525X525,"Ceiling diffuser 4WSAD, 4-way, 525x525 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,525x525,EA,Local,,,,193.23,360.62,10,synthetic,True
+1069,CD-4WSAD-600X600,"Ceiling diffuser 4WSAD, 4-way, 600x600 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,600x600,EA,Local,,,,254.99,445.0,10,synthetic,True
+1070,CD-4WSAD-600X300,"Ceiling diffuser 4WSAD, 4-way, 600x300 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WSAD,600x300,EA,Local,,,,140.83,265.0,10,synthetic,True
+1071,CD-4WRAD-150X150,"Ceiling diffuser 4WRAD, 4-way, 150x150 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,150x150,EA,Local,,,,53.86,96.75,10,synthetic,True
+1072,CD-4WRAD-225X225,"Ceiling diffuser 4WRAD, 4-way, 225x225 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,225x225,EA,Local,,,,66.12,122.06,10,synthetic,True
+1073,CD-4WRAD-300X300,"Ceiling diffuser 4WRAD, 4-way, 300x300 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,300x300,EA,Local,,,,90.94,157.5,10,synthetic,True
+1074,CD-4WRAD-375X375,"Ceiling diffuser 4WRAD, 4-way, 375x375 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,375x375,EA,Local,,,,120.99,203.06,10,synthetic,True
+1075,CD-4WRAD-450X450,"Ceiling diffuser 4WRAD, 4-way, 450x450 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,450x450,EA,Local,,,,152.36,258.75,10,synthetic,True
+1076,CD-4WRAD-525X525,"Ceiling diffuser 4WRAD, 4-way, 525x525 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,525x525,EA,Local,,,,182.43,324.56,10,synthetic,True
+1077,CD-4WRAD-600X600,"Ceiling diffuser 4WRAD, 4-way, 600x600 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,600x600,EA,Local,,,,206.67,400.5,10,synthetic,True
+1078,CD-4WRAD-600X300,"Ceiling diffuser 4WRAD, 4-way, 600x300 mm neck",Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,4WRAD,600x300,EA,Local,,,,141.84,238.5,10,synthetic,True
+1079,CD-SADB-150X150,Square diffuser SADB 150x150 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,SADB,150x150,EA,Local,,,,50.11,99.75,10,synthetic,True
+1080,CD-SADB-225X225,Square diffuser SADB 225x225 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,SADB,225x225,EA,Local,,,,69.23,130.69,10,synthetic,True
+1081,CD-SADB-300X300,Square diffuser SADB 300x300 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,SADB,300x300,EA,Local,,,,91.9,174.0,10,synthetic,True
+1082,CD-SADB-375X375,Square diffuser SADB 375x375 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,SADB,375x375,EA,Local,,,,130.27,229.69,10,synthetic,True
+1083,CD-SADB-450X450,Square diffuser SADB 450x450 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,SADB,450x450,EA,Local,,,,163.39,297.75,10,synthetic,True
+1084,CD-RAD-150X150,Square diffuser RAD 150x150 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,RAD,150x150,EA,Local,,,,43.18,84.79,10,synthetic,True
+1085,CD-RAD-225X225,Square diffuser RAD 225x225 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,RAD,225x225,EA,Local,,,,55.69,111.08,10,synthetic,True
+1086,CD-RAD-300X300,Square diffuser RAD 300x300 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,RAD,300x300,EA,Local,,,,82.89,147.9,10,synthetic,True
+1087,CD-RAD-375X375,Square diffuser RAD 375x375 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,RAD,375x375,EA,Local,,,,107.21,195.23,10,synthetic,True
+1088,CD-RAD-450X450,Square diffuser RAD 450x450 mm,Manufacture,Ceiling Diffusers,Ceiling Diffusers,Beta,RAD,450x450,EA,Local,,,,141.76,253.09,10,synthetic,True
+1089,DV-DVR-100,Disc valve DVR 100 mm,Manufacture,Circular Diffuser & Disc Valve,Disc Valves,Beta,DVR,D100,EA,Local,,,,24.75,45.0,7,synthetic,True
+1090,DV-DVR-125,Disc valve DVR 125 mm,Manufacture,Circular Diffuser & Disc Valve,Disc Valves,Beta,DVR,D125,EA,Local,,,,30.25,55.0,7,synthetic,True
+1091,DV-DVR-150,Disc valve DVR 150 mm,Manufacture,Circular Diffuser & Disc Valve,Disc Valves,Beta,DVR,D150,EA,Local,,,,35.75,65.0,7,synthetic,True
+1092,DV-DVR-200,Disc valve DVR 200 mm,Manufacture,Circular Diffuser & Disc Valve,Disc Valves,Beta,DVR,D200,EA,Local,,,,46.75,85.0,7,synthetic,True
+1093,DM-3VCD-300X300,Volume control damper 3VCD 300x300,Manufacture,Dampers,Dampers,Beta,3VCD,300x300,EA,Local,,,,103.75,180.0,12,synthetic,True
+1094,DM-3VCD-600X400,Volume control damper 3VCD 600x400,Manufacture,Dampers,Dampers,Beta,3VCD,600x400,EA,Local,,,,194.89,320.0,12,synthetic,True
+1095,DM-3VCD-1000X500,Volume control damper 3VCD 1000x500,Manufacture,Dampers,Dampers,Beta,3VCD,1000x500,EA,Local,,,,318.16,520.0,12,synthetic,True
+1096,DM-NRD-300X300,Back draft damper NRD 300x300,Manufacture,Dampers,Dampers,Beta,NRD,300x300,EA,Local,,,,118.54,220.0,12,synthetic,True
+1097,FD-FDC-300X300,"Fire damper FDC, UL classified 300x300",Manufacture,UL Classified Dampers,Fire & Smoke Dampers,Beta,FDC,300x300,EA,Local,,,,399.24,650.0,18,synthetic,True
+1098,FD-FDC-600X400,"Fire damper FDC, UL classified 600x400",Manufacture,UL Classified Dampers,Fire & Smoke Dampers,Beta,FDC,600x400,EA,Local,,,,586.8,980.0,18,synthetic,True
+1099,FD-FDC-1000X600,"Fire damper FDC, UL classified 1000x600",Manufacture,UL Classified Dampers,Fire & Smoke Dampers,Beta,FDC,1000x600,EA,Local,,,,846.66,1450.0,18,synthetic,True
+1100,FD-BMSD-600X400,"Smoke damper BMSD, motorised 600x400",Manufacture,UL Classified Dampers,Fire & Smoke Dampers,Beta,BMSD,600x400,EA,Local,,,,1377.01,2350.0,21,synthetic,True
+1101,VAV-SDV-150,"VAV single duct SDV, 150 mm inlet D150",Manufacture,VAV,VAV,Beta,SDV,D150,EA,Local,,,,1063.02,1850.0,25,synthetic,True
+1102,VAV-SDV-200,"VAV single duct SDV, 200 mm inlet D200",Manufacture,VAV,VAV,Beta,SDV,D200,EA,Local,,,,1284.63,2100.0,25,synthetic,True
+1103,VAV-SDV-250,"VAV single duct SDV, 250 mm inlet D250",Manufacture,VAV,VAV,Beta,SDV,D250,EA,Local,,,,1303.98,2400.0,25,synthetic,True
+1104,VAV-SDV-300,"VAV single duct SDV, 300 mm inlet D300",Manufacture,VAV,VAV,Beta,SDV,D300,EA,Local,,,,1623.81,2800.0,25,synthetic,True
+1105,SA-RECT-600X400,"Sound attenuator rectangular, 1200 mm long 600x400",Manufacture,Sound Attenuators,Sound Attenuators,Beta,RECT,600x400,EA,Local,,,,721.71,1200.0,20,synthetic,True
+1106,SA-RECT-1000X600,"Sound attenuator rectangular, 1500 mm long 1000x600",Manufacture,Sound Attenuators,Sound Attenuators,Beta,RECT,1000x600,EA,Local,,,,1120.3,2100.0,20,synthetic,True
+1107,LV-STL-M2,"Sand trap louver STL, per m2 per m2",Manufacture,Louvers,Louvers,Beta,STL,per m2,M2,Local,,,,552.47,950.0,15,synthetic,True
+1108,LV-EAL2-M2,"Exhaust air louver EAL-2, per m2 per m2",Manufacture,Louvers,Louvers,Beta,EAL2,per m2,M2,Local,,,,347.38,620.0,15,synthetic,True
+1109,FN-VOR-VR150,Vortice wall/window axial fan V-Range 150,Trade,Fans,Fans,Vortice,VR150,,EA,Imported,520.0,0.35,0.05,354.9,502.37,45,synthetic,True
+1110,FN-VOR-AXK200,Vortice inline centrifugal fan Axial K 200,Trade,Fans,Fans,Vortice,AXK200,,EA,Imported,1450.0,0.35,0.05,989.62,1238.24,45,synthetic,True
+1111,FN-VOR-AC1200,Vortice air curtain 1200 mm,Trade,Air Curtains,Air Curtains,Vortice,AC1200,,EA,Imported,2600.0,0.35,0.05,1774.5,2445.39,45,synthetic,True
+1112,FN-ROS-FR630,"Rosenberg fire-rated axial fan 630 mm, 400C/2h",Trade,Fans,Fans,Rosenberg,FR630,,EA,Imported,14800.0,0.38,0.05,9634.8,13844.82,45,synthetic,True
+1113,FN-ROS-KEF400,Rosenberg kitchen exhaust fan 400,Trade,Fans,Fans,Rosenberg,KEF400,,EA,Imported,6900.0,0.38,0.05,4491.9,6212.93,45,synthetic,True
+1114,FN-EMK-FR500,"EMAK fire-rated axial fan 500 mm, 400C/2h",Trade,Fans,Fans,EMAK,FR500,,EA,Imported,11200.0,0.35,0.05,7644.0,10020.54,45,synthetic,True
+1115,FD-AFS-ALU150,"AFS flexible duct ISOAFS ALU UL 150 mm, 10 m",Trade,Flexible Ducts,Flexible Ducts,AFS,ALU150,,EA,Imported,320.0,0.3,0.05,235.2,326.83,45,synthetic,True
+1116,FD-AFS-ALU200,"AFS flexible duct ISOAFS ALU UL 200 mm, 10 m",Trade,Flexible Ducts,Flexible Ducts,AFS,ALU200,,EA,Imported,390.0,0.3,0.05,286.65,376.9,45,synthetic,True
+1117,FN-BOR-ERV500,Boreas energy recovery ventilator 500 m3/h,Trade,Energy Recovery,Energy Recovery,Boreas,ERV500,,EA,Imported,13500.0,0.32,0.05,9639.0,13423.37,45,synthetic,True
+1118,FN-AUP-BF100,AUPU DC bath fan 100 mm,Trade,Fans,Fans,AUPU,BF100,,EA,Imported,260.0,0.3,0.05,191.1,241.84,45,synthetic,True
+1119,LC-PD360-8M,SpaceLogic KNX Presence Detector DI 360 deg 8M (type P+C),Supply,Lighting Control,Presence Detectors,Schneider,PD360-8M,,EA,Imported,500.0,0.5,0.05,262.5,341.56,40,Beta costing sheet,True
+1120,LC-HB360-10M,KNX High Bay Presence Detector 360 deg 10M,Supply,Lighting Control,Presence Detectors,Schneider,HB360-10M,,EA,Imported,800.0,0.5,0.05,420.0,522.06,40,Beta costing sheet,True
+1121,LC-BRT-TMP,KNX brightness and temperature sensor,Supply,Lighting Control,Sensors,Schneider,BRT-TMP,,EA,Imported,1600.0,0.5,0.05,840.0,1054.23,40,Beta costing sheet,True
+1122,LC-PB4G,4G push button,Supply,Lighting Control,Push Buttons,Schneider,PB4G,,EA,Imported,400.0,0.5,0.05,210.0,286.82,40,Beta costing sheet,True
+1123,LC-FR1G,1G frame (M Smart),Supply,Lighting Control,Push Buttons,Schneider,FR1G,,EA,Imported,50.0,0.0,0.05,52.5,67.72,40,Beta costing sheet,True
+1124,LC-LCP-IP65,LCP enclosure panel IP65,Supply,Lighting Control,Panels,Local,LCP-IP65,,EA,Local purchase,300.0,0.0,0.0,300.0,407.02,5,Beta costing sheet,True
+1125,LC-CBL-C1219,"Cable 305 m, 2 core (C1219)",Supply,Lighting Control,Cable,Local,CBL-C1219,,EA,Local purchase,500.0,0.0,0.0,500.0,695.24,5,Beta costing sheet,True
+1126,LC-ESY-PD360,ESYLUX KNX presence detector 360 deg,Supply,Lighting Control,Presence Detectors,ESYLUX,ESY-PD360,,EA,Imported,650.0,0.45,0.05,375.38,541.54,40,synthetic,True
+1127,LC-ESY-MD-SA,ESYLUX standalone motion sensor,Supply,Lighting Control,Motion Sensors,ESYLUX,ESY-MD-SA,,EA,Imported,220.0,0.45,0.05,127.05,167.56,40,synthetic,True
+1128,LC-KNX-ACT8,KNX switch actuator 8 channel,Supply,Lighting Control,Actuators,Schneider,KNX-ACT8,,EA,Imported,1200.0,0.5,0.05,630.0,825.47,40,synthetic,True
+1129,LC-KNX-PS640,KNX power supply 640 mA,Supply,Lighting Control,Power Supplies,Schneider,KNX-PS640,,EA,Imported,900.0,0.5,0.05,472.5,618.55,40,synthetic,True
+1130,LC-KNX-IPR,KNX IP router,Supply,Lighting Control,Gateways,Schneider,KNX-IPR,,EA,Imported,1500.0,0.5,0.05,787.5,994.63,40,synthetic,True

@@ -1,0 +1,9 @@
+rule_id,condition,approver,target_hours,note
+AP-01,"Total selling value below AED 100,000 and margin at or above the floor",Sales manager,8,Value bands as in the demo dataset
+AP-02,"Total selling value AED 100,000 to 499,999",GM Sales,24,
+AP-03,"Total selling value AED 500,000 or more",Managing Director,48,
+AP-04,Overall margin below 12%,GM Sales,24,Floor to confirm with Beta
+AP-05,Overall margin below 8%,Managing Director,48,Floor to confirm with Beta
+AP-06,"Any special price, or a customer discount above 10% on a line",GM Sales,24,Meeting: special pricing
+AP-07,"Payment terms longer than the customer's standard, or order above the customer's credit limit",Finance manager,24,
+AP-08,Export customer (outside UAE),"Export sales manager, then the value-band approver",24,

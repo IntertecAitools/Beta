@@ -1,0 +1,53 @@
+scenario_id,item_code,qty,customer_discount_pct,special_price,special_price_reason,note
+S1,LC-PD360-8M,513,,,,
+S1,LC-HB360-10M,159,,,,
+S1,LC-BRT-TMP,2,,,,
+S1,LC-PB4G,55,,,,
+S1,LC-FR1G,55,,,,
+S1,LC-LCP-IP65,52,,,,"Earlier POC used 57; decision F1 uses 52 (same 44,600 local total)"
+S1,LC-CBL-C1219,58,,,,"Earlier POC used 55; decision F1 uses 58 (same 44,600 local total)"
+S2,LC-PD360-8M,150,,,,
+S2,LC-PB4G,20,,,,
+S2,LC-FR1G,20,,,,
+S2,LC-LCP-IP65,5,,,,
+S2,LC-CBL-C1219,10,,,,
+S3,LC-PD360-8M,1026,,,,
+S3,LC-HB360-10M,318,,,,
+S3,LC-BRT-TMP,4,,,,
+S3,LC-PB4G,110,,,,
+S3,LC-FR1G,110,,,,
+S3,LC-LCP-IP65,104,,,,"Earlier POC used 114; decision F1 uses 104 (same 44,600 local total)"
+S3,LC-CBL-C1219,116,,,,"Earlier POC used 110; decision F1 uses 116 (same 44,600 local total)"
+S4,LC-PD360-8M,150,,,,
+S4,LC-PB4G,20,,,,
+S4,LC-FR1G,20,,,,
+S4,LC-LCP-IP65,5,,,,
+S4,LC-CBL-C1219,10,,,,
+S5,LC-PD360-8M,513,,,,
+S5,LC-HB360-10M,159,,,,
+S5,LC-BRT-TMP,2,,,,
+S5,LC-PB4G,55,,,,
+S5,LC-FR1G,55,,,,
+S5,LC-LCP-IP65,52,,,,"Earlier POC used 57; decision F1 uses 52 (same 44,600 local total)"
+S5,LC-CBL-C1219,58,,,,"Earlier POC used 55; decision F1 uses 58 (same 44,600 local total)"
+S6,LC-PD360-8M,150,,,,
+S6,LC-PB4G,20,,240,Earlier POC scenario S6: special unit price (assumption),
+S6,LC-FR1G,20,,,,
+S6,LC-LCP-IP65,5,,,,
+S6,LC-CBL-C1219,10,,,,
+S7,GR-SAR-300X150,120,,,,
+S7,GR-SAR-600X300,40,,,,
+S7,GR-RAG-600X300,60,,,,
+S7,GR-RAR-300X200,80,,,,
+S8,LC-PD360-8M,513,,,,
+S8,LC-HB360-10M,159,,,,
+S8,LC-BRT-TMP,2,,,,
+S8,LC-PB4G,55,,,,
+S8,LC-FR1G,55,,,,
+S8,LC-LCP-IP65,52,,,,"Earlier POC used 57; decision F1 uses 52 (same 44,600 local total)"
+S8,LC-CBL-C1219,58,,,,"Earlier POC used 55; decision F1 uses 58 (same 44,600 local total)"
+S9,LC-PD360-8M,150,0.12,,,
+S9,LC-PB4G,20,,,,
+S9,LC-FR1G,20,,,,
+S9,LC-LCP-IP65,5,,,,
+S9,LC-CBL-C1219,10,,,,

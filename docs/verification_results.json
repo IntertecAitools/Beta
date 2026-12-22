@@ -1,0 +1,714 @@
+[
+ {
+  "area": "SEED",
+  "check": "fresh state: number of quotations",
+  "status": "VERIFIED",
+  "expected": "1",
+  "got": "1",
+  "note": ""
+ },
+ {
+  "area": "SEED",
+  "check": "canonical quotation: quantities",
+  "status": "VERIFIED",
+  "expected": "{'LC-PD360-8M': 513, 'LC-HB360-10M': 159, 'LC-BRT-TMP': 2, 'LC-PB4G': 55, 'LC-FR1G': 55, 'LC-LCP-IP65': 52, 'LC-CBL-C1219': 58}",
+  "got": "{'LC-PD360-8M': 513, 'LC-HB360-10M': 159, 'LC-BRT-TMP': 2, 'LC-PB4G': 55, 'LC-FR1G': 55, 'LC-LCP-IP65': 52, 'LC-CBL-C1219': 58}",
+  "note": ""
+ },
+ {
+  "area": "SEED",
+  "check": "canonical quotation: margin, status, submitted total",
+  "status": "VERIFIED",
+  "expected": "(Decimal('0.15'), 'Pending approval', Decimal('348423.53'))",
+  "got": "(Decimal('0.15'), 'Pending approval', Decimal('348423.53'))",
+  "note": ""
+ },
+ {
+  "area": "SEED",
+  "check": "canonical quotation: route and fired rule (as S1)",
+  "status": "VERIFIED",
+  "expected": "(['GM Sales'], ['AP-02'])",
+  "got": "(['GM Sales'], ['AP-02'])",
+  "note": ""
+ },
+ {
+  "area": "SEED",
+  "check": "canonical quotation: label says regression and demo defaults",
+  "status": "VERIFIED",
+  "expected": "True",
+  "got": "True",
+  "note": "Canonical demo quotation: SP-01 at 15% margin; regression of the demo's arithmetic; quantities partly demo defaults, source unverified"
+ },
+ {
+  "area": "UC1A",
+  "check": "answer key: building totals = sum of per-level true counts (Beta file consistency)",
+  "status": "VERIFIED",
+  "expected": "{'BL': 0, 'BT': 89, 'BT-EM': 19, 'DL': 88, 'DL-EM': 13, 'DL-IP': 13, 'EX': 9, 'HB': 22, 'KP': 3, 'LC': 5, 'LCP': 2, 'LP': 14, 'MS': 13, 'PD': 5, 'SW1': 31, 'SW2': 10, 'WL': 10}",
+  "got": "{'BL': 0, 'BT': 89, 'BT-EM': 19, 'DL': 88, 'DL-EM': 13, 'DL-IP': 13, 'EX': 9, 'HB': 22, 'KP': 3, 'LC': 5, 'LCP': 2, 'LP': 14, 'MS': 13, 'PD': 5, 'SW1': 31, 'SW2': 10, 'WL': 10}",
+  "note": ""
+ },
+ {
+  "area": "UC1A",
+  "check": "per-level counts equal answer_key_counts.csv",
+  "status": "VERIFIED",
+  "expected": "25/25 rows",
+  "got": "25/25 rows",
+  "note": ""
+ },
+ {
+  "area": "UC1A",
+  "check": "building totals L07 + B01 equal answer_key_building_totals.csv",
+  "status": "VERIFIED",
+  "expected": "{'BL': 0, 'BT': 89, 'BT-EM': 19, 'DL': 88, 'DL-EM': 13, 'DL-IP': 13, 'EX': 9, 'HB': 22, 'KP': 3, 'LC': 5, 'LCP': 2, 'LP': 14, 'MS': 13, 'PD': 5, 'SW1': 31, 'SW2': 10, 'WL': 10}",
+  "got": "{'BL': 0, 'BT': 89, 'BT-EM': 19, 'DL': 88, 'DL-EM': 13, 'DL-IP': 13, 'EX': 9, 'HB': 22, 'KP': 3, 'LC': 5, 'LCP': 2, 'LP': 14, 'MS': 13, 'PD': 5, 'SW1': 31, 'SW2': 10, 'WL': 10}",
+  "note": ""
+ },
+ {
+  "area": "UC1A",
+  "check": "count report Excel: formulas (BUILDING TOTAL as plain numbers)",
+  "status": "VERIFIED",
+  "expected": "0",
+  "got": "0",
+  "note": ""
+ },
+ {
+  "area": "UC1B",
+  "check": "80 reference runs: size and basis returned by the API equal selection_reference_runs.csv",
+  "status": "VERIFIED",
+  "expected": "80/80",
+  "got": "80/80",
+  "note": "fidelity to Intertec's engine (selection_engine.py), not Beta's software"
+ },
+ {
+  "area": "UC1B",
+  "check": "runs with a negative output (recomputed from the CSV) = API list",
+  "status": "VERIFIED",
+  "expected": "(17, ['SEL-REF-019', 'SEL-REF-022', 'SEL-REF-023', 'SEL-REF-024', 'SEL-REF-025', 'SEL-REF-026', 'SEL-REF-027', 'SEL-REF-028', 'SEL-REF-029', 'SEL-REF-030', 'SEL-REF-031', 'SEL-REF-032', 'SEL-REF-033', 'SEL-REF-034', 'SEL-REF-035', 'SEL-REF-036', 'SEL-REF-039'])",
+  "got": "(17, ['SEL-REF-019', 'SEL-REF-022', 'SEL-REF-023', 'SEL-REF-024', 'SEL-REF-025', 'SEL-REF-026', 'SEL-REF-027', 'SEL-REF-028', 'SEL-REF-029', 'SEL-REF-030', 'SEL-REF-031', 'SEL-REF-032', 'SEL-REF-033', 'SEL-REF-034', 'SEL-REF-035', 'SEL-REF-036', 'SEL-REF-039'])",
+  "note": ""
+ },
+ {
+  "area": "UC1B",
+  "check": "all reference runs through POST /api/uc1b/select (size, basis, every output)",
+  "status": "VERIFIED",
+  "expected": "80/80",
+  "got": "80/80",
+  "note": "linear grilles sent with length 1,000 mm, louvers with a 1,000 x 1,000 mm face, so the per-metre / per-m2 airflow is the reference airflow"
+ },
+ {
+  "area": "UC1B",
+  "check": "suspect rows (total pressure falls as airflow rises), recomputed = API",
+  "status": "VERIFIED",
+  "expected": "['PF-00360', 'PF-00361', 'PF-00362', 'PF-00363', 'PF-00364', 'PF-00365']",
+  "got": "['PF-00360', 'PF-00361', 'PF-00362', 'PF-00363', 'PF-00364', 'PF-00365']",
+  "note": ""
+ },
+ {
+  "area": "UC1B",
+  "check": "every negative-output run sent through /select carries an 'Implausible' warning naming a suspect row",
+  "status": "VERIFIED",
+  "expected": "17/17",
+  "got": "17/17",
+  "note": "named: ['PF-00360', 'PF-00361']"
+ },
+ {
+  "area": "UC1B",
+  "check": "BRD acceptance 1: at least 95% of specimen 3 lines with Beta's model and size",
+  "status": "NOT MET",
+  "expected": ">= 95%",
+  "got": "46.9% (925 of 1974)",
+  "note": "SLD45/RLD45/SADB/RAD have no performance table; many SARB/SAG sizes not in the grille data (OQ-M3b-3)"
+ },
+ {
+  "area": "UC1B",
+  "check": "BRD acceptance 2: all 53 over-limit lines flagged",
+  "status": "NOT MET",
+  "expected": "53 of 53",
+  "got": "2 of 53 (51 not checked, 0 missed)",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "rows: real / illustrative (dsg_floor_schedule.csv is_synthetic)",
+  "status": "VERIFIED",
+  "expected": "(16, 4)",
+  "got": "(16, 4)",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "totals with 5% spare, ceil per column, real rows only",
+  "status": "VERIFIED",
+  "expected": "[2, 328, 89, 42, 3, 0]",
+  "got": "[2, 328, 89, 42, 3, 0]",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "API totals with spare",
+  "status": "VERIFIED",
+  "expected": "[2, 328, 89, 42, 3, 0]",
+  "got": "[2, 328, 89, 42, 3, 0]",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "P+C with spare: recomputed / API",
+  "status": "VERIFIED",
+  "expected": "(462, 462)",
+  "got": "(462, 462)",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "guard: per-row rounding gives a different figure (must not be used)",
+  "status": "VERIFIED",
+  "expected": "!= 462",
+  "got": "493",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "guard: spare on real + illustrative rows gives 515 (must not be used)",
+  "status": "VERIFIED",
+  "expected": "515",
+  "got": "515",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "BRD text contains 462, 513 and 159",
+  "status": "VERIFIED",
+  "expected": "True",
+  "got": "True",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "reconciliation P+C: scheduled 462 vs priced 513, gap 51, flagged",
+  "status": "VERIFIED",
+  "expected": "(462, 513, 51, True)",
+  "got": "(462, 513, 51, True)",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "reconciliation high-bay: 0 vs 159, flagged",
+  "status": "VERIFIED",
+  "expected": "(0, 159, 159, True)",
+  "got": "(0, 159, 159, True)",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "illustrative rows listed separately",
+  "status": "VERIFIED",
+  "expected": "4",
+  "got": "4",
+  "note": ""
+ },
+ {
+  "area": "UC2",
+  "check": "SCH Excel: formulas",
+  "status": "VERIFIED",
+  "expected": "0",
+  "got": "0",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "total cost recomputed from erp_item_master.csv",
+  "status": "VERIFIED",
+  "expected": "262160",
+  "got": "262160.00",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "total selling value at 15% (cost / 0.85 + T&C)",
+  "status": "VERIFIED",
+  "expected": "348423.53",
+  "got": "348423.53",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "total selling value at 10%",
+  "status": "VERIFIED",
+  "expected": "331288.89",
+  "got": "331288.89",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "SP-01 quantities returned by the API",
+  "status": "VERIFIED",
+  "expected": "{'LC-PD360-8M': 513, 'LC-HB360-10M': 159, 'LC-BRT-TMP': 2, 'LC-PB4G': 55, 'LC-FR1G': 55, 'LC-LCP-IP65': 52, 'LC-CBL-C1219': 58}",
+  "got": "{'LC-PD360-8M': 513, 'LC-HB360-10M': 159, 'LC-BRT-TMP': 2, 'LC-PB4G': 55, 'LC-FR1G': 55, 'LC-LCP-IP65': 52, 'LC-CBL-C1219': 58}",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "API total selling value at 15%",
+  "status": "VERIFIED",
+  "expected": "348423.53",
+  "got": "348423.53",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "API total selling value at 10%",
+  "status": "VERIFIED",
+  "expected": "331288.89",
+  "got": "331288.89",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "customer document: sum of qty x printed unit price + T&C",
+  "status": "VERIFIED",
+  "expected": "348422.12",
+  "got": "348422.12",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "rounding adjustment line = full total - printed sum",
+  "status": "VERIFIED",
+  "expected": "1.41",
+  "got": "1.41",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "customer document total = 348,423.53",
+  "status": "VERIFIED",
+  "expected": "348423.53",
+  "got": "348423.53",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "the two totals",
+  "status": "VERIFIED",
+  "expected": "full 348423.53, rounded 348422.12",
+  "got": "difference 1.41",
+  "note": ""
+ },
+ {
+  "area": "UC3",
+  "check": "LCP/cable 52/58 and 57/55 give the same local total (split not identifiable)",
+  "status": "VERIFIED",
+  "expected": "(Decimal('44600'), Decimal('44600'))",
+  "got": "(Decimal('44600.000'), Decimal('44600.000'))",
+  "note": ""
+ },
+ {
+  "area": "AP",
+  "check": "S1: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "GM Sales; AP-02; recomputed fired ['AP-02']",
+  "got": "GM Sales; fired ['AP-02']",
+  "note": "value 348423.53, margin 0.1500, customer C0001 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S2: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "Sales manager; AP-01; recomputed fired ['AP-01']",
+  "got": "Sales manager; fired ['AP-01']",
+  "note": "value 65147.06, margin 0.1500, customer C0006 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S3: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "Managing Director; AP-03; recomputed fired ['AP-03']",
+  "got": "Managing Director; fired ['AP-03']",
+  "note": "value 656847.06, margin 0.1500, customer C0001 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S4: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "GM Sales; AP-04; recomputed fired ['AP-04']",
+  "got": "GM Sales; fired ['AP-04']",
+  "note": "value 61805.56, margin 0.1000, customer C0006 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S5: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "Export sales manager > GM Sales; AP-08; recomputed fired ['AP-02', 'AP-08']",
+  "got": "Export sales manager > GM Sales; fired ['AP-02', 'AP-08']",
+  "note": "value 348423.53, margin 0.1500, customer C0002 Nigeria"
+ },
+ {
+  "area": "AP",
+  "check": "S6: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "GM Sales; AP-06; recomputed fired ['AP-01', 'AP-06']",
+  "got": "GM Sales; fired ['AP-01', 'AP-06']",
+  "note": "value 65005.88, margin 0.1480, customer C0006 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S7: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "Sales manager; AP-01; recomputed fired ['AP-01']",
+  "got": "Sales manager; fired ['AP-01']",
+  "note": "value 34928.47, margin 0.1500, customer C0007 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S8: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "Finance manager > GM Sales; AP-07; recomputed fired ['AP-02', 'AP-07']",
+  "got": "Finance manager > GM Sales; fired ['AP-02', 'AP-07']",
+  "note": "value 348423.53, margin 0.1500, customer C0006 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "S9: route and fired rules (expected by the earlier POC, assumption, not Beta data)",
+  "status": "VERIFIED",
+  "expected": "Managing Director; AP-05; recomputed fired ['AP-04', 'AP-05', 'AP-06']",
+  "got": "Managing Director; fired ['AP-04', 'AP-05', 'AP-06']",
+  "note": "value 59588.24, margin 0.0634, customer C0006 UAE"
+ },
+ {
+  "area": "AP",
+  "check": "AP-01 to AP-08 each fired by at least one verified scenario",
+  "status": "VERIFIED",
+  "expected": "['AP-01', 'AP-02', 'AP-03', 'AP-04', 'AP-05', 'AP-06', 'AP-07', 'AP-08']",
+  "got": "['AP-01', 'AP-02', 'AP-03', 'AP-04', 'AP-05', 'AP-06', 'AP-07', 'AP-08']",
+  "note": ""
+ },
+ {
+  "area": "AP",
+  "check": "F6 band: value 499999.50 routes to GM Sales",
+  "status": "VERIFIED",
+  "expected": "(Decimal('499999.50'), 'GM Sales')",
+  "got": "(Decimal('499999.50'), 'GM Sales')",
+  "note": ""
+ },
+ {
+  "area": "AP",
+  "check": "F6 band: value 500000.00 routes to Managing Director",
+  "status": "VERIFIED",
+  "expected": "(Decimal('500000.00'), 'Managing Director')",
+  "got": "(Decimal('500000.00'), 'Managing Director')",
+  "note": ""
+ },
+ {
+  "area": "UC4",
+  "check": "required fields per scope = the distinct missing fields observed per scope (raw CSVs)",
+  "status": "VERIFIED",
+  "expected": "{'HVAC air outlets': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Consultant name', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Project location', 'Required delivery date'], 'Mixed': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Consultant name', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Project location', 'Required delivery date'], 'Fans and ventilation': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Consultant name', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Required delivery date'], 'Lighting control': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Project location', 'Required delivery date']}",
+  "got": "{'Fans and ventilation': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Consultant name', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Required delivery date'], 'HVAC air outlets': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Consultant name', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Project location', 'Required delivery date'], 'Lighting control': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Project location', 'Required delivery date'], 'Mixed': ['Acoustic limit (NC/NR)', 'Airflow per outlet', 'BOQ or schedule', 'Consultant name', 'Drawings (DWG or PDF)', 'Finish / RAL colour', 'Number of floors', 'Preferred brand', 'Project location', 'Required delivery date']}",
+  "note": "derived by Intertec; Beta's list not supplied"
+ },
+ {
+  "area": "UC4",
+  "check": "API missing set = ptl_request_missing_field rows, all 330 requests",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "UC4",
+  "check": "fields_missing_count = missing rows = API missing count",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "UC4",
+  "check": "draft reply lists exactly the missing fields, all requests",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "UC4",
+  "check": "completeness_pct not reproduced: the app reports the same requests the verifier finds",
+  "status": "VERIFIED",
+  "expected": "['PRQ00015', 'PRQ00020', 'PRQ00036', 'PRQ00048', 'PRQ00062', 'PRQ00065', 'PRQ00075', 'PRQ00077', 'PRQ00081', 'PRQ00082', 'PRQ00083', 'PRQ00091', 'PRQ00092', 'PRQ00094', 'PRQ00099', 'PRQ00100', 'PRQ00103', 'PRQ00105', 'PRQ00106', 'PRQ00119', 'PRQ00124', 'PRQ00125', 'PRQ00127', 'PRQ00128', 'PRQ00134', 'PRQ00135', 'PRQ00140', 'PRQ00142', 'PRQ00153', 'PRQ00179', 'PRQ00187', 'PRQ00193', 'PRQ00195', 'PRQ00198', 'PRQ00199', 'PRQ00201', 'PRQ00207', 'PRQ00210', 'PRQ00223', 'PRQ00225', 'PRQ00228', 'PRQ00230', 'PRQ00236', 'PRQ00237', 'PRQ00245', 'PRQ00256', 'PRQ00260', 'PRQ00261', 'PRQ00269', 'PRQ00272', 'PRQ00276', 'PRQ00281', 'PRQ00289', 'PRQ00310', 'PRQ00330']",
+  "got": "['PRQ00015', 'PRQ00020', 'PRQ00036', 'PRQ00048', 'PRQ00062', 'PRQ00065', 'PRQ00075', 'PRQ00077', 'PRQ00081', 'PRQ00082', 'PRQ00083', 'PRQ00091', 'PRQ00092', 'PRQ00094', 'PRQ00099', 'PRQ00100', 'PRQ00103', 'PRQ00105', 'PRQ00106', 'PRQ00119', 'PRQ00124', 'PRQ00125', 'PRQ00127', 'PRQ00128', 'PRQ00134', 'PRQ00135', 'PRQ00140', 'PRQ00142', 'PRQ00153', 'PRQ00179', 'PRQ00187', 'PRQ00193', 'PRQ00195', 'PRQ00198', 'PRQ00199', 'PRQ00201', 'PRQ00207', 'PRQ00210', 'PRQ00223', 'PRQ00225', 'PRQ00228', 'PRQ00230', 'PRQ00236', 'PRQ00237', 'PRQ00245', 'PRQ00256', 'PRQ00260', 'PRQ00261', 'PRQ00269', 'PRQ00272', 'PRQ00276', 'PRQ00281', 'PRQ00289', 'PRQ00310', 'PRQ00330']",
+  "note": "55 requests: Fans and ventilation / Lighting control with a gap; the dataset scores on 10 fields, the derived list has 9"
+ },
+ {
+  "area": "UC4",
+  "check": "triage of one request under a minute (BRD demo acceptance)",
+  "status": "VERIFIED",
+  "expected": "< 60 s",
+  "got": "12 ms",
+  "note": ""
+ },
+ {
+  "area": "UC4",
+  "check": "FR-4-02 attachment reading answers 501 (not demonstrable: no attachment files)",
+  "status": "VERIFIED",
+  "expected": "501",
+  "got": "501",
+  "note": ""
+ },
+ {
+  "area": "UC4",
+  "check": "metrics: incomplete on arrival and median first reply (h)",
+  "status": "VERIFIED",
+  "expected": "(159, 21.05)",
+  "got": "(159, 21.05)",
+  "note": "synthetic history; the app's own page, not PRISM D4"
+ },
+ {
+  "area": "UC5",
+  "check": "20 bank questions asked as their role = the Intertec reference (not Beta's expected answers, BRD Q6)",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "UC5",
+  "check": "answers shown for 7 Dec 2026 (dataset README reference date, OQ-UC5-1) = the reference on that date",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": "differ from 30 Nov: QB04, QB05, QB06, QB07, QB11, QB13, QB16, QB17"
+ },
+ {
+  "area": "UC5",
+  "check": "median answer time over HTTP under 5 s (BRD)",
+  "status": "VERIFIED",
+  "expected": "< 5 s",
+  "got": "median 28 ms, worst 42 ms",
+  "note": ""
+ },
+ {
+  "area": "UC5",
+  "check": "margin questions ['QB08'] refused for all 18 users without can_see_margin",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "UC5",
+  "check": "every one of those refusals is in the refusal log",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "UC5",
+  "check": "own customers only: Sales user U001 sees only customers of its linked rep",
+  "status": "VERIFIED",
+  "expected": "{'SR01'}",
+  "got": "{'SR01'}",
+  "note": "the user-to-rep link is a demo rule (INT-31)"
+ },
+ {
+  "area": "UC5",
+  "check": "a question outside the bank is refused, no language model",
+  "status": "VERIFIED",
+  "expected": "outside_bank",
+  "got": "outside_bank",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "approval by any role other than the route's approver -> 403",
+  "status": "VERIFIED",
+  "expected": "{'Demo administrator': 403, 'Estimator': 403, 'Sales manager': 403, 'Managing Director': 403, 'Finance manager': 403, 'Export sales manager': 403}",
+  "got": "{'Demo administrator': 403, 'Estimator': 403, 'Sales manager': 403, 'Managing Director': 403, 'Finance manager': 403, 'Export sales manager': 403}",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "no user header -> 401",
+  "status": "VERIFIED",
+  "expected": "401",
+  "got": "401",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "unknown user -> 401",
+  "status": "VERIFIED",
+  "expected": "401",
+  "got": "401",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "rejection without a comment -> 422",
+  "status": "VERIFIED",
+  "expected": "422",
+  "got": "422",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "customer files before approval -> 409",
+  "status": "VERIFIED",
+  "expected": "409",
+  "got": "409",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "approving twice -> 409",
+  "status": "VERIFIED",
+  "expected": "409",
+  "got": "409",
+  "note": ""
+ },
+ {
+  "area": "LEAK",
+  "check": "customer.xlsx: no cost, discount, customs, margin or approval content (every XML part / every stream)",
+  "status": "VERIFIED",
+  "expected": "(True, [])",
+  "got": "(True, [])",
+  "note": "control: the total 348,423.53 must be found"
+ },
+ {
+  "area": "LEAK",
+  "check": "customer.pdf: no cost, discount, customs, margin or approval content (every XML part / every stream)",
+  "status": "VERIFIED",
+  "expected": "(True, [])",
+  "got": "(True, [])",
+  "note": "control: the total 348,423.53 must be found"
+ },
+ {
+  "area": "LEAK",
+  "check": "control: internal.xlsx does contain cost and approval content (the scan can see it)",
+  "status": "VERIFIED",
+  "expected": "True",
+  "got": "True",
+  "note": ""
+ },
+ {
+  "area": "LEAK",
+  "check": "control: internal.pdf does contain cost and approval content (the scan can see it)",
+  "status": "VERIFIED",
+  "expected": "True",
+  "got": "True",
+  "note": ""
+ },
+ {
+  "area": "XLSX",
+  "check": "customer.xlsx: formulas",
+  "status": "VERIFIED",
+  "expected": "0",
+  "got": "0",
+  "note": ""
+ },
+ {
+  "area": "XLSX",
+  "check": "internal.xlsx: formulas",
+  "status": "VERIFIED",
+  "expected": "0",
+  "got": "0",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "no external URLs in the page, its assets or API responses",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": "allowed: SVG/XML namespaces (w3.org) and React's error-decoder text, never fetched; 5 URLs seen"
+ },
+ {
+  "area": "SEC",
+  "check": "/docs switched off (would load from a CDN)",
+  "status": "VERIFIED",
+  "expected": "404",
+  "got": "404",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "/redoc switched off (would load from a CDN)",
+  "status": "VERIFIED",
+  "expected": "404",
+  "got": "404",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "/openapi.json switched off (would load from a CDN)",
+  "status": "VERIFIED",
+  "expected": "404",
+  "got": "404",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "server listens on 127.0.0.1 only",
+  "status": "VERIFIED",
+  "expected": "['127.0.0.1:8791']",
+  "got": "['127.0.0.1:8791']",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "not reachable on the LAN address 192.168.1.5",
+  "status": "VERIFIED",
+  "expected": "False",
+  "got": "False",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "per-file limits equal upload_limits_proposal.csv (DWG, PDF)",
+  "status": "VERIFIED",
+  "expected": "(50.0, 90.0)",
+  "got": "(50.0, 90.0)",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "a DXF one byte over the per-file limit is rejected per file with a message (the rest of a set still uploads)",
+  "status": "VERIFIED",
+  "expected": "('rejected', True)",
+  "got": "('rejected', True)",
+  "note": "File too large: 52,428,801 bytes (50.00 MB). The limit for .dxf files is 50 MB = 52,428,800 bytes; this file i"
+ },
+ {
+  "area": "SEC",
+  "check": "a file of a type not accepted (.exe) is rejected per file with a message (the rest of a set still uploads)",
+  "status": "VERIFIED",
+  "expected": "('rejected', True)",
+  "got": "('rejected', True)",
+  "note": "Unsupported file type .exe: upload DXF, DWG or PDF."
+ },
+ {
+  "area": "SEC",
+  "check": "a set of 81 files (limit 80) is refused with 413",
+  "status": "VERIFIED",
+  "expected": "413",
+  "got": "413",
+  "note": "{\"detail\":\"Too many files: 81 in one upload. The limit is 80 files per building set (upload_limits_proposal.cs"
+ },
+ {
+  "area": "TRACE",
+  "check": "every Must FR in the BRD (41) has a row in the report's traceability table",
+  "status": "VERIFIED",
+  "expected": "[]",
+  "got": "[]",
+  "note": ""
+ },
+ {
+  "area": "SEC",
+  "check": "the demo's own database (app/state) is unchanged by this run",
+  "status": "VERIFIED",
+  "expected": "(3362816, 1797558451822484300, 'ca079871e41d6eff27f51027acfddffbf2de6df30698eaba6d5c90d8a5cb04f7')",
+  "got": "(3362816, 1797558451822484300, 'ca079871e41d6eff27f51027acfddffbf2de6df30698eaba6d5c90d8a5cb04f7')",
+  "note": "the verifier's quotations live in its temporary state folder, which is deleted"
+ }
+]

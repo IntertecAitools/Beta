@@ -1,0 +1,5 @@
+# Keep Beta's source material byte-exact (DXF/CSV checksums, line endings)
+docs/beta/** -text
+*.pdf binary
+*.sh text eol=lf
+deploy/** text eol=lf

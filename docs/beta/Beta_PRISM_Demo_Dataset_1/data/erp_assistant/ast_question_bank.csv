@@ -1,0 +1,21 @@
+question_id,primary_role,question,main_table,logic
+QB01,Sales,"Which quotations above AED 100,000 are waiting for approval?",erp_quotation_header,status = 'Pending approval' AND total_value_aed > 100000
+QB02,Sales,What is my pipeline of sent quotations by project?,erp_quotation_header,status = 'Sent' AND salesrep_id = :me
+QB03,Sales,Which quotations did we lose last quarter and why?,erp_quotation_header,status = 'Lost' AND decision_date in last quarter
+QB04,Management,What is our win rate by division this year?,gold.quote_kpis_monthly,group by scope
+QB05,Management,Which ten customers ordered the most this year?,erp_sales_order,top 10 by order_value_aed
+QB06,Finance,Which invoices are more than 90 days overdue?,erp_invoice,status = 'Open' AND due_date < today - 90
+QB07,Finance,What is total receivables by ageing bucket?,gold.ar_ageing,group by bucket
+QB08,Finance,What margin did we make on won lighting-control orders?,erp_quotation_header,scope = 'Lighting control' AND status = 'Won'
+QB09,Store,How many KNX presence detectors are in stock?,erp_stock_on_hand,item_code = 'LC-PD360-8M'
+QB10,Store,Which items are below reorder level?,erp_stock_on_hand,qty_on_hand - qty_reserved < reorder_level
+QB11,Procurement,Which purchase orders are late?,erp_purchase_order,status = 'In transit' AND eta_date < today
+QB12,Procurement,What is the average lead time from Schneider?,erp_purchase_order,supplier = 'Schneider'
+QB13,Estimation,What did we quote per presence detector on the last five lighting jobs?,erp_quotation_line,item_code = 'LC-PD360-8M'
+QB14,Estimation,Show all quotations for project Saffron Heights,erp_quotation_header,project_name like 'Saffron Heights%'
+QB15,Partner desk,Which partner requests are still missing information?,ptl_request,status = 'Info requested'
+QB16,Partner desk,What is the average reply time to partners this month?,ptl_request,avg(first_response_hours)
+QB17,Management,How many drawings did the design team process this month?,dsg_drawing,count by status
+QB18,Design,Which air outlet selections exceed the NR limit?,sel_selection_line,meets_acoustic_limit = false
+QB19,Sales,Which open quotations expire in the next 14 days?,erp_quotation_header,status = 'Sent' AND sent_date < today - 76
+QB20,Management,Compare HVAC and lighting-control order intake by month,erp_sales_order,"group by month, scope"

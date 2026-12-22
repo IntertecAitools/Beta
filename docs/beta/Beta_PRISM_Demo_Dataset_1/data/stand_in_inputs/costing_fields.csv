@@ -1,0 +1,39 @@
+section,field,type,source,rule_or_formula,editable_by,required,origin
+Header,Quotation number,Text,System,Next number in series,-,Yes,Standard
+Header,Revision,Number,System,+1 on each change after sending,-,Yes,Standard
+Header,Project,Lookup,ERP projects,,Estimator,Yes,Standard
+Header,Customer,Lookup,ERP customers,,Estimator,Yes,Standard
+Header,Salesperson,Lookup,ERP users,,Sales manager,Yes,Standard
+Header,Currency,Choice,ERP,AED assumed until Beta confirms,Finance,Yes,Open question Q5
+Header,Exchange rate per supplier currency,Number,Finance table,Applied to imported list prices,Finance,Yes,Open question Q5
+Header,Validity (days),Number,Default 30,,Sales manager,Yes,Standard
+Header,Payment terms,Choice,Customer record,Default from customer,Finance,Yes,Standard
+Header,Delivery terms,Choice,Default,Ex-works / delivered,Sales manager,No,Standard
+Line,Item code,Lookup,ERP item master,,Estimator,Yes,Beta costing sheet
+Line,Description,Text,ERP item master,,-,Yes,Beta costing sheet
+Line,Brand,Text,ERP item master,,-,Yes,Beta costing sheet
+Line,Quantity,Number,Use case 2 schedule,Schedule total incl. spare,Estimator,Yes,Beta costing sheet
+Line,Unit rate (supplier list),Money,ERP price list,,Purchasing,Yes,Beta costing sheet (U. Rate)
+Line,Supplier discount %,Percent,Discount table by brand,50% on imported items except frames (sample),Purchasing,Yes,Beta costing sheet
+Line,Net rate,Money,Rule,Unit rate x (1 - supplier discount),-,Yes,Beta costing sheet
+Line,Customs %,Percent,Rule,5% on imported items (sample),Finance,Yes,Beta costing sheet
+Line,Landed unit cost,Money,Rule,Net rate x (1 + customs),-,Yes,Beta costing sheet
+Line,Line cost,Money,Rule,Quantity x landed unit cost,-,Yes,Beta costing sheet
+Line,Markup %,Percent,Default by division,Alternative to margin: price = cost x (1 + markup),Estimator,No,Meeting: markup
+Line,Margin %,Percent,Default 15% (sample),Price = cost / (1 - margin),Estimator,Yes,Beta costing sheet; meeting
+Line,Special price,Money,User,Overrides the computed unit price; needs a reason and triggers approval,Sales manager,No,Meeting: special pricing
+Line,Special price reason,Text,User,Required when a special price is set,Sales manager,Conditional,Meeting: special pricing
+Line,Customer discount %,Percent,User,Applied to the line selling price,Sales manager,No,Standard
+Line,Unit selling price,Money,Rule,"From margin or markup, or the special price",-,Yes,Beta costing sheet
+Line,Line selling value,Money,Rule,Quantity x unit selling price x (1 - customer discount),-,Yes,Beta costing sheet
+Totals,T&C allowance,Money,Rule or user,"40,000 on the sample; rule to confirm with Beta",Estimator,Yes,Beta costing sheet (T&C)
+Totals,Total cost,Money,Rule,Sum of line costs,-,Yes,Beta costing sheet
+Totals,Total selling value,Money,Rule,Sum of line values + T&C,-,Yes,Beta costing sheet
+Totals,Overall margin %,Percent,Rule,1 - total cost / (total selling value - T&C),-,Yes,Beta costing sheet
+Totals,VAT,Money,Rule,5% UAE VAT where applicable,-,Yes,Standard
+Totals,Grand total,Money,Rule,Total selling value + VAT,-,Yes,Standard
+Approval,Approval route,Computed,Approval matrix,Highest rule that fires decides the approver,-,Yes,Stand-in
+Approval,Approver,Lookup,Approval matrix,,-,Yes,Stand-in
+Approval,Approval status,Choice,Workflow,"Draft, Pending approval, Approved, Rejected, Sent",-,Yes,Stand-in
+Approval,Approver comment,Text,User,Required on rejection,Approver,Conditional,Stand-in
+Approval,Approved at,Timestamp,System,,-,Yes,Stand-in

@@ -1,0 +1,756 @@
+{
+ "note": "Beta dashboards D1 to D6 on the PRISM gold views. Exported from the PRISM portal copy (prism-portal/src/modules/beta/dashboards.ts); keep the two in step.",
+ "boards": [
+  {
+   "key": "D1",
+   "title": "Executive: AI impact and quotations",
+   "summary": "Engineering hours the assistants save, and what the quotation desk sends and wins.",
+   "views": [
+    "ai_impact",
+    "quote_kpis_monthly"
+   ],
+   "tilesSql": "SELECT (SELECT sum(hours_saved) FROM iceberg.beta_gold.ai_impact) AS hours, (SELECT sum(runs) FROM iceberg.beta_gold.ai_impact) AS runs,\n      (SELECT sum(value_quoted_aed) FROM iceberg.beta_gold.quote_kpis_monthly) AS quoted, (SELECT sum(value_won_aed) FROM iceberg.beta_gold.quote_kpis_monthly) AS won,\n      (SELECT sum(won) * 1.0 / nullif(sum(quotes_sent), 0) FROM iceberg.beta_gold.quote_kpis_monthly) AS win_rate",
+   "tiles": [
+    {
+     "col": "hours",
+     "label": "Hours saved by AI",
+     "fmt": "hours",
+     "footnote": "Across all AI use cases",
+     "tone": "brand",
+     "icon": "clock"
+    },
+    {
+     "col": "runs",
+     "label": "AI runs",
+     "fmt": "int",
+     "footnote": "Take-off, selection, schedules",
+     "tone": "violet",
+     "icon": "zap"
+    },
+    {
+     "col": "quoted",
+     "label": "Value quoted",
+     "fmt": "aed",
+     "footnote": "All months on record",
+     "tone": "blue",
+     "icon": "coins"
+    },
+    {
+     "col": "won",
+     "label": "Value won",
+     "fmt": "aed",
+     "footnote": "Quotations converted",
+     "tone": "green",
+     "icon": "trophy"
+    },
+    {
+     "col": "win_rate",
+     "label": "Win rate",
+     "fmt": "pct",
+     "footnote": "Won ÷ quotations sent",
+     "tone": "teal",
+     "icon": "percent"
+    }
+   ],
+   "charts": [
+    {
+     "id": "hours",
+     "title": "Hours saved by use case",
+     "description": "Manual minutes minus AI minutes, over every run",
+     "kind": "bars",
+     "fmt": "hours",
+     "sql": "SELECT use_case AS label, sum(hours_saved) AS value FROM iceberg.beta_gold.ai_impact GROUP BY 1 ORDER BY 2 DESC"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted and won per month",
+     "description": "AED, all scopes",
+     "kind": "line",
+     "fmt": "aed",
+     "sql": "SELECT CAST(month AS varchar) AS label, sum(value_quoted_aed) AS quoted, sum(value_won_aed) AS won FROM iceberg.beta_gold.quote_kpis_monthly GROUP BY 1 ORDER BY 1",
+     "series": [
+      {
+       "col": "quoted",
+       "label": "Value quoted"
+      },
+      {
+       "col": "won",
+       "label": "Value won"
+      }
+     ]
+    }
+   ],
+   "table": {
+    "title": "AI use cases",
+    "description": "Median minutes per run, with and without the assistant",
+    "sql": "SELECT use_case, runs, median_ai_minutes, median_manual_minutes, hours_saved, accepted_without_edit_rate FROM iceberg.beta_gold.ai_impact ORDER BY hours_saved DESC",
+    "columns": [
+     {
+      "col": "use_case",
+      "label": "Use case",
+      "fmt": "text"
+     },
+     {
+      "col": "runs",
+      "label": "Runs",
+      "fmt": "int"
+     },
+     {
+      "col": "median_ai_minutes",
+      "label": "AI minutes",
+      "fmt": "num1"
+     },
+     {
+      "col": "median_manual_minutes",
+      "label": "Manual minutes",
+      "fmt": "num1"
+     },
+     {
+      "col": "hours_saved",
+      "label": "Hours saved",
+      "fmt": "hours"
+     },
+     {
+      "col": "accepted_without_edit_rate",
+      "label": "Accepted unedited",
+      "fmt": "pct"
+     }
+    ]
+   }
+  },
+  {
+   "key": "D2",
+   "title": "Design accuracy and selection compliance",
+   "summary": "How close AI take-offs come to the engineer, and how many selections stay within limits.",
+   "views": [
+    "design_accuracy",
+    "selection_compliance"
+   ],
+   "tilesSql": "SELECT (SELECT count(*) FROM iceberg.beta_gold.design_accuracy) AS layouts, (SELECT avg(CASE WHEN count_difference = 0 THEN 1.0 ELSE 0 END) FROM iceberg.beta_gold.design_accuracy) AS exact,\n      (SELECT approx_percentile(coverage_pct, 0.5) / 100 FROM iceberg.beta_gold.design_accuracy) AS coverage, (SELECT approx_percentile(minutes_to_approval, 0.5) / 60.0 FROM iceberg.beta_gold.design_accuracy) AS approval,\n      (SELECT sum(lines_within_limit) * 1.0 / nullif(sum(selection_lines), 0) FROM iceberg.beta_gold.selection_compliance) AS within",
+   "tiles": [
+    {
+     "col": "layouts",
+     "label": "AI layouts",
+     "fmt": "int",
+     "footnote": "Sensor layouts proposed",
+     "tone": "brand",
+     "icon": "layers"
+    },
+    {
+     "col": "exact",
+     "label": "Exact device count",
+     "fmt": "pct",
+     "footnote": "AI count equals engineer count",
+     "tone": "green",
+     "icon": "check"
+    },
+    {
+     "col": "coverage",
+     "label": "Median coverage",
+     "fmt": "pct",
+     "footnote": "Floor area covered",
+     "tone": "teal",
+     "icon": "gauge"
+    },
+    {
+     "col": "approval",
+     "label": "Median to approval",
+     "fmt": "hours",
+     "footnote": "From proposal to sign-off",
+     "tone": "violet",
+     "icon": "timer"
+    },
+    {
+     "col": "within",
+     "label": "Selections within limits",
+     "fmt": "pct",
+     "footnote": "Velocity and pressure drop",
+     "tone": "blue",
+     "icon": "gauge"
+    }
+   ],
+   "charts": [
+    {
+     "id": "level",
+     "title": "Layouts by level type",
+     "description": "AI sensor layouts proposed",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT level_type AS label, count(*) AS value FROM iceberg.beta_gold.design_accuracy GROUP BY 1 ORDER BY 2 DESC"
+    },
+    {
+     "id": "edits",
+     "title": "Engineer edits per layout",
+     "description": "Average edits before approval, by level type",
+     "kind": "bars",
+     "fmt": "num1",
+     "sql": "SELECT level_type AS label, avg(edits_count) AS value FROM iceberg.beta_gold.design_accuracy GROUP BY 1 ORDER BY 2 DESC"
+    },
+    {
+     "id": "over",
+     "title": "Selection lines over the limit",
+     "description": "Lines resized to meet velocity limits, by level",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT level AS label, sum(lines_over_limit) AS value FROM iceberg.beta_gold.selection_compliance GROUP BY 1 HAVING sum(lines_over_limit) > 0 ORDER BY 2 DESC LIMIT 10"
+    },
+    {
+     "id": "outlets",
+     "title": "Outlets selected by level",
+     "description": "Air outlets on the selection schedule",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT level AS label, sum(outlets) AS value FROM iceberg.beta_gold.selection_compliance GROUP BY 1 ORDER BY 2 DESC LIMIT 10"
+    }
+   ],
+   "table": {
+    "title": "Selection compliance by level",
+    "description": "Lines checked against velocity and pressure-drop limits",
+    "sql": "SELECT project_ref, level, selection_lines, outlets, lines_within_limit, lines_over_limit, max_velocity_ms, p90_pressure_drop_pa FROM iceberg.beta_gold.selection_compliance ORDER BY project_ref, selection_lines DESC",
+    "columns": [
+     {
+      "col": "project_ref",
+      "label": "Project",
+      "fmt": "text"
+     },
+     {
+      "col": "level",
+      "label": "Level",
+      "fmt": "text"
+     },
+     {
+      "col": "selection_lines",
+      "label": "Lines",
+      "fmt": "int"
+     },
+     {
+      "col": "outlets",
+      "label": "Outlets",
+      "fmt": "int"
+     },
+     {
+      "col": "lines_within_limit",
+      "label": "Within limit",
+      "fmt": "int"
+     },
+     {
+      "col": "lines_over_limit",
+      "label": "Over limit",
+      "fmt": "int"
+     },
+     {
+      "col": "max_velocity_ms",
+      "label": "Max velocity m/s",
+      "fmt": "num1"
+     },
+     {
+      "col": "p90_pressure_drop_pa",
+      "label": "P90 pressure drop Pa",
+      "fmt": "num1"
+     }
+    ]
+   }
+  },
+  {
+   "key": "D3",
+   "title": "Sales pipeline",
+   "summary": "Open quotations, what is about to expire, and the monthly quoting trend.",
+   "views": [
+    "quote_pipeline_open",
+    "quote_kpis_monthly"
+   ],
+   "tilesSql": "SELECT (SELECT sum(total_value_aed) FROM iceberg.beta_gold.quote_pipeline_open) AS pipeline, (SELECT count(*) FROM iceberg.beta_gold.quote_pipeline_open) AS open,\n      (SELECT count_if(age_days >= 60) FROM iceberg.beta_gold.quote_pipeline_open) AS expiring, (SELECT avg(margin_pct) FROM iceberg.beta_gold.quote_pipeline_open) AS margin,\n      (SELECT approx_percentile(median_turnaround_days, 0.5) FROM iceberg.beta_gold.quote_kpis_monthly) AS turnaround",
+   "tiles": [
+    {
+     "col": "pipeline",
+     "label": "Open pipeline",
+     "fmt": "aed",
+     "footnote": "Quotations awaiting a decision",
+     "tone": "brand",
+     "icon": "coins"
+    },
+    {
+     "col": "open",
+     "label": "Open quotations",
+     "fmt": "int",
+     "footnote": "Sent or in negotiation",
+     "tone": "blue",
+     "icon": "file"
+    },
+    {
+     "col": "expiring",
+     "label": "Older than 60 days",
+     "fmt": "int",
+     "footnote": "Sent over 60 days ago",
+     "tone": "amber",
+     "icon": "alert"
+    },
+    {
+     "col": "margin",
+     "label": "Average margin",
+     "fmt": "pct",
+     "footnote": "On open quotations",
+     "tone": "green",
+     "icon": "percent"
+    },
+    {
+     "col": "turnaround",
+     "label": "Turnaround",
+     "fmt": "days",
+     "footnote": "Median, request to quotation",
+     "tone": "violet",
+     "icon": "timer"
+    }
+   ],
+   "charts": [
+    {
+     "id": "trend",
+     "title": "Quoted and won per month",
+     "description": "AED, all scopes",
+     "kind": "line",
+     "fmt": "aed",
+     "sql": "SELECT CAST(month AS varchar) AS label, sum(value_quoted_aed) AS quoted, sum(value_won_aed) AS won FROM iceberg.beta_gold.quote_kpis_monthly GROUP BY 1 ORDER BY 1",
+     "series": [
+      {
+       "col": "quoted",
+       "label": "Value quoted"
+      },
+      {
+       "col": "won",
+       "label": "Value won"
+      }
+     ]
+    },
+    {
+     "id": "customers",
+     "title": "Open pipeline by customer",
+     "description": "Top 8 by value",
+     "kind": "bars",
+     "fmt": "aed",
+     "sql": "SELECT customer_name AS label, sum(total_value_aed) AS value FROM iceberg.beta_gold.quote_pipeline_open GROUP BY 1 ORDER BY 2 DESC LIMIT 8"
+    },
+    {
+     "id": "scope",
+     "title": "Open pipeline by scope",
+     "description": "AED",
+     "kind": "bars",
+     "fmt": "aed",
+     "sql": "SELECT scope AS label, sum(total_value_aed) AS value FROM iceberg.beta_gold.quote_pipeline_open GROUP BY 1 ORDER BY 2 DESC"
+    },
+    {
+     "id": "age",
+     "title": "Open quotations by age",
+     "description": "Days since the quotation was sent",
+     "kind": "columns",
+     "fmt": "int",
+     "sql": "SELECT label, count(*) AS value FROM (SELECT CASE WHEN age_days < 30 THEN '0-29 days' WHEN age_days < 60 THEN '30-59 days' WHEN age_days < 90 THEN '60-89 days' ELSE '90+ days' END AS label FROM iceberg.beta_gold.quote_pipeline_open) GROUP BY 1 ORDER BY 1"
+    }
+   ],
+   "table": {
+    "title": "Open quotations",
+    "description": "Largest first",
+    "sql": "SELECT quote_id, project_name, customer_name, scope, status, total_value_aed, margin_pct, age_days FROM iceberg.beta_gold.quote_pipeline_open ORDER BY total_value_aed DESC",
+    "columns": [
+     {
+      "col": "quote_id",
+      "label": "Quotation",
+      "fmt": "text"
+     },
+     {
+      "col": "project_name",
+      "label": "Project",
+      "fmt": "text"
+     },
+     {
+      "col": "customer_name",
+      "label": "Customer",
+      "fmt": "text"
+     },
+     {
+      "col": "scope",
+      "label": "Scope",
+      "fmt": "text"
+     },
+     {
+      "col": "status",
+      "label": "Status",
+      "fmt": "text"
+     },
+     {
+      "col": "total_value_aed",
+      "label": "Value AED",
+      "fmt": "aed"
+     },
+     {
+      "col": "margin_pct",
+      "label": "Margin",
+      "fmt": "pct"
+     },
+     {
+      "col": "age_days",
+      "label": "Age days",
+      "fmt": "int"
+     }
+    ]
+   }
+  },
+  {
+   "key": "D4",
+   "title": "Partner requests",
+   "summary": "Requests from overseas partners: volume, completeness on arrival and speed to quote.",
+   "views": [
+    "partner_request_kpis_monthly"
+   ],
+   "tilesSql": "SELECT sum(requests) AS requests, sum(incomplete_on_arrival) * 1.0 / nullif(sum(requests), 0) AS incomplete, approx_percentile(median_first_response_h, 0.5) AS response,\n      approx_percentile(median_days_to_quote, 0.5) AS to_quote, count(DISTINCT country) AS countries FROM iceberg.beta_gold.partner_request_kpis_monthly",
+   "tiles": [
+    {
+     "col": "requests",
+     "label": "Partner requests",
+     "fmt": "int",
+     "footnote": "All months on record",
+     "tone": "brand",
+     "icon": "message"
+    },
+    {
+     "col": "countries",
+     "label": "Countries",
+     "fmt": "int",
+     "footnote": "Partners sending requests",
+     "tone": "blue",
+     "icon": "globe"
+    },
+    {
+     "col": "incomplete",
+     "label": "Incomplete on arrival",
+     "fmt": "pct",
+     "footnote": "Missing a required field",
+     "tone": "amber",
+     "icon": "alert"
+    },
+    {
+     "col": "response",
+     "label": "First response",
+     "fmt": "hours",
+     "footnote": "Median",
+     "tone": "teal",
+     "icon": "timer"
+    },
+    {
+     "col": "to_quote",
+     "label": "Days to quotation",
+     "fmt": "days",
+     "footnote": "Median",
+     "tone": "violet",
+     "icon": "clock"
+    }
+   ],
+   "charts": [
+    {
+     "id": "month",
+     "title": "Requests per month",
+     "description": "All countries and scopes",
+     "kind": "line",
+     "fmt": "int",
+     "sql": "SELECT substr(CAST(month AS varchar), 1, 10) AS label, sum(requests) AS value FROM iceberg.beta_gold.partner_request_kpis_monthly GROUP BY 1 ORDER BY 1",
+     "series": [
+      {
+       "col": "value",
+       "label": "Requests"
+      }
+     ]
+    },
+    {
+     "id": "country",
+     "title": "Requests by country",
+     "description": "Top 10",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT country AS label, sum(requests) AS value FROM iceberg.beta_gold.partner_request_kpis_monthly GROUP BY 1 ORDER BY 2 DESC LIMIT 10"
+    },
+    {
+     "id": "scope",
+     "title": "Requests by scope",
+     "description": "What partners ask for",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT scope AS label, sum(requests) AS value FROM iceberg.beta_gold.partner_request_kpis_monthly GROUP BY 1 ORDER BY 2 DESC"
+    },
+    {
+     "id": "won",
+     "title": "Requests won by country",
+     "description": "Top 10",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT country AS label, sum(won) AS value FROM iceberg.beta_gold.partner_request_kpis_monthly GROUP BY 1 HAVING sum(won) > 0 ORDER BY 2 DESC LIMIT 10"
+    }
+   ],
+   "table": {
+    "title": "Partner requests by country",
+    "description": "Most requests first",
+    "sql": "SELECT country, sum(requests) AS requests, sum(incomplete_on_arrival) * 1.0 / nullif(sum(requests), 0) AS incomplete, avg(median_first_response_h) AS response, avg(median_days_to_quote) AS to_quote, sum(won) AS won FROM iceberg.beta_gold.partner_request_kpis_monthly GROUP BY 1 ORDER BY 2 DESC",
+    "columns": [
+     {
+      "col": "country",
+      "label": "Country",
+      "fmt": "text"
+     },
+     {
+      "col": "requests",
+      "label": "Requests",
+      "fmt": "int"
+     },
+     {
+      "col": "incomplete",
+      "label": "Incomplete",
+      "fmt": "pct"
+     },
+     {
+      "col": "response",
+      "label": "First response",
+      "fmt": "hours"
+     },
+     {
+      "col": "to_quote",
+      "label": "Days to quote",
+      "fmt": "num1"
+     },
+     {
+      "col": "won",
+      "label": "Won",
+      "fmt": "int"
+     }
+    ]
+   }
+  },
+  {
+   "key": "D5",
+   "title": "Receivables, stock and ERP assistant",
+   "summary": "Open receivables by age, stock cover by warehouse, and who asks the ERP assistant what.",
+   "views": [
+    "ar_ageing",
+    "stock_cover",
+    "assistant_usage_daily"
+   ],
+   "tilesSql": "SELECT (SELECT sum(open_amount_aed) FROM iceberg.beta_gold.ar_ageing) AS open_ar, (SELECT sum(open_amount_aed) FROM iceberg.beta_gold.ar_ageing WHERE bucket = '90+') AS overdue90,\n      (SELECT count(DISTINCT customer_id) FROM iceberg.beta_gold.ar_ageing) AS customers, (SELECT count(DISTINCT item_code) FROM iceberg.beta_gold.stock_cover WHERE below_reorder) AS reorder,\n      (SELECT sum(questions) FROM iceberg.beta_gold.assistant_usage_daily) AS questions",
+   "tiles": [
+    {
+     "col": "open_ar",
+     "label": "Open receivables",
+     "fmt": "aed",
+     "footnote": "All ageing buckets",
+     "tone": "brand",
+     "icon": "coins"
+    },
+    {
+     "col": "overdue90",
+     "label": "Over 90 days",
+     "fmt": "aed",
+     "footnote": "Chase first",
+     "tone": "amber",
+     "icon": "alert"
+    },
+    {
+     "col": "customers",
+     "label": "Customers owing",
+     "fmt": "int",
+     "footnote": "With an open invoice",
+     "tone": "blue",
+     "icon": "users"
+    },
+    {
+     "col": "reorder",
+     "label": "Items to reorder",
+     "fmt": "int",
+     "footnote": "Below reorder level",
+     "tone": "orange",
+     "icon": "box"
+    },
+    {
+     "col": "questions",
+     "label": "Assistant questions",
+     "fmt": "int",
+     "footnote": "Asked of the ERP assistant",
+     "tone": "violet",
+     "icon": "message"
+    }
+   ],
+   "charts": [
+    {
+     "id": "ageing",
+     "title": "Receivables by age",
+     "description": "Open amount, AED",
+     "kind": "columns",
+     "fmt": "aed",
+     "sql": "SELECT bucket AS label, sum(open_amount_aed) AS value FROM iceberg.beta_gold.ar_ageing GROUP BY 1 ORDER BY 1"
+    },
+    {
+     "id": "customers",
+     "title": "Largest open balances",
+     "description": "Top 8 customers, AED",
+     "kind": "bars",
+     "fmt": "aed",
+     "sql": "SELECT customer_name AS label, sum(open_amount_aed) AS value FROM iceberg.beta_gold.ar_ageing GROUP BY 1 ORDER BY 2 DESC LIMIT 8"
+    },
+    {
+     "id": "stock",
+     "title": "Stock available by warehouse",
+     "description": "Units on hand",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT warehouse_id AS label, sum(qty_available) AS value FROM iceberg.beta_gold.stock_cover GROUP BY 1 ORDER BY 2 DESC"
+    },
+    {
+     "id": "roles",
+     "title": "Assistant questions by role",
+     "description": "All days on record",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT role AS label, sum(questions) AS value FROM iceberg.beta_gold.assistant_usage_daily GROUP BY 1 ORDER BY 2 DESC"
+    }
+   ],
+   "table": {
+    "title": "Overdue receivables",
+    "description": "Past due date, largest first",
+    "sql": "SELECT customer_id, customer_name, country, bucket, open_amount_aed, invoices FROM iceberg.beta_gold.ar_ageing WHERE bucket <> '0 Not due' ORDER BY open_amount_aed DESC",
+    "columns": [
+     {
+      "col": "customer_id",
+      "label": "Customer",
+      "fmt": "text"
+     },
+     {
+      "col": "customer_name",
+      "label": "Name",
+      "fmt": "text"
+     },
+     {
+      "col": "country",
+      "label": "Country",
+      "fmt": "text"
+     },
+     {
+      "col": "bucket",
+      "label": "Days overdue",
+      "fmt": "text"
+     },
+     {
+      "col": "open_amount_aed",
+      "label": "Open AED",
+      "fmt": "aed"
+     },
+     {
+      "col": "invoices",
+      "label": "Invoices",
+      "fmt": "int"
+     }
+    ]
+   }
+  },
+  {
+   "key": "D6",
+   "title": "Platform health",
+   "summary": "Every ingest and transformation job behind the lakehouse: runs, success and duration.",
+   "views": [
+    "platform_health"
+   ],
+   "tilesSql": "SELECT count(*) AS jobs, sum(runs) AS runs, sum(runs * success_rate) / nullif(sum(runs), 0) AS success, sum(runs * avg_duration_s) / nullif(sum(runs), 0) AS duration, CAST(max(last_run) AS varchar) AS last_run FROM iceberg.beta_gold.platform_health",
+   "tiles": [
+    {
+     "col": "jobs",
+     "label": "Pipeline jobs",
+     "fmt": "int",
+     "footnote": "NiFi ingest and Spark jobs",
+     "tone": "brand",
+     "icon": "layers"
+    },
+    {
+     "col": "runs",
+     "label": "Runs",
+     "fmt": "int",
+     "footnote": "All jobs",
+     "tone": "blue",
+     "icon": "activity"
+    },
+    {
+     "col": "success",
+     "label": "Success rate",
+     "fmt": "pct",
+     "footnote": "Weighted by runs",
+     "tone": "green",
+     "icon": "check"
+    },
+    {
+     "col": "duration",
+     "label": "Average duration",
+     "fmt": "sec",
+     "footnote": "Per run",
+     "tone": "violet",
+     "icon": "timer"
+    },
+    {
+     "col": "last_run",
+     "label": "Last run",
+     "fmt": "date",
+     "footnote": "Most recent job",
+     "tone": "teal",
+     "icon": "clock"
+    }
+   ],
+   "charts": [
+    {
+     "id": "runs",
+     "title": "Runs by job",
+     "description": "All runs on record",
+     "kind": "bars",
+     "fmt": "int",
+     "sql": "SELECT job_name AS label, runs AS value FROM iceberg.beta_gold.platform_health ORDER BY 2 DESC"
+    },
+    {
+     "id": "duration",
+     "title": "Average duration by job",
+     "description": "Seconds per run",
+     "kind": "bars",
+     "fmt": "sec",
+     "sql": "SELECT job_name AS label, avg_duration_s AS value FROM iceberg.beta_gold.platform_health ORDER BY 2 DESC"
+    }
+   ],
+   "table": {
+    "title": "Jobs",
+    "description": "Bronze ingest, Silver conform and Gold publish",
+    "sql": "SELECT job_name, layer, runs, success_rate, avg_duration_s, CAST(last_run AS varchar) AS last_run FROM iceberg.beta_gold.platform_health ORDER BY layer, job_name",
+    "columns": [
+     {
+      "col": "job_name",
+      "label": "Job",
+      "fmt": "text"
+     },
+     {
+      "col": "layer",
+      "label": "Layer",
+      "fmt": "text"
+     },
+     {
+      "col": "runs",
+      "label": "Runs",
+      "fmt": "int"
+     },
+     {
+      "col": "success_rate",
+      "label": "Success",
+      "fmt": "pct"
+     },
+     {
+      "col": "avg_duration_s",
+      "label": "Avg duration",
+      "fmt": "sec"
+     },
+     {
+      "col": "last_run",
+      "label": "Last run",
+      "fmt": "date"
+     }
+    ]
+   }
+  }
+ ]
+}

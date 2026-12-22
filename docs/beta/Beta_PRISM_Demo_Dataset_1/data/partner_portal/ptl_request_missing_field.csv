@@ -1,0 +1,202 @@
+request_id,missing_field
+PRQ00004,Airflow per outlet
+PRQ00010,Airflow per outlet
+PRQ00010,Finish / RAL colour
+PRQ00015,BOQ or schedule
+PRQ00016,Required delivery date
+PRQ00017,Airflow per outlet
+PRQ00020,Acoustic limit (NC/NR)
+PRQ00023,Project location
+PRQ00027,Finish / RAL colour
+PRQ00027,Required delivery date
+PRQ00029,Preferred brand
+PRQ00034,BOQ or schedule
+PRQ00034,Finish / RAL colour
+PRQ00036,BOQ or schedule
+PRQ00036,Number of floors
+PRQ00041,Drawings (DWG or PDF)
+PRQ00045,Airflow per outlet
+PRQ00048,Drawings (DWG or PDF)
+PRQ00050,Airflow per outlet
+PRQ00051,Required delivery date
+PRQ00054,BOQ or schedule
+PRQ00055,Number of floors
+PRQ00056,Finish / RAL colour
+PRQ00058,BOQ or schedule
+PRQ00062,Airflow per outlet
+PRQ00063,Finish / RAL colour
+PRQ00065,Preferred brand
+PRQ00070,Drawings (DWG or PDF)
+PRQ00071,Finish / RAL colour
+PRQ00072,Finish / RAL colour
+PRQ00073,Preferred brand
+PRQ00074,Finish / RAL colour
+PRQ00074,Required delivery date
+PRQ00075,Finish / RAL colour
+PRQ00077,Airflow per outlet
+PRQ00079,Finish / RAL colour
+PRQ00080,Preferred brand
+PRQ00081,Required delivery date
+PRQ00082,Acoustic limit (NC/NR)
+PRQ00083,Drawings (DWG or PDF)
+PRQ00083,Required delivery date
+PRQ00085,Airflow per outlet
+PRQ00086,Finish / RAL colour
+PRQ00086,Required delivery date
+PRQ00089,Number of floors
+PRQ00091,Preferred brand
+PRQ00092,Drawings (DWG or PDF)
+PRQ00094,Required delivery date
+PRQ00098,Consultant name
+PRQ00099,Drawings (DWG or PDF)
+PRQ00099,BOQ or schedule
+PRQ00099,Airflow per outlet
+PRQ00100,Preferred brand
+PRQ00100,Consultant name
+PRQ00102,Acoustic limit (NC/NR)
+PRQ00103,BOQ or schedule
+PRQ00105,Acoustic limit (NC/NR)
+PRQ00106,Required delivery date
+PRQ00108,Drawings (DWG or PDF)
+PRQ00109,Finish / RAL colour
+PRQ00110,Required delivery date
+PRQ00115,Acoustic limit (NC/NR)
+PRQ00115,Project location
+PRQ00118,Consultant name
+PRQ00119,Number of floors
+PRQ00119,Acoustic limit (NC/NR)
+PRQ00120,Preferred brand
+PRQ00121,BOQ or schedule
+PRQ00123,Preferred brand
+PRQ00124,Drawings (DWG or PDF)
+PRQ00124,Acoustic limit (NC/NR)
+PRQ00124,Required delivery date
+PRQ00125,Required delivery date
+PRQ00127,Airflow per outlet
+PRQ00127,Required delivery date
+PRQ00128,Airflow per outlet
+PRQ00129,Required delivery date
+PRQ00130,Acoustic limit (NC/NR)
+PRQ00131,Acoustic limit (NC/NR)
+PRQ00134,Finish / RAL colour
+PRQ00134,Preferred brand
+PRQ00135,BOQ or schedule
+PRQ00139,BOQ or schedule
+PRQ00139,Required delivery date
+PRQ00139,Consultant name
+PRQ00140,Finish / RAL colour
+PRQ00142,Number of floors
+PRQ00144,Airflow per outlet
+PRQ00144,Required delivery date
+PRQ00145,Consultant name
+PRQ00147,Required delivery date
+PRQ00151,Required delivery date
+PRQ00153,Airflow per outlet
+PRQ00153,Required delivery date
+PRQ00159,Finish / RAL colour
+PRQ00160,Preferred brand
+PRQ00162,Drawings (DWG or PDF)
+PRQ00163,Required delivery date
+PRQ00163,Consultant name
+PRQ00166,BOQ or schedule
+PRQ00169,Acoustic limit (NC/NR)
+PRQ00170,Acoustic limit (NC/NR)
+PRQ00174,Preferred brand
+PRQ00175,Airflow per outlet
+PRQ00176,Finish / RAL colour
+PRQ00179,Required delivery date
+PRQ00182,Acoustic limit (NC/NR)
+PRQ00183,Airflow per outlet
+PRQ00185,Finish / RAL colour
+PRQ00185,Preferred brand
+PRQ00187,Number of floors
+PRQ00188,Acoustic limit (NC/NR)
+PRQ00188,Finish / RAL colour
+PRQ00192,BOQ or schedule
+PRQ00193,Airflow per outlet
+PRQ00194,BOQ or schedule
+PRQ00195,Required delivery date
+PRQ00198,Number of floors
+PRQ00199,Drawings (DWG or PDF)
+PRQ00201,BOQ or schedule
+PRQ00207,Required delivery date
+PRQ00210,BOQ or schedule
+PRQ00210,Acoustic limit (NC/NR)
+PRQ00210,Finish / RAL colour
+PRQ00214,Acoustic limit (NC/NR)
+PRQ00215,Consultant name
+PRQ00219,Number of floors
+PRQ00219,Airflow per outlet
+PRQ00221,Acoustic limit (NC/NR)
+PRQ00221,Required delivery date
+PRQ00222,Preferred brand
+PRQ00223,Preferred brand
+PRQ00223,Required delivery date
+PRQ00225,Consultant name
+PRQ00227,Acoustic limit (NC/NR)
+PRQ00228,Required delivery date
+PRQ00229,Number of floors
+PRQ00230,Project location
+PRQ00233,Acoustic limit (NC/NR)
+PRQ00235,Airflow per outlet
+PRQ00236,Required delivery date
+PRQ00237,Required delivery date
+PRQ00238,Acoustic limit (NC/NR)
+PRQ00238,Preferred brand
+PRQ00241,Finish / RAL colour
+PRQ00242,Required delivery date
+PRQ00244,BOQ or schedule
+PRQ00245,Project location
+PRQ00250,Required delivery date
+PRQ00251,Required delivery date
+PRQ00253,Required delivery date
+PRQ00256,Consultant name
+PRQ00257,BOQ or schedule
+PRQ00257,Project location
+PRQ00260,Acoustic limit (NC/NR)
+PRQ00261,Acoustic limit (NC/NR)
+PRQ00261,Required delivery date
+PRQ00262,Drawings (DWG or PDF)
+PRQ00266,Number of floors
+PRQ00266,Required delivery date
+PRQ00268,BOQ or schedule
+PRQ00269,Preferred brand
+PRQ00271,Finish / RAL colour
+PRQ00272,Acoustic limit (NC/NR)
+PRQ00274,Acoustic limit (NC/NR)
+PRQ00274,Required delivery date
+PRQ00275,BOQ or schedule
+PRQ00276,Required delivery date
+PRQ00277,Required delivery date
+PRQ00278,Acoustic limit (NC/NR)
+PRQ00279,Airflow per outlet
+PRQ00280,Finish / RAL colour
+PRQ00281,Finish / RAL colour
+PRQ00282,Airflow per outlet
+PRQ00282,Acoustic limit (NC/NR)
+PRQ00282,Consultant name
+PRQ00284,Required delivery date
+PRQ00287,Number of floors
+PRQ00287,Consultant name
+PRQ00289,Finish / RAL colour
+PRQ00296,Drawings (DWG or PDF)
+PRQ00296,BOQ or schedule
+PRQ00300,Drawings (DWG or PDF)
+PRQ00303,Airflow per outlet
+PRQ00303,Required delivery date
+PRQ00305,Drawings (DWG or PDF)
+PRQ00307,Required delivery date
+PRQ00308,BOQ or schedule
+PRQ00310,Airflow per outlet
+PRQ00310,Required delivery date
+PRQ00315,Drawings (DWG or PDF)
+PRQ00315,BOQ or schedule
+PRQ00318,Preferred brand
+PRQ00319,Required delivery date
+PRQ00324,BOQ or schedule
+PRQ00325,BOQ or schedule
+PRQ00325,Airflow per outlet
+PRQ00326,Acoustic limit (NC/NR)
+PRQ00329,Number of floors
+PRQ00330,BOQ or schedule
+PRQ00330,Number of floors

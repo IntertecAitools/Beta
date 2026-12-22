@@ -1,0 +1,61 @@
+customer_id,customer_name,customer_type,country,city,segment,credit_limit_aed,payment_terms_days,salesrep_id,created_date,is_synthetic
+C0001,Zarqa Vale MEP Contracting LLC,MEP Contractor,UAE,Sharjah,Domestic,2000000,90,SR03,2016-05-14,True
+C0002,Tamarind Coast Electromechanical LLC,Main Contractor,Nigeria,Lagos,Export,2000000,90,SR07,2018-11-25,True
+C0003,Silver Dhow Technical Services LLC,Electrical Contractor,Jordan,Amman,Export,250000,60,SR06,2017-12-08,True
+C0004,Qasr Ridge Building Contracting LLC,Main Contractor,KSA,Riyadh,Export,2000000,120,SR06,2023-11-27,True
+C0005,Opal Sands Engineering Works LLC,MEP Contractor,KSA,Riyadh,Export,1000000,90,SR06,2018-10-29,True
+C0006,Falconcrest MEP Contracting LLC,MEP Contractor,UAE,Dubai,Domestic,250000,90,SR03,2024-07-11,True
+C0007,Mirage Arc Electromechanical LLC,MEP Contractor,UAE,Dubai,Domestic,250000,90,SR03,2020-01-20,True
+C0008,Saffron Line Technical Services LLC,MEP Contractor,UAE,Dubai,Domestic,250000,120,SR03,2016-02-22,True
+C0009,Lumen Gulf Building Contracting LLC,MEP Contractor,UAE,Abu Dhabi,Domestic,500000,90,SR05,2013-11-25,True
+C0010,Corniche Peak Engineering Works LLC,MEP Contractor,KSA,Jeddah,Export,500000,90,SR06,2013-09-01,True
+C0011,Azure Fort MEP Contracting LLC,MEP Contractor,KSA,Riyadh,Export,2000000,90,SR06,2015-08-08,True
+C0012,Desert Lark Electromechanical LLC,MEP Contractor,UAE,Dubai,Domestic,750000,120,SR02,2016-09-30,True
+C0013,Pearl Anchor Technical Services LLC,Main Contractor,UAE,Dubai,Domestic,2000000,90,SR01,2019-06-18,True
+C0014,Cedar Wadi Building Contracting LLC,MEP Contractor,UAE,Abu Dhabi,Domestic,500000,60,SR02,2016-05-10,True
+C0015,Ivory Dune Engineering Works LLC,Electrical Contractor,UAE,Abu Dhabi,Domestic,2000000,60,SR08,2019-04-19,True
+C0016,Sable Point MEP Contracting LLC,MEP Contractor,Qatar,Doha,Export,500000,60,SR06,2015-11-29,True
+C0017,Cobalt Bay Electromechanical LLC,Electrical Contractor,UAE,Dubai,Domestic,750000,90,SR02,2021-05-06,True
+C0018,Juniper Oasis Technical Services LLC,MEP Contractor,Qatar,Doha,Export,2000000,90,SR06,2015-08-01,True
+C0019,Halo Harbour Building Contracting LLC,MEP Contractor,UAE,Sharjah,Domestic,1000000,90,SR01,2014-12-26,True
+C0020,Basalt Gate Engineering Works LLC,Main Contractor,UAE,Dubai,Domestic,750000,60,SR08,2019-02-22,True
+C0021,Amber Creek MEP Contracting LLC,Electrical Contractor,UAE,Abu Dhabi,Domestic,750000,90,SR04,2012-04-30,True
+C0022,Indigo Reef Electromechanical LLC,MEP Contractor,Jordan,Amman,Export,750000,60,SR06,2023-02-04,True
+C0023,Granite Souk Technical Services LLC,MEP Contractor,UAE,Dubai,Domestic,2000000,120,SR05,2020-06-23,True
+C0024,Willow Marsa Building Contracting LLC,Trader / Reseller,UAE,Dubai,Domestic,1000000,90,SR05,2020-07-16,True
+C0025,Onyx Plateau Engineering Works LLC,Electrical Contractor,UAE,Dubai,Domestic,750000,60,SR08,2023-08-23,True
+C0026,Coral Keystone MEP Contracting LLC,MEP Contractor,Qatar,Doha,Export,500000,90,SR06,2019-03-03,True
+C0027,Meridian Sand Electromechanical LLC,Electrical Contractor,UAE,Dubai,Domestic,750000,90,SR01,2013-04-08,True
+C0028,Topaz Heights Technical Services LLC,MEP Contractor,UAE,Dubai,Domestic,500000,120,SR03,2019-08-24,True
+C0029,Verdant Majlis Building Contracting LLC,MEP Contractor,UAE,Dubai,Domestic,750000,90,SR03,2013-07-22,True
+C0030,Copper Lagoon Engineering Works LLC,Main Contractor,UAE,Abu Dhabi,Domestic,2000000,90,SR03,2016-01-15,True
+C0031,Zarqa Vale Engineering Works LLC 30,MEP Contractor,UAE,Abu Dhabi,Domestic,250000,90,SR02,2023-07-14,True
+C0032,Saffron Line Electromechanical LLC 31,MEP Contractor,UAE,Dubai,Domestic,2000000,120,SR04,2019-05-28,True
+C0033,Ivory Dune Electromechanical LLC 32,Main Contractor,UAE,Abu Dhabi,Domestic,750000,90,SR05,2020-10-28,True
+C0034,Indigo Reef Technical Services LLC 33,MEP Contractor,UAE,Dubai,Domestic,1000000,120,SR01,2024-04-20,True
+C0035,Verdant Majlis Technical Services LLC 34,MEP Contractor,Rwanda,Kigali,Export,750000,60,SR07,2016-08-23,True
+C0036,Falconcrest Electromechanical LLC 35,MEP Contractor,UAE,Abu Dhabi,Domestic,250000,120,SR01,2015-01-05,True
+C0037,Pearl Anchor MEP Contracting LLC 36,MEP Contractor,Rwanda,Kigali,Export,250000,90,SR07,2013-06-07,True
+C0038,Basalt Gate Building Contracting LLC 37,MEP Contractor,Kenya,Nairobi,Export,2000000,90,SR07,2012-07-19,True
+C0039,Meridian Sand Technical Services LLC 38,MEP Contractor,Kenya,Nairobi,Export,2000000,90,SR07,2019-04-06,True
+C0040,Qasr Ridge Technical Services LLC 39,Trader / Reseller,Tanzania,Dar es Salaam,Export,500000,90,SR07,2017-09-04,True
+C0041,Azure Fort Engineering Works LLC 40,Electrical Contractor,UAE,Sharjah,Domestic,500000,120,SR04,2014-08-28,True
+C0042,Juniper Oasis MEP Contracting LLC 41,MEP Contractor,Qatar,Doha,Export,750000,60,SR06,2012-08-07,True
+C0043,Onyx Plateau Engineering Works LLC 42,Main Contractor,Kenya,Nairobi,Export,1000000,90,SR07,2013-05-22,True
+C0044,Tamarind Coast MEP Contracting LLC 43,MEP Contractor,UAE,Abu Dhabi,Domestic,250000,90,SR01,2024-03-06,True
+C0045,Lumen Gulf Technical Services LLC 44,MEP Contractor,UAE,Dubai,Domestic,1000000,120,SR02,2017-10-03,True
+C0046,Sable Point MEP Contracting LLC 45,MEP Contractor,KSA,Riyadh,Export,2000000,120,SR06,2023-06-09,True
+C0047,Granite Souk Engineering Works LLC 46,MEP Contractor,KSA,Riyadh,Export,500000,90,SR06,2021-02-20,True
+C0048,Copper Lagoon Technical Services LLC 47,Electrical Contractor,UAE,Dubai,Domestic,500000,90,SR08,2015-02-23,True
+C0049,Mirage Arc Engineering Works LLC 48,MEP Contractor,KSA,Riyadh,Export,750000,60,SR06,2013-06-16,True
+C0050,Cedar Wadi Technical Services LLC 49,MEP Contractor,UAE,Dubai,Domestic,750000,90,SR08,2021-08-27,True
+C0051,Amber Creek MEP Contracting LLC 50,Trader / Reseller,UAE,Dubai,Domestic,1000000,90,SR03,2014-06-19,True
+C0052,Topaz Heights Technical Services LLC 51,MEP Contractor,UAE,Dubai,Domestic,750000,90,SR08,2017-12-19,True
+C0053,Opal Sands MEP Contracting LLC 52,MEP Contractor,UAE,Dubai,Domestic,2000000,120,SR08,2018-08-27,True
+C0054,Desert Lark Engineering Works LLC 53,Main Contractor,Jordan,Amman,Export,250000,60,SR06,2012-09-25,True
+C0055,Halo Harbour Technical Services LLC 54,MEP Contractor,UAE,Abu Dhabi,Domestic,250000,60,SR01,2016-10-10,True
+C0056,Coral Keystone Electromechanical LLC 55,Trader / Reseller,Oman,Muscat,Export,500000,120,SR06,2021-03-09,True
+C0057,Silver Dhow Building Contracting LLC 56,MEP Contractor,UAE,Abu Dhabi,Domestic,500000,90,SR05,2018-03-01,True
+C0058,Corniche Peak Engineering Works LLC 57,MEP Contractor,Jordan,Amman,Export,750000,90,SR06,2022-06-06,True
+C0059,Cobalt Bay Technical Services LLC 58,Trader / Reseller,UAE,Dubai,Domestic,1000000,90,SR05,2022-10-05,True
+C0060,Willow Marsa Engineering Works LLC 59,MEP Contractor,Oman,Muscat,Export,750000,120,SR06,2024-06-28,True

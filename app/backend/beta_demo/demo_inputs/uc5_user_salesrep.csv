@@ -1,0 +1,9 @@
+user_id,salesrep_id,rule
+U001,SR01,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U002,SR02,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U003,SR03,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U004,SR04,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U005,SR05,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U006,SR06,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U007,SR07,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"
+U008,SR08,"Demo rule: ast_user has no sales-rep column; Sales user N is linked to SR0N"

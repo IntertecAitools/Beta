@@ -1,0 +1,30 @@
+# Superseded by deploy/docker-compose.yml, which runs Odoo with the rest of the platform (same volumes).
+# Kept for reference only; do not start both.
+name: beta-odoo
+services:
+  odoo-db:
+    image: postgres:17-alpine
+    container_name: beta-odoo-db
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: ${ODOO_DB_PASSWORD:?run tools/odoo/setup.py first}
+      POSTGRES_DB: postgres
+    volumes: [odoo-db:/var/lib/postgresql/data]
+    mem_limit: 256m
+    restart: unless-stopped
+  odoo:
+    image: odoo:18
+    container_name: beta-odoo
+    depends_on: [odoo-db]
+    environment:
+      HOST: odoo-db
+      USER: odoo
+      PASSWORD: ${ODOO_DB_PASSWORD:?run tools/odoo/setup.py first}
+    command: ["--workers=0", "--db-filter=^beta$$", "--limit-memory-hard=0"]
+    ports: ["127.0.0.1:8069:8069"]
+    volumes: [odoo-data:/var/lib/odoo]
+    mem_limit: 768m
+    restart: unless-stopped
+volumes:
+  odoo-db:
+  odoo-data:

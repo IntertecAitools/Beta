@@ -1,0 +1,330 @@
+run_id,use_case,reference_id,started_at,duration_seconds,manual_baseline_minutes,outcome,llm_model,tokens_in,tokens_out,scenario,is_synthetic
+RUN000001,1A Sensor layout,LAY00001,2026-11-27T09:03:04,176,110,Accepted,Qwen family via ModelArts Studio MaaS (assumed),39250,2924,pov_simulated,True
+RUN000002,2 Floor schedule,DWG-0001,2026-11-27T09:11:04,22,44,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8996,2071,pov_simulated,True
+RUN000003,1A Sensor layout,LAY00002,2026-11-27T10:30:22,448,150,Edited,Qwen family via ModelArts Studio MaaS (assumed),30028,8038,pov_simulated,True
+RUN000004,2 Floor schedule,DWG-0006,2026-11-27T10:38:22,13,95,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5265,2830,pov_simulated,True
+RUN000005,1A Sensor layout,LAY00003,2026-11-26T13:12:10,216,140,Accepted,Qwen family via ModelArts Studio MaaS (assumed),31602,8822,pov_simulated,True
+RUN000006,2 Floor schedule,DWG-0007,2026-11-26T13:20:10,27,51,Accepted,Qwen family via ModelArts Studio MaaS (assumed),16017,1920,pov_simulated,True
+RUN000007,1A Sensor layout,LAY00004,2026-11-24T12:07:56,351,152,Edited,Qwen family via ModelArts Studio MaaS (assumed),29584,7378,pov_simulated,True
+RUN000008,2 Floor schedule,DWG-0008,2026-11-24T12:15:56,25,85,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12356,1507,pov_simulated,True
+RUN000009,1A Sensor layout,LAY00005,2026-11-19T11:40:31,427,134,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29097,3313,pov_simulated,True
+RUN000010,2 Floor schedule,DWG-0009,2026-11-19T11:48:31,32,57,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11410,2392,pov_simulated,True
+RUN000011,1A Sensor layout,LAY00006,2026-11-28T16:06:32,129,150,Accepted,Qwen family via ModelArts Studio MaaS (assumed),39926,9452,pov_simulated,True
+RUN000012,2 Floor schedule,DWG-0010,2026-11-28T16:14:32,38,57,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17327,3120,pov_simulated,True
+RUN000013,1A Sensor layout,LAY00007,2026-11-12T11:25:27,124,181,Edited,Qwen family via ModelArts Studio MaaS (assumed),25843,3947,pov_simulated,True
+RUN000014,2 Floor schedule,DWG-0011,2026-11-12T11:33:27,26,85,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11504,1879,pov_simulated,True
+RUN000015,1A Sensor layout,LAY00008,2026-12-04T10:55:27,265,162,Accepted,Qwen family via ModelArts Studio MaaS (assumed),34435,9136,pov_simulated,True
+RUN000016,2 Floor schedule,DWG-0012,2026-12-04T11:03:27,16,25,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10662,2357,pov_simulated,True
+RUN000017,1A Sensor layout,LAY00009,2026-11-22T12:29:23,250,143,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20394,6792,pov_simulated,True
+RUN000018,2 Floor schedule,DWG-0013,2026-11-22T12:37:23,23,40,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15323,2709,pov_simulated,True
+RUN000019,1A Sensor layout,LAY00010,2026-11-28T14:56:05,208,270,Edited,Qwen family via ModelArts Studio MaaS (assumed),28006,2897,pov_simulated,True
+RUN000020,2 Floor schedule,DWG-0014,2026-11-28T15:04:05,36,101,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8938,2182,pov_simulated,True
+RUN000021,1A Sensor layout,LAY00011,2026-11-11T11:50:28,203,121,Accepted,Qwen family via ModelArts Studio MaaS (assumed),36400,5768,pov_simulated,True
+RUN000022,2 Floor schedule,DWG-0015,2026-11-11T11:58:28,24,64,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13934,3504,pov_simulated,True
+RUN000023,1A Sensor layout,LAY00012,2026-11-17T12:38:58,127,133,Accepted,Qwen family via ModelArts Studio MaaS (assumed),46822,6881,pov_simulated,True
+RUN000024,2 Floor schedule,DWG-0016,2026-11-17T12:46:58,17,47,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10297,3085,pov_simulated,True
+RUN000025,1A Sensor layout,LAY00013,2026-11-17T15:34:29,245,157,Accepted,Qwen family via ModelArts Studio MaaS (assumed),24907,6465,pov_simulated,True
+RUN000026,2 Floor schedule,DWG-0017,2026-11-17T15:42:29,32,57,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11657,3597,pov_simulated,True
+RUN000027,1A Sensor layout,LAY00014,2026-11-14T09:14:45,506,183,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29851,3643,pov_simulated,True
+RUN000028,2 Floor schedule,DWG-0018,2026-11-14T09:22:45,23,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8412,1650,pov_simulated,True
+RUN000029,1A Sensor layout,LAY00015,2026-12-04T13:13:05,488,139,Edited,Qwen family via ModelArts Studio MaaS (assumed),17047,2713,pov_simulated,True
+RUN000030,2 Floor schedule,DWG-0019,2026-12-04T13:21:05,22,64,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5313,2480,pov_simulated,True
+RUN000031,1A Sensor layout,LAY00016,2026-11-30T15:44:16,249,84,Accepted,Qwen family via ModelArts Studio MaaS (assumed),49836,5404,pov_simulated,True
+RUN000032,2 Floor schedule,DWG-0020,2026-11-30T15:52:16,28,35,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6669,2228,pov_simulated,True
+RUN000033,1A Sensor layout,LAY00017,2026-11-27T12:54:47,334,144,Accepted,Qwen family via ModelArts Studio MaaS (assumed),47960,6887,pov_simulated,True
+RUN000034,2 Floor schedule,DWG-0021,2026-11-27T13:02:47,25,52,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13579,2352,pov_simulated,True
+RUN000035,1A Sensor layout,LAY00018,2026-12-04T09:52:01,202,126,Accepted,Qwen family via ModelArts Studio MaaS (assumed),49175,2563,pov_simulated,True
+RUN000036,2 Floor schedule,DWG-0022,2026-12-04T10:00:01,13,64,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7554,1610,pov_simulated,True
+RUN000037,1A Sensor layout,LAY00019,2026-11-12T15:08:50,259,211,Accepted,Qwen family via ModelArts Studio MaaS (assumed),48134,10024,pov_simulated,True
+RUN000038,2 Floor schedule,DWG-0023,2026-11-12T15:16:50,11,60,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5689,1531,pov_simulated,True
+RUN000039,1A Sensor layout,LAY00020,2026-11-21T16:27:26,326,176,Accepted,Qwen family via ModelArts Studio MaaS (assumed),43227,9792,pov_simulated,True
+RUN000040,2 Floor schedule,DWG-0024,2026-11-21T16:35:26,10,52,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10124,1276,pov_simulated,True
+RUN000041,1A Sensor layout,LAY00021,2026-11-13T15:13:58,174,180,Accepted,Qwen family via ModelArts Studio MaaS (assumed),51356,5574,pov_simulated,True
+RUN000042,2 Floor schedule,DWG-0025,2026-11-13T15:21:58,21,93,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5055,2318,pov_simulated,True
+RUN000043,1A Sensor layout,LAY00022,2026-11-26T09:10:09,254,97,Edited,Qwen family via ModelArts Studio MaaS (assumed),33772,2881,pov_simulated,True
+RUN000044,2 Floor schedule,DWG-0026,2026-11-26T09:18:09,28,66,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8113,2236,pov_simulated,True
+RUN000045,1A Sensor layout,LAY00023,2026-12-01T14:57:26,286,96,Accepted,Qwen family via ModelArts Studio MaaS (assumed),26876,3049,pov_simulated,True
+RUN000046,2 Floor schedule,DWG-0027,2026-12-01T15:05:26,22,60,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17765,1965,pov_simulated,True
+RUN000047,1A Sensor layout,LAY00024,2026-11-12T11:07:12,402,121,Accepted,Qwen family via ModelArts Studio MaaS (assumed),43530,10616,pov_simulated,True
+RUN000048,2 Floor schedule,DWG-0028,2026-11-12T11:15:12,18,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8869,972,pov_simulated,True
+RUN000049,1A Sensor layout,LAY00025,2026-11-25T09:32:24,217,208,Edited,Qwen family via ModelArts Studio MaaS (assumed),17326,5246,pov_simulated,True
+RUN000050,2 Floor schedule,DWG-0029,2026-11-25T09:40:24,30,46,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6110,2419,pov_simulated,True
+RUN000051,1A Sensor layout,LAY00026,2026-11-16T08:42:40,174,173,Accepted,Qwen family via ModelArts Studio MaaS (assumed),25295,5072,pov_simulated,True
+RUN000052,2 Floor schedule,DWG-0030,2026-11-16T08:50:40,29,50,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7371,3591,pov_simulated,True
+RUN000053,1A Sensor layout,LAY00027,2026-11-21T15:35:33,183,146,Accepted,Qwen family via ModelArts Studio MaaS (assumed),38671,10238,pov_simulated,True
+RUN000054,2 Floor schedule,DWG-0031,2026-11-21T15:43:33,21,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8854,902,pov_simulated,True
+RUN000055,1A Sensor layout,LAY00028,2026-12-01T09:48:06,226,132,Accepted,Qwen family via ModelArts Studio MaaS (assumed),34497,4258,pov_simulated,True
+RUN000056,2 Floor schedule,DWG-0032,2026-12-01T09:56:06,15,74,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10617,1759,pov_simulated,True
+RUN000057,1A Sensor layout,LAY00029,2026-11-26T08:15:53,150,216,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15658,6286,pov_simulated,True
+RUN000058,2 Floor schedule,DWG-0033,2026-11-26T08:23:53,21,91,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10598,1930,pov_simulated,True
+RUN000059,1A Sensor layout,LAY00030,2026-12-04T12:37:47,334,262,Accepted,Qwen family via ModelArts Studio MaaS (assumed),19509,2704,pov_simulated,True
+RUN000060,2 Floor schedule,DWG-0034,2026-12-04T12:45:47,27,37,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13901,1229,pov_simulated,True
+RUN000061,1A Sensor layout,LAY00031,2026-12-01T16:58:14,320,137,Accepted,Qwen family via ModelArts Studio MaaS (assumed),26544,5716,pov_simulated,True
+RUN000062,2 Floor schedule,DWG-0035,2026-12-01T17:06:14,20,83,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11609,3292,pov_simulated,True
+RUN000063,1A Sensor layout,LAY00032,2026-11-19T10:42:59,379,157,Accepted,Qwen family via ModelArts Studio MaaS (assumed),37505,7677,pov_simulated,True
+RUN000064,2 Floor schedule,DWG-0036,2026-11-19T10:50:59,29,60,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7597,1860,pov_simulated,True
+RUN000065,1A Sensor layout,LAY00033,2026-11-23T16:51:25,336,184,Edited,Qwen family via ModelArts Studio MaaS (assumed),21015,3067,pov_simulated,True
+RUN000066,2 Floor schedule,DWG-0037,2026-11-23T16:59:25,20,35,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15864,1487,pov_simulated,True
+RUN000067,1A Sensor layout,LAY00034,2026-12-04T08:00:00,192,90,Edited,Qwen family via ModelArts Studio MaaS (assumed),18227,3006,pov_simulated,True
+RUN000068,2 Floor schedule,DWG-0038,2026-12-04T08:08:00,22,36,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6518,3233,pov_simulated,True
+RUN000069,1A Sensor layout,LAY00035,2026-12-02T16:27:57,128,176,Accepted,Qwen family via ModelArts Studio MaaS (assumed),46198,4319,pov_simulated,True
+RUN000070,2 Floor schedule,DWG-0039,2026-12-02T16:35:57,14,67,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10754,2829,pov_simulated,True
+RUN000071,1A Sensor layout,LAY00036,2026-12-03T12:22:07,282,181,Accepted,Qwen family via ModelArts Studio MaaS (assumed),47481,9778,pov_simulated,True
+RUN000072,2 Floor schedule,DWG-0040,2026-12-03T12:30:07,20,87,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17566,1804,pov_simulated,True
+RUN000073,1A Sensor layout,LAY00037,2026-11-19T16:52:32,208,131,Accepted,Qwen family via ModelArts Studio MaaS (assumed),21858,3239,pov_simulated,True
+RUN000074,2 Floor schedule,DWG-0041,2026-11-19T17:00:32,17,55,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13000,3516,pov_simulated,True
+RUN000075,1A Sensor layout,LAY00038,2026-11-10T11:28:04,122,106,Accepted,Qwen family via ModelArts Studio MaaS (assumed),34602,5921,pov_simulated,True
+RUN000076,2 Floor schedule,DWG-0042,2026-11-10T11:36:04,25,72,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5295,929,pov_simulated,True
+RUN000077,1A Sensor layout,LAY00039,2026-11-14T11:18:58,179,175,Accepted,Qwen family via ModelArts Studio MaaS (assumed),42273,3221,pov_simulated,True
+RUN000078,2 Floor schedule,DWG-0043,2026-11-14T11:26:58,37,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17256,1517,pov_simulated,True
+RUN000079,1A Sensor layout,LAY00040,2026-11-25T08:34:53,160,90,Accepted,Qwen family via ModelArts Studio MaaS (assumed),46155,5982,pov_simulated,True
+RUN000080,2 Floor schedule,DWG-0044,2026-11-25T08:42:53,25,45,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8610,3439,pov_simulated,True
+RUN000081,1A Sensor layout,LAY00041,2026-11-15T08:43:11,194,108,Accepted,Qwen family via ModelArts Studio MaaS (assumed),53071,6246,pov_simulated,True
+RUN000082,2 Floor schedule,DWG-0045,2026-11-15T08:51:11,37,33,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8476,2614,pov_simulated,True
+RUN000083,1A Sensor layout,LAY00042,2026-12-04T10:19:06,552,103,Edited,Qwen family via ModelArts Studio MaaS (assumed),15735,8801,pov_simulated,True
+RUN000084,2 Floor schedule,DWG-0046,2026-12-04T10:27:06,22,75,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17215,1448,pov_simulated,True
+RUN000085,1A Sensor layout,LAY00043,2026-11-19T16:32:37,364,141,Accepted,Qwen family via ModelArts Studio MaaS (assumed),47647,9381,pov_simulated,True
+RUN000086,2 Floor schedule,DWG-0047,2026-11-19T16:40:37,18,62,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17369,982,pov_simulated,True
+RUN000087,1A Sensor layout,LAY00044,2026-12-04T08:33:53,753,148,Accepted,Qwen family via ModelArts Studio MaaS (assumed),30131,5524,pov_simulated,True
+RUN000088,2 Floor schedule,DWG-0048,2026-12-04T08:41:53,34,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11754,1903,pov_simulated,True
+RUN000089,1A Sensor layout,LAY00045,2026-11-25T13:05:14,194,94,Accepted,Qwen family via ModelArts Studio MaaS (assumed),53684,3631,pov_simulated,True
+RUN000090,2 Floor schedule,DWG-0049,2026-11-25T13:13:14,23,53,Accepted,Qwen family via ModelArts Studio MaaS (assumed),9889,2334,pov_simulated,True
+RUN000091,1A Sensor layout,LAY00046,2026-12-01T16:50:00,334,158,Edited,Qwen family via ModelArts Studio MaaS (assumed),20137,9237,pov_simulated,True
+RUN000092,2 Floor schedule,DWG-0050,2026-12-01T16:58:00,18,102,Accepted,Qwen family via ModelArts Studio MaaS (assumed),16089,1075,pov_simulated,True
+RUN000093,1A Sensor layout,LAY00047,2026-11-23T16:08:50,162,157,Accepted,Qwen family via ModelArts Studio MaaS (assumed),53761,5959,pov_simulated,True
+RUN000094,2 Floor schedule,DWG-0051,2026-11-23T16:16:50,21,45,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10810,3450,pov_simulated,True
+RUN000095,1A Sensor layout,LAY00048,2026-11-10T11:24:04,350,177,Edited,Qwen family via ModelArts Studio MaaS (assumed),46534,4961,pov_simulated,True
+RUN000096,2 Floor schedule,DWG-0053,2026-11-10T11:32:04,23,75,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17013,3371,pov_simulated,True
+RUN000097,1A Sensor layout,LAY00049,2026-11-24T10:47:56,316,160,Edited,Qwen family via ModelArts Studio MaaS (assumed),19311,5092,pov_simulated,True
+RUN000098,2 Floor schedule,DWG-0054,2026-11-24T10:55:56,20,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12448,2718,pov_simulated,True
+RUN000099,1A Sensor layout,LAY00050,2026-11-30T12:36:27,113,213,Edited,Qwen family via ModelArts Studio MaaS (assumed),24286,9434,pov_simulated,True
+RUN000100,2 Floor schedule,DWG-0055,2026-11-30T12:44:27,19,38,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12928,3552,pov_simulated,True
+RUN000101,1A Sensor layout,LAY00051,2026-12-02T14:06:49,242,147,Edited,Qwen family via ModelArts Studio MaaS (assumed),50785,6744,pov_simulated,True
+RUN000102,2 Floor schedule,DWG-0056,2026-12-02T14:14:49,28,61,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17129,1281,pov_simulated,True
+RUN000103,1A Sensor layout,LAY00052,2026-11-23T14:25:29,302,186,Edited,Qwen family via ModelArts Studio MaaS (assumed),37626,10678,pov_simulated,True
+RUN000104,2 Floor schedule,DWG-0057,2026-11-23T14:33:29,29,125,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11848,3271,pov_simulated,True
+RUN000105,1A Sensor layout,LAY00053,2026-11-24T08:17:09,176,137,Edited,Qwen family via ModelArts Studio MaaS (assumed),52562,4976,pov_simulated,True
+RUN000106,2 Floor schedule,DWG-0058,2026-11-24T08:25:09,45,42,Accepted,Qwen family via ModelArts Studio MaaS (assumed),9865,1611,pov_simulated,True
+RUN000107,1A Sensor layout,LAY00054,2026-11-24T11:15:26,258,173,Accepted,Qwen family via ModelArts Studio MaaS (assumed),46031,5666,pov_simulated,True
+RUN000108,2 Floor schedule,DWG-0059,2026-11-24T11:23:26,53,72,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13287,3341,pov_simulated,True
+RUN000109,1A Sensor layout,LAY00055,2026-11-27T16:39:25,217,133,Edited,Qwen family via ModelArts Studio MaaS (assumed),17674,5632,pov_simulated,True
+RUN000110,2 Floor schedule,DWG-0060,2026-11-27T16:47:25,29,47,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7452,2760,pov_simulated,True
+RUN000111,1A Sensor layout,LAY00056,2026-11-11T09:18:47,334,136,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29895,7382,pov_simulated,True
+RUN000112,2 Floor schedule,DWG-0061,2026-11-11T09:26:47,37,114,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15305,2771,pov_simulated,True
+RUN000113,1A Sensor layout,LAY00057,2026-11-26T13:41:19,538,104,Edited,Qwen family via ModelArts Studio MaaS (assumed),25686,8920,pov_simulated,True
+RUN000114,2 Floor schedule,DWG-0062,2026-11-26T13:49:19,25,34,Accepted,Qwen family via ModelArts Studio MaaS (assumed),11775,2687,pov_simulated,True
+RUN000115,1A Sensor layout,LAY00058,2026-12-03T16:54:39,303,259,Accepted,Qwen family via ModelArts Studio MaaS (assumed),44102,9417,pov_simulated,True
+RUN000116,2 Floor schedule,DWG-0063,2026-12-03T17:02:39,22,43,Accepted,Qwen family via ModelArts Studio MaaS (assumed),9815,1786,pov_simulated,True
+RUN000117,1A Sensor layout,LAY00059,2026-11-27T10:12:03,298,155,Edited,Qwen family via ModelArts Studio MaaS (assumed),29866,8075,pov_simulated,True
+RUN000118,2 Floor schedule,DWG-0064,2026-11-27T10:20:03,17,56,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5328,2695,pov_simulated,True
+RUN000119,1A Sensor layout,LAY00060,2026-12-01T14:00:50,376,88,Accepted,Qwen family via ModelArts Studio MaaS (assumed),27726,9505,pov_simulated,True
+RUN000120,2 Floor schedule,DWG-0065,2026-12-01T14:08:50,19,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10337,3228,pov_simulated,True
+RUN000121,1A Sensor layout,LAY00061,2026-11-18T10:28:01,324,163,Accepted,Qwen family via ModelArts Studio MaaS (assumed),42757,6162,pov_simulated,True
+RUN000122,2 Floor schedule,DWG-0066,2026-11-18T10:36:01,27,72,Accepted,Qwen family via ModelArts Studio MaaS (assumed),8523,1500,pov_simulated,True
+RUN000123,1A Sensor layout,LAY00062,2026-11-09T14:28:43,173,176,Edited,Qwen family via ModelArts Studio MaaS (assumed),33137,7456,pov_simulated,True
+RUN000124,2 Floor schedule,DWG-0067,2026-11-09T14:36:43,26,67,Accepted,Qwen family via ModelArts Studio MaaS (assumed),14615,1153,pov_simulated,True
+RUN000125,1A Sensor layout,LAY00063,2026-11-27T16:26:58,163,166,Accepted,Qwen family via ModelArts Studio MaaS (assumed),45845,6473,pov_simulated,True
+RUN000126,2 Floor schedule,DWG-0068,2026-11-27T16:34:58,29,80,Accepted,Qwen family via ModelArts Studio MaaS (assumed),9301,2806,pov_simulated,True
+RUN000127,1A Sensor layout,LAY00064,2026-12-04T14:39:31,138,156,Edited,Qwen family via ModelArts Studio MaaS (assumed),20102,9038,pov_simulated,True
+RUN000128,2 Floor schedule,DWG-0069,2026-12-04T14:47:31,21,50,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6566,3053,pov_simulated,True
+RUN000129,1A Sensor layout,LAY00065,2026-11-26T13:47:24,127,129,Edited,Qwen family via ModelArts Studio MaaS (assumed),45072,8390,pov_simulated,True
+RUN000130,2 Floor schedule,DWG-0070,2026-11-26T13:55:24,29,44,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6400,2378,pov_simulated,True
+RUN000131,1A Sensor layout,LAY00066,2026-11-29T09:35:20,113,146,Accepted,Qwen family via ModelArts Studio MaaS (assumed),36444,5601,pov_simulated,True
+RUN000132,2 Floor schedule,DWG-0071,2026-11-29T09:43:20,16,88,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17682,1126,pov_simulated,True
+RUN000133,1A Sensor layout,LAY00067,2026-11-30T14:21:13,274,133,Edited,Qwen family via ModelArts Studio MaaS (assumed),15209,10212,pov_simulated,True
+RUN000134,2 Floor schedule,DWG-0072,2026-11-30T14:29:13,12,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15600,2709,pov_simulated,True
+RUN000135,1A Sensor layout,LAY00068,2026-11-16T13:16:34,258,144,Accepted,Qwen family via ModelArts Studio MaaS (assumed),42100,7922,pov_simulated,True
+RUN000136,2 Floor schedule,DWG-0073,2026-11-16T13:24:34,18,35,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17590,1244,pov_simulated,True
+RUN000137,1A Sensor layout,LAY00069,2026-11-12T11:48:59,218,161,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17351,7807,pov_simulated,True
+RUN000138,2 Floor schedule,DWG-0074,2026-11-12T11:56:59,42,50,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7091,950,pov_simulated,True
+RUN000139,1A Sensor layout,LAY00070,2026-11-29T16:04:56,142,180,Accepted,Qwen family via ModelArts Studio MaaS (assumed),36274,5952,pov_simulated,True
+RUN000140,2 Floor schedule,DWG-0075,2026-11-29T16:12:56,24,64,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13004,1030,pov_simulated,True
+RUN000141,1A Sensor layout,LAY00071,2026-11-09T10:52:10,281,114,Edited,Qwen family via ModelArts Studio MaaS (assumed),26950,6865,pov_simulated,True
+RUN000142,2 Floor schedule,DWG-0076,2026-11-09T11:00:10,24,40,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5109,1996,pov_simulated,True
+RUN000143,1A Sensor layout,LAY00072,2026-11-10T08:43:03,299,179,Edited,Qwen family via ModelArts Studio MaaS (assumed),31819,6562,pov_simulated,True
+RUN000144,2 Floor schedule,DWG-0077,2026-11-10T08:51:03,34,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6133,2796,pov_simulated,True
+RUN000145,1A Sensor layout,LAY00073,2026-11-11T13:03:05,172,173,Edited,Qwen family via ModelArts Studio MaaS (assumed),51950,10024,pov_simulated,True
+RUN000146,2 Floor schedule,DWG-0078,2026-11-11T13:11:05,26,41,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7167,1241,pov_simulated,True
+RUN000147,1A Sensor layout,LAY00074,2026-11-26T09:54:52,347,130,Edited,Qwen family via ModelArts Studio MaaS (assumed),41368,3926,pov_simulated,True
+RUN000148,2 Floor schedule,DWG-0079,2026-11-26T10:02:52,31,70,Accepted,Qwen family via ModelArts Studio MaaS (assumed),14579,1461,pov_simulated,True
+RUN000149,1A Sensor layout,LAY00075,2026-11-24T08:34:15,163,188,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20537,10500,pov_simulated,True
+RUN000150,2 Floor schedule,DWG-0080,2026-11-24T08:42:15,18,108,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7974,2643,pov_simulated,True
+RUN000151,1A Sensor layout,LAY00076,2026-11-15T11:26:20,311,133,Accepted,Qwen family via ModelArts Studio MaaS (assumed),28620,7241,pov_simulated,True
+RUN000152,2 Floor schedule,DWG-0081,2026-11-15T11:34:20,24,75,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15198,2027,pov_simulated,True
+RUN000153,1A Sensor layout,LAY00077,2026-11-20T15:10:22,113,318,Accepted,Qwen family via ModelArts Studio MaaS (assumed),24362,7233,pov_simulated,True
+RUN000154,2 Floor schedule,DWG-0082,2026-11-20T15:18:22,29,62,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17624,828,pov_simulated,True
+RUN000155,1A Sensor layout,LAY00078,2026-11-22T09:09:14,365,156,Accepted,Qwen family via ModelArts Studio MaaS (assumed),26623,6624,pov_simulated,True
+RUN000156,2 Floor schedule,DWG-0083,2026-11-22T09:17:14,29,69,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12609,3436,pov_simulated,True
+RUN000157,1A Sensor layout,LAY00079,2026-11-09T12:06:00,264,160,Accepted,Qwen family via ModelArts Studio MaaS (assumed),37632,5936,pov_simulated,True
+RUN000158,2 Floor schedule,DWG-0084,2026-11-09T12:14:00,18,44,Accepted,Qwen family via ModelArts Studio MaaS (assumed),9105,894,pov_simulated,True
+RUN000159,1A Sensor layout,LAY00080,2026-11-11T16:26:54,222,66,Accepted,Qwen family via ModelArts Studio MaaS (assumed),45980,2957,pov_simulated,True
+RUN000160,2 Floor schedule,DWG-0085,2026-11-11T16:34:54,14,78,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13381,3014,pov_simulated,True
+RUN000161,1A Sensor layout,LAY00081,2026-11-22T13:01:32,445,148,Edited,Qwen family via ModelArts Studio MaaS (assumed),30669,5893,pov_simulated,True
+RUN000162,2 Floor schedule,DWG-0086,2026-11-22T13:09:32,22,72,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7231,3001,pov_simulated,True
+RUN000163,1A Sensor layout,LAY00082,2026-11-23T11:00:19,254,195,Accepted,Qwen family via ModelArts Studio MaaS (assumed),27985,4304,pov_simulated,True
+RUN000164,2 Floor schedule,DWG-0087,2026-11-23T11:08:19,23,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13524,1490,pov_simulated,True
+RUN000165,1A Sensor layout,LAY00083,2026-11-12T10:11:40,181,146,Accepted,Qwen family via ModelArts Studio MaaS (assumed),33178,2999,pov_simulated,True
+RUN000166,2 Floor schedule,DWG-0088,2026-11-12T10:19:40,26,121,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13183,2078,pov_simulated,True
+RUN000167,1A Sensor layout,LAY00084,2026-11-22T12:55:31,143,155,Edited,Qwen family via ModelArts Studio MaaS (assumed),29485,4894,pov_simulated,True
+RUN000168,2 Floor schedule,DWG-0089,2026-11-22T13:03:31,25,76,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15695,2782,pov_simulated,True
+RUN000169,1A Sensor layout,LAY00085,2026-12-02T15:18:12,217,152,Accepted,Qwen family via ModelArts Studio MaaS (assumed),21450,7165,pov_simulated,True
+RUN000170,2 Floor schedule,DWG-0090,2026-12-02T15:26:12,58,39,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15042,2233,pov_simulated,True
+RUN000171,1A Sensor layout,LAY00086,2026-11-13T11:02:32,202,149,Edited,Qwen family via ModelArts Studio MaaS (assumed),15133,8173,pov_simulated,True
+RUN000172,2 Floor schedule,DWG-0091,2026-11-13T11:10:32,19,69,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15031,1801,pov_simulated,True
+RUN000173,1A Sensor layout,LAY00087,2026-11-24T12:01:53,165,123,Accepted,Qwen family via ModelArts Studio MaaS (assumed),50886,9956,pov_simulated,True
+RUN000174,2 Floor schedule,DWG-0092,2026-11-24T12:09:53,17,75,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6443,2973,pov_simulated,True
+RUN000175,1A Sensor layout,LAY00088,2026-11-11T12:29:04,266,146,Edited,Qwen family via ModelArts Studio MaaS (assumed),42039,5521,pov_simulated,True
+RUN000176,2 Floor schedule,DWG-0093,2026-11-11T12:37:04,18,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15372,1673,pov_simulated,True
+RUN000177,1A Sensor layout,LAY00089,2026-12-03T10:34:08,239,225,Accepted,Qwen family via ModelArts Studio MaaS (assumed),50627,3862,pov_simulated,True
+RUN000178,2 Floor schedule,DWG-0094,2026-12-03T10:42:08,18,66,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15655,1481,pov_simulated,True
+RUN000179,1A Sensor layout,LAY00090,2026-11-23T08:51:49,267,106,Accepted,Qwen family via ModelArts Studio MaaS (assumed),25905,6279,pov_simulated,True
+RUN000180,2 Floor schedule,DWG-0095,2026-11-23T08:59:49,17,57,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13643,3020,pov_simulated,True
+RUN000181,1A Sensor layout,LAY00091,2026-12-04T09:40:12,225,218,Accepted,Qwen family via ModelArts Studio MaaS (assumed),53272,6200,pov_simulated,True
+RUN000182,2 Floor schedule,DWG-0096,2026-12-04T09:48:12,26,64,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13726,2457,pov_simulated,True
+RUN000183,1A Sensor layout,LAY00092,2026-11-26T09:24:03,278,138,Edited,Qwen family via ModelArts Studio MaaS (assumed),49558,10099,pov_simulated,True
+RUN000184,2 Floor schedule,DWG-0097,2026-11-26T09:32:03,20,73,Accepted,Qwen family via ModelArts Studio MaaS (assumed),16397,963,pov_simulated,True
+RUN000185,1A Sensor layout,LAY00093,2026-12-01T14:32:39,220,126,Accepted,Qwen family via ModelArts Studio MaaS (assumed),31627,5661,pov_simulated,True
+RUN000186,2 Floor schedule,DWG-0098,2026-12-01T14:40:39,17,51,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12629,1672,pov_simulated,True
+RUN000187,1A Sensor layout,LAY00094,2026-11-16T15:43:08,614,75,Accepted,Qwen family via ModelArts Studio MaaS (assumed),32857,6838,pov_simulated,True
+RUN000188,2 Floor schedule,DWG-0099,2026-11-16T15:51:08,26,88,Accepted,Qwen family via ModelArts Studio MaaS (assumed),9224,877,pov_simulated,True
+RUN000189,1A Sensor layout,LAY00095,2026-11-22T13:28:29,129,162,Edited,Qwen family via ModelArts Studio MaaS (assumed),25363,7525,pov_simulated,True
+RUN000190,2 Floor schedule,DWG-0100,2026-11-22T13:36:29,27,53,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17378,1989,pov_simulated,True
+RUN000191,1A Sensor layout,LAY00096,2026-11-10T13:50:31,210,189,Edited,Qwen family via ModelArts Studio MaaS (assumed),22869,6555,pov_simulated,True
+RUN000192,2 Floor schedule,DWG-0101,2026-11-10T13:58:31,24,55,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6256,1712,pov_simulated,True
+RUN000193,1A Sensor layout,LAY00097,2026-11-26T10:13:19,117,195,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29136,9234,pov_simulated,True
+RUN000194,2 Floor schedule,DWG-0102,2026-11-26T10:21:19,17,66,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7802,1433,pov_simulated,True
+RUN000195,1A Sensor layout,LAY00098,2026-11-30T10:06:56,127,142,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17401,5599,pov_simulated,True
+RUN000196,2 Floor schedule,DWG-0103,2026-11-30T10:14:56,42,34,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6773,2673,pov_simulated,True
+RUN000197,1A Sensor layout,LAY00099,2026-11-22T11:30:52,253,130,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15699,8199,pov_simulated,True
+RUN000198,2 Floor schedule,DWG-0104,2026-11-22T11:38:52,22,81,Accepted,Qwen family via ModelArts Studio MaaS (assumed),5474,3496,pov_simulated,True
+RUN000199,1A Sensor layout,LAY00100,2026-11-22T13:09:32,165,136,Accepted,Qwen family via ModelArts Studio MaaS (assumed),33951,10330,pov_simulated,True
+RUN000200,2 Floor schedule,DWG-0105,2026-11-22T13:17:32,26,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13203,2767,pov_simulated,True
+RUN000201,1A Sensor layout,LAY00101,2026-11-13T15:56:30,240,275,Edited,Qwen family via ModelArts Studio MaaS (assumed),23298,10556,pov_simulated,True
+RUN000202,2 Floor schedule,DWG-0106,2026-11-13T16:04:30,33,58,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12797,3493,pov_simulated,True
+RUN000203,1A Sensor layout,LAY00102,2026-11-22T10:46:39,351,172,Accepted,Qwen family via ModelArts Studio MaaS (assumed),18210,5003,pov_simulated,True
+RUN000204,2 Floor schedule,DWG-0107,2026-11-22T10:54:39,17,59,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12440,1463,pov_simulated,True
+RUN000205,1A Sensor layout,LAY00103,2026-11-13T15:36:34,160,217,Edited,Qwen family via ModelArts Studio MaaS (assumed),33485,7317,pov_simulated,True
+RUN000206,2 Floor schedule,DWG-0108,2026-11-13T15:44:34,31,75,Accepted,Qwen family via ModelArts Studio MaaS (assumed),7211,2259,pov_simulated,True
+RUN000207,1A Sensor layout,LAY00104,2026-11-27T12:48:46,233,139,Accepted,Qwen family via ModelArts Studio MaaS (assumed),18668,8132,pov_simulated,True
+RUN000208,2 Floor schedule,DWG-0109,2026-11-27T12:56:46,22,69,Accepted,Qwen family via ModelArts Studio MaaS (assumed),6411,1125,pov_simulated,True
+RUN000209,1A Sensor layout,LAY00105,2026-11-22T12:39:35,223,90,Accepted,Qwen family via ModelArts Studio MaaS (assumed),43683,10660,pov_simulated,True
+RUN000210,2 Floor schedule,DWG-0110,2026-11-22T12:47:35,25,54,Accepted,Qwen family via ModelArts Studio MaaS (assumed),10295,1156,pov_simulated,True
+RUN000211,1A Sensor layout,LAY00106,2026-11-22T15:12:03,159,101,Accepted,Qwen family via ModelArts Studio MaaS (assumed),49248,5711,pov_simulated,True
+RUN000212,2 Floor schedule,DWG-0111,2026-11-22T15:20:03,10,34,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15425,2572,pov_simulated,True
+RUN000213,1A Sensor layout,LAY00107,2026-11-30T15:45:34,284,214,Edited,Qwen family via ModelArts Studio MaaS (assumed),35287,4239,pov_simulated,True
+RUN000214,2 Floor schedule,DWG-0112,2026-11-30T15:53:34,17,53,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12184,2269,pov_simulated,True
+RUN000215,1A Sensor layout,LAY00108,2026-11-23T10:03:43,378,120,Accepted,Qwen family via ModelArts Studio MaaS (assumed),37570,5579,pov_simulated,True
+RUN000216,2 Floor schedule,DWG-0113,2026-11-23T10:11:43,27,52,Accepted,Qwen family via ModelArts Studio MaaS (assumed),17622,1059,pov_simulated,True
+RUN000217,1A Sensor layout,LAY00109,2026-11-14T11:27:35,107,229,Accepted,Qwen family via ModelArts Studio MaaS (assumed),28580,7168,pov_simulated,True
+RUN000218,2 Floor schedule,DWG-0114,2026-11-14T11:35:35,23,47,Accepted,Qwen family via ModelArts Studio MaaS (assumed),12454,1424,pov_simulated,True
+RUN000219,1B Air outlet selection,SP-07/B2,2026-12-04T11:14:25,50,60,Accepted,Qwen family via ModelArts Studio MaaS (assumed),27712,4312,pov_simulated,True
+RUN000220,1B Air outlet selection,SP-07/B1,2026-12-03T08:31:43,44,49,Edited,Qwen family via ModelArts Studio MaaS (assumed),34825,6035,pov_simulated,True
+RUN000221,1B Air outlet selection,SP-07/GR,2026-11-14T13:16:28,74,108,Accepted,Qwen family via ModelArts Studio MaaS (assumed),32778,3420,pov_simulated,True
+RUN000222,1B Air outlet selection,SP-07/MZ,2026-12-03T14:35:56,53,67,Accepted,Qwen family via ModelArts Studio MaaS (assumed),16842,4525,pov_simulated,True
+RUN000223,1B Air outlet selection,SP-07/1ST,2026-11-24T15:04:37,108,177,Accepted,Qwen family via ModelArts Studio MaaS (assumed),15056,5526,pov_simulated,True
+RUN000224,1B Air outlet selection,SP-07/2nd,2026-11-24T11:32:45,226,412,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29236,5289,pov_simulated,True
+RUN000225,1B Air outlet selection,SP-07/5th,2026-11-28T08:39:00,225,411,Accepted,Qwen family via ModelArts Studio MaaS (assumed),25812,4705,pov_simulated,True
+RUN000226,1B Air outlet selection,SP-07/7TH,2026-11-26T10:48:19,180,320,Edited,Qwen family via ModelArts Studio MaaS (assumed),31209,6061,pov_simulated,True
+RUN000227,1B Air outlet selection,SP-07/9TH,2026-12-01T16:14:35,175,310,Edited,Qwen family via ModelArts Studio MaaS (assumed),15075,2351,pov_simulated,True
+RUN000228,1B Air outlet selection,SP-07/14 TH,2026-11-30T08:15:31,178,316,Accepted,Qwen family via ModelArts Studio MaaS (assumed),24909,4211,pov_simulated,True
+RUN000229,1B Air outlet selection,SP-07/13TH,2026-11-17T14:00:27,157,275,Accepted,Qwen family via ModelArts Studio MaaS (assumed),32705,6602,pov_simulated,True
+RUN000230,1B Air outlet selection,SP-07/15 TH,2026-11-10T14:39:14,151,262,Accepted,Qwen family via ModelArts Studio MaaS (assumed),28521,3336,pov_simulated,True
+RUN000231,1B Air outlet selection,SP-07/16 TH,2026-11-17T08:56:03,152,264,Edited,Qwen family via ModelArts Studio MaaS (assumed),23986,1958,pov_simulated,True
+RUN000232,1B Air outlet selection,SP-07/roof,2026-11-29T08:33:00,50,60,Accepted,Qwen family via ModelArts Studio MaaS (assumed),35529,4561,pov_simulated,True
+RUN000233,1B Air outlet selection,SP-07/TOP OF ROOF,2026-11-21T08:10:08,32,25,Edited,Qwen family via ModelArts Studio MaaS (assumed),31096,3835,pov_simulated,True
+RUN000234,1B Air outlet selection,SP-07/overall mz,2026-12-01T09:45:59,37,35,Accepted,Qwen family via ModelArts Studio MaaS (assumed),18959,3818,pov_simulated,True
+RUN000235,3 Costing and quotation,DEMO-Q001,2026-11-13T11:57:49,137,532,Accepted,Qwen family via ModelArts Studio MaaS (assumed),33443,8817,pov_simulated,True
+RUN000236,3 Costing and quotation,DEMO-Q002,2026-11-21T08:07:09,58,570,Edited,Qwen family via ModelArts Studio MaaS (assumed),27770,4975,pov_simulated,True
+RUN000237,3 Costing and quotation,DEMO-Q003,2026-11-13T11:33:35,67,358,Accepted,Qwen family via ModelArts Studio MaaS (assumed),13353,8729,pov_simulated,True
+RUN000238,3 Costing and quotation,DEMO-Q004,2026-11-30T08:30:07,69,477,Accepted,Qwen family via ModelArts Studio MaaS (assumed),33280,5831,pov_simulated,True
+RUN000239,3 Costing and quotation,DEMO-Q005,2026-11-09T14:31:34,51,426,Edited,Qwen family via ModelArts Studio MaaS (assumed),13247,8792,pov_simulated,True
+RUN000240,3 Costing and quotation,DEMO-Q006,2026-12-04T14:19:33,117,686,Edited,Qwen family via ModelArts Studio MaaS (assumed),37626,8650,pov_simulated,True
+RUN000241,3 Costing and quotation,DEMO-Q007,2026-11-12T13:11:02,115,598,Edited,Qwen family via ModelArts Studio MaaS (assumed),41642,6277,pov_simulated,True
+RUN000242,3 Costing and quotation,DEMO-Q008,2026-11-25T12:54:18,151,317,Edited,Qwen family via ModelArts Studio MaaS (assumed),18552,6687,pov_simulated,True
+RUN000243,3 Costing and quotation,DEMO-Q009,2026-12-02T12:21:46,86,316,Edited,Qwen family via ModelArts Studio MaaS (assumed),32901,6265,pov_simulated,True
+RUN000244,3 Costing and quotation,DEMO-Q010,2026-11-13T11:26:57,86,415,Accepted,Qwen family via ModelArts Studio MaaS (assumed),42342,6332,pov_simulated,True
+RUN000245,3 Costing and quotation,DEMO-Q011,2026-11-27T14:38:16,57,352,Edited,Qwen family via ModelArts Studio MaaS (assumed),34309,4216,pov_simulated,True
+RUN000246,3 Costing and quotation,DEMO-Q012,2026-11-17T12:57:32,120,422,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20715,4113,pov_simulated,True
+RUN000247,3 Costing and quotation,DEMO-Q013,2026-11-19T14:18:29,130,379,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20545,5293,pov_simulated,True
+RUN000248,3 Costing and quotation,DEMO-Q014,2026-11-27T13:13:57,114,756,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20143,5965,pov_simulated,True
+RUN000249,3 Costing and quotation,DEMO-Q015,2026-11-16T13:23:53,111,257,Accepted,Qwen family via ModelArts Studio MaaS (assumed),42988,3664,pov_simulated,True
+RUN000250,3 Costing and quotation,DEMO-Q016,2026-11-19T15:54:12,81,540,Accepted,Qwen family via ModelArts Studio MaaS (assumed),25621,6560,pov_simulated,True
+RUN000251,3 Costing and quotation,DEMO-Q017,2026-11-29T16:14:15,78,476,Accepted,Qwen family via ModelArts Studio MaaS (assumed),38336,3108,pov_simulated,True
+RUN000252,3 Costing and quotation,DEMO-Q018,2026-11-20T16:45:09,55,382,Accepted,Qwen family via ModelArts Studio MaaS (assumed),18391,4758,pov_simulated,True
+RUN000253,3 Costing and quotation,DEMO-Q019,2026-11-24T11:15:48,99,407,Accepted,Qwen family via ModelArts Studio MaaS (assumed),44456,2174,pov_simulated,True
+RUN000254,3 Costing and quotation,DEMO-Q020,2026-11-22T15:38:57,95,331,Edited,Qwen family via ModelArts Studio MaaS (assumed),20925,8377,pov_simulated,True
+RUN000255,3 Costing and quotation,DEMO-Q021,2026-11-23T12:28:51,108,473,Edited,Qwen family via ModelArts Studio MaaS (assumed),32826,4973,pov_simulated,True
+RUN000256,3 Costing and quotation,DEMO-Q022,2026-11-22T13:45:27,67,423,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29889,3839,pov_simulated,True
+RUN000257,3 Costing and quotation,DEMO-Q023,2026-11-24T10:05:41,127,465,Edited,Qwen family via ModelArts Studio MaaS (assumed),28857,3526,pov_simulated,True
+RUN000258,3 Costing and quotation,DEMO-Q024,2026-11-30T10:45:26,111,423,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20823,5707,pov_simulated,True
+RUN000259,3 Costing and quotation,DEMO-Q025,2026-11-09T08:17:44,83,205,Accepted,Qwen family via ModelArts Studio MaaS (assumed),28036,3337,pov_simulated,True
+RUN000260,3 Costing and quotation,DEMO-Q026,2026-11-13T11:40:33,52,556,Edited,Qwen family via ModelArts Studio MaaS (assumed),23290,4262,pov_simulated,True
+RUN000261,3 Costing and quotation,DEMO-Q027,2026-11-11T13:00:05,101,442,Accepted,Qwen family via ModelArts Studio MaaS (assumed),41695,4040,pov_simulated,True
+RUN000262,3 Costing and quotation,DEMO-Q028,2026-11-17T13:23:26,156,445,Accepted,Qwen family via ModelArts Studio MaaS (assumed),43564,8259,pov_simulated,True
+RUN000263,3 Costing and quotation,DEMO-Q029,2026-11-16T09:02:10,82,234,Edited,Qwen family via ModelArts Studio MaaS (assumed),29333,8356,pov_simulated,True
+RUN000264,3 Costing and quotation,DEMO-Q030,2026-11-15T13:13:09,118,423,Edited,Qwen family via ModelArts Studio MaaS (assumed),37552,7329,pov_simulated,True
+RUN000265,3 Costing and quotation,DEMO-Q031,2026-11-21T12:22:43,60,471,Accepted,Qwen family via ModelArts Studio MaaS (assumed),28117,5614,pov_simulated,True
+RUN000266,3 Costing and quotation,DEMO-Q032,2026-11-12T14:36:45,95,589,Edited,Qwen family via ModelArts Studio MaaS (assumed),17536,3702,pov_simulated,True
+RUN000267,3 Costing and quotation,DEMO-Q033,2026-11-30T11:04:18,85,575,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20959,3924,pov_simulated,True
+RUN000268,3 Costing and quotation,DEMO-Q034,2026-11-20T16:37:17,64,403,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29954,6814,pov_simulated,True
+RUN000269,3 Costing and quotation,DEMO-Q035,2026-11-21T13:40:22,120,398,Accepted,Qwen family via ModelArts Studio MaaS (assumed),21488,2015,pov_simulated,True
+RUN000270,3 Costing and quotation,DEMO-Q036,2026-11-20T09:20:16,119,588,Accepted,Qwen family via ModelArts Studio MaaS (assumed),20240,6918,pov_simulated,True
+RUN000271,3 Costing and quotation,DEMO-Q037,2026-11-21T09:32:51,25,415,Accepted,Qwen family via ModelArts Studio MaaS (assumed),29426,5337,pov_simulated,True
+RUN000272,3 Costing and quotation,DEMO-Q038,2026-11-10T08:20:36,48,387,Edited,Qwen family via ModelArts Studio MaaS (assumed),39321,6717,pov_simulated,True
+RUN000273,3 Costing and quotation,DEMO-Q039,2026-11-10T09:58:22,69,457,Accepted,Qwen family via ModelArts Studio MaaS (assumed),34856,6738,pov_simulated,True
+RUN000274,3 Costing and quotation,DEMO-Q040,2026-11-25T12:45:49,118,433,Edited,Qwen family via ModelArts Studio MaaS (assumed),30065,5597,pov_simulated,True
+RUN000275,4 Partner request triage,DEMO-PRQ001,2026-11-29T17:32:41,44,14,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),21773,4279,pov_simulated,True
+RUN000276,4 Partner request triage,DEMO-PRQ002,2026-11-09T17:17:44,38,42,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),8651,4087,pov_simulated,True
+RUN000277,4 Partner request triage,DEMO-PRQ003,2026-11-28T17:52:20,44,33,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),14221,1707,pov_simulated,True
+RUN000278,4 Partner request triage,DEMO-PRQ004,2026-11-18T13:44:06,34,22,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),21663,2755,pov_simulated,True
+RUN000279,4 Partner request triage,DEMO-PRQ005,2026-12-02T14:55:24,41,33,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),13505,4939,pov_simulated,True
+RUN000280,4 Partner request triage,DEMO-PRQ006,2026-12-02T12:00:15,33,34,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),21845,3264,pov_simulated,True
+RUN000281,4 Partner request triage,DEMO-PRQ007,2026-11-30T15:57:52,49,39,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),26817,3747,pov_simulated,True
+RUN000282,4 Partner request triage,DEMO-PRQ008,2026-11-13T11:46:18,31,44,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),9249,3654,pov_simulated,True
+RUN000283,4 Partner request triage,DEMO-PRQ009,2026-11-21T10:35:35,29,65,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),20970,3508,pov_simulated,True
+RUN000284,4 Partner request triage,DEMO-PRQ010,2026-11-23T11:30:31,60,16,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),12281,3589,pov_simulated,True
+RUN000285,4 Partner request triage,DEMO-PRQ011,2026-11-17T16:50:12,22,28,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),20848,3977,pov_simulated,True
+RUN000286,4 Partner request triage,DEMO-PRQ012,2026-11-26T08:00:52,20,27,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),25261,3580,pov_simulated,True
+RUN000287,4 Partner request triage,DEMO-PRQ013,2026-11-11T13:04:07,65,27,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),12149,2603,pov_simulated,True
+RUN000288,4 Partner request triage,DEMO-PRQ014,2026-12-02T16:33:26,50,54,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),15082,2865,pov_simulated,True
+RUN000289,4 Partner request triage,DEMO-PRQ015,2026-11-16T19:31:05,35,23,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),8974,4564,pov_simulated,True
+RUN000290,4 Partner request triage,DEMO-PRQ016,2026-11-29T19:33:46,27,40,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),23712,4556,pov_simulated,True
+RUN000291,4 Partner request triage,DEMO-PRQ017,2026-11-11T18:19:05,36,46,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),22238,2174,pov_simulated,True
+RUN000292,4 Partner request triage,DEMO-PRQ018,2026-11-11T07:23:42,49,70,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),12105,1369,pov_simulated,True
+RUN000293,4 Partner request triage,DEMO-PRQ019,2026-11-11T17:37:32,72,37,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),9932,1206,pov_simulated,True
+RUN000294,4 Partner request triage,DEMO-PRQ020,2026-11-10T16:41:22,73,29,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),22303,2785,pov_simulated,True
+RUN000295,4 Partner request triage,DEMO-PRQ021,2026-11-26T16:30:18,48,34,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),20095,2787,pov_simulated,True
+RUN000296,4 Partner request triage,DEMO-PRQ022,2026-11-21T07:40:02,81,47,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),26839,3698,pov_simulated,True
+RUN000297,4 Partner request triage,DEMO-PRQ023,2026-11-27T18:04:16,16,65,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),9464,1405,pov_simulated,True
+RUN000298,4 Partner request triage,DEMO-PRQ024,2026-11-20T11:27:32,36,66,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),13675,2054,pov_simulated,True
+RUN000299,4 Partner request triage,DEMO-PRQ025,2026-11-09T18:25:18,77,39,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),22957,1472,pov_simulated,True
+RUN000300,4 Partner request triage,DEMO-PRQ026,2026-11-16T10:38:28,18,41,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),12238,3148,pov_simulated,True
+RUN000301,4 Partner request triage,DEMO-PRQ027,2026-11-12T11:33:44,40,30,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),7638,5064,pov_simulated,True
+RUN000302,4 Partner request triage,DEMO-PRQ028,2026-12-02T18:41:39,43,34,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),24700,5312,pov_simulated,True
+RUN000303,4 Partner request triage,DEMO-PRQ029,2026-11-24T09:49:05,44,49,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),25583,3363,pov_simulated,True
+RUN000304,4 Partner request triage,DEMO-PRQ030,2026-11-30T18:05:32,70,34,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),19452,4678,pov_simulated,True
+RUN000305,4 Partner request triage,DEMO-PRQ031,2026-11-11T17:50:12,34,30,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),16619,3395,pov_simulated,True
+RUN000306,4 Partner request triage,DEMO-PRQ032,2026-11-15T10:33:35,55,88,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),17943,1694,pov_simulated,True
+RUN000307,4 Partner request triage,DEMO-PRQ033,2026-11-30T07:14:48,60,33,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),24118,4763,pov_simulated,True
+RUN000308,4 Partner request triage,DEMO-PRQ034,2026-11-13T14:32:20,40,41,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),15713,1967,pov_simulated,True
+RUN000309,4 Partner request triage,DEMO-PRQ035,2026-11-12T18:11:25,29,43,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),14549,3193,pov_simulated,True
+RUN000310,4 Partner request triage,DEMO-PRQ036,2026-11-30T19:27:20,46,22,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),26285,3607,pov_simulated,True
+RUN000311,4 Partner request triage,DEMO-PRQ037,2026-11-15T12:04:39,44,68,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),15790,4856,pov_simulated,True
+RUN000312,4 Partner request triage,DEMO-PRQ038,2026-11-24T18:31:48,32,28,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),15338,5365,pov_simulated,True
+RUN000313,4 Partner request triage,DEMO-PRQ039,2026-11-26T17:38:44,35,63,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),8064,3377,pov_simulated,True
+RUN000314,4 Partner request triage,DEMO-PRQ040,2026-11-14T15:59:59,36,34,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),22983,2361,pov_simulated,True
+RUN000315,4 Partner request triage,DEMO-PRQ041,2026-11-27T12:35:10,39,19,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),24742,2576,pov_simulated,True
+RUN000316,4 Partner request triage,DEMO-PRQ042,2026-11-28T18:36:58,55,73,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),16264,1910,pov_simulated,True
+RUN000317,4 Partner request triage,DEMO-PRQ043,2026-11-12T16:04:29,32,19,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),18124,2697,pov_simulated,True
+RUN000318,4 Partner request triage,DEMO-PRQ044,2026-11-15T15:21:18,48,39,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),23587,2524,pov_simulated,True
+RUN000319,4 Partner request triage,DEMO-PRQ045,2026-11-30T14:26:57,42,38,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),21740,2972,pov_simulated,True
+RUN000320,4 Partner request triage,DEMO-PRQ046,2026-12-03T16:02:06,42,31,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),9041,2043,pov_simulated,True
+RUN000321,4 Partner request triage,DEMO-PRQ047,2026-11-22T17:35:55,23,29,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),7693,1758,pov_simulated,True
+RUN000322,4 Partner request triage,DEMO-PRQ048,2026-11-27T09:07:25,62,54,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),16928,1689,pov_simulated,True
+RUN000323,4 Partner request triage,DEMO-PRQ049,2026-11-11T08:31:31,53,39,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),9766,1685,pov_simulated,True
+RUN000324,4 Partner request triage,DEMO-PRQ050,2026-12-04T11:36:52,28,25,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),25899,1544,pov_simulated,True
+RUN000325,4 Partner request triage,DEMO-PRQ051,2026-12-04T07:56:41,37,43,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),20091,3599,pov_simulated,True
+RUN000326,4 Partner request triage,DEMO-PRQ052,2026-11-24T13:21:05,124,33,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),14782,1457,pov_simulated,True
+RUN000327,4 Partner request triage,DEMO-PRQ053,2026-11-26T12:25:38,42,40,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),22323,1636,pov_simulated,True
+RUN000328,4 Partner request triage,DEMO-PRQ054,2026-11-11T17:03:59,40,53,Complete - routed,Qwen family via ModelArts Studio MaaS (assumed),25784,2145,pov_simulated,True
+RUN000329,4 Partner request triage,DEMO-PRQ055,2026-11-17T12:36:22,55,24,Missing info - reply drafted,Qwen family via ModelArts Studio MaaS (assumed),16075,5055,pov_simulated,True

@@ -1,0 +1,49 @@
+field,required,synonym
+ref,no,ref
+ref,no,reference
+ref,no,excel ref
+ref,no,line no
+ref,no,item no
+ref,no,s no
+ref,no,sr no
+ref,no,tag
+level,no,level
+level,no,floor
+level,no,lvl
+level,no,storey
+location,no,location
+location,no,room
+location,no,area
+location,no,area served
+location,no,space
+location,no,description
+consultant_type,yes,type
+consultant_type,yes,outlet type
+consultant_type,yes,consultant type
+consultant_type,yes,diffuser type
+consultant_type,yes,grille type
+consultant_type,yes,terminal type
+consultant_type,yes,air terminal
+consultant_type,yes,symbol
+specified_size,yes,size
+specified_size,yes,specified size
+specified_size,yes,neck size
+specified_size,yes,dimension
+specified_size,yes,dimensions
+qty,no,qty
+qty,no,quantity
+qty,no,nos
+qty,no,no of
+qty,no,count
+airflow_lps,yes,airflow
+airflow_lps,yes,air flow
+airflow_lps,yes,l s
+airflow_lps,yes,lps
+airflow_lps,yes,flow
+airflow_lps,yes,air quantity
+acoustic_limit,no,nr
+acoustic_limit,no,nc
+acoustic_limit,no,acoustic limit
+acoustic_limit,no,noise criteria
+acoustic_limit,no,noise rating
+acoustic_limit,no,noise

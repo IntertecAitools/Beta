@@ -1,0 +1,25 @@
+partner_id,partner_name,country,partner_type,onboarded_date,is_synthetic
+PT001,Partner KSA-01,KSA,MEP Contractor,2023-02-23,True
+PT002,Partner KSA-02,KSA,Distributor,2021-10-30,True
+PT003,Partner KSA-03,KSA,Reseller,2019-01-07,True
+PT004,Partner OMN-01,Oman,Reseller,2019-06-02,True
+PT005,Partner QAT-01,Qatar,MEP Contractor,2019-10-23,True
+PT006,Partner BHR-01,Bahrain,MEP Contractor,2025-05-10,True
+PT007,Partner JOR-01,Jordan,MEP Contractor,2024-12-19,True
+PT008,Partner KEN-01,Kenya,Distributor,2022-12-22,True
+PT009,Partner KEN-02,Kenya,Distributor,2020-03-07,True
+PT010,Partner NGA-01,Nigeria,MEP Contractor,2025-06-12,True
+PT011,Partner NGA-02,Nigeria,MEP Contractor,2020-02-23,True
+PT012,Partner TZA-01,Tanzania,Distributor,2020-07-21,True
+PT013,Partner RWA-01,Rwanda,Distributor,2019-05-06,True
+PT014,Partner UAE-01,UAE,Reseller,2018-10-22,True
+PT015,Partner UAE-02,UAE,Distributor,2021-08-18,True
+PT016,Partner UAE-03,UAE,Reseller,2024-10-05,True
+PT017,Partner UAE-04,UAE,MEP Contractor,2022-10-07,True
+PT018,Partner UAE-05,UAE,Distributor,2021-01-23,True
+PT019,Partner UAE-06,UAE,Reseller,2018-10-06,True
+PT020,Partner UAE-07,UAE,Reseller,2021-09-14,True
+PT021,Partner KSA-04,KSA,MEP Contractor,2019-12-17,True
+PT022,Partner OMN-02,Oman,Distributor,2023-04-20,True
+PT023,Partner KEN-03,Kenya,Distributor,2018-12-04,True
+PT024,Partner UAE-08,UAE,MEP Contractor,2023-01-19,True

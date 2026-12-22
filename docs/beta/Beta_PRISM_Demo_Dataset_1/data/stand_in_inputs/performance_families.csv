@@ -1,0 +1,8 @@
+family,models,inputs,outputs,data_now,needed_from_beta
+Grilles and registers,"SAR, SAG, RAR, RAG; supply and return on separate sheets","Model, supply/return, size or airflow, max NC, max velocity, deflection","Size, core velocity, total pressure, throw (3 terminal velocities), NC",Tested (1 clean page) + derived,"Full compiled table, supply and return"
+Linear grilles,"SLR, SLG, RLR, RLG","Model, width, length, airflow, max NC","L/s per m, neck velocity, total pressure, NC","Tested (0 deg, 12 mm spacing)","Other spacings and deflections, return data"
+Ceiling diffusers,"4WSAD, 4WRAD, SADB, RAD","Model, neck size, airflow, max NC, throw needed","Neck velocity, total pressure, throw, NC",Tested (4WSAD supply),Return data; SADB and RAD tables
+Linear slot diffusers,"SLD45, RLD45","Slots, length, airflow, max NC","Velocity, pressure drop, throw, NC",None (specimen results only),Performance table
+Louvers,"STL, EAL-2","Face size, airflow, max face velocity","Face velocity, pressure drop, sand efficiency, water penetration, free area",Stand-in,AMCA-certified data
+Perforated air grilles,PAG,"Size, airflow, max NC","Velocity, pressure drop, throw, NC",Stand-in,Tested data
+Flow bar,(future),To be defined by Beta,To be defined by Beta,None,Product and data when launched

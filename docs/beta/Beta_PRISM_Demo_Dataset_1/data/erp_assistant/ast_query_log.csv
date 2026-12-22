@@ -1,0 +1,1151 @@
+query_id,asked_at,user_id,role,question_id,question_text,answered,blocked_by_access_rule,latency_ms,rows_returned,feedback,scenario,is_synthetic
+QRY000001,2026-11-25T16:40:50,U022,Store,QB10,Which items are below reorder level?,True,False,1724,4,none,pov_simulated,True
+QRY000002,2026-11-25T18:16:55,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3955,5,none,pov_simulated,True
+QRY000003,2026-11-29T14:39:50,U009,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,1881,0,negative,pov_simulated,True
+QRY000004,2026-11-19T14:22:56,U015,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,3038,3,none,pov_simulated,True
+QRY000005,2026-11-16T14:01:31,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,3927,12,negative,pov_simulated,True
+QRY000006,2026-11-19T11:39:52,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,3277,5,none,pov_simulated,True
+QRY000007,2026-11-28T18:06:51,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2149,6,positive,pov_simulated,True
+QRY000008,2026-11-27T09:04:49,U019,Management,QB07,What is total receivables by ageing bucket?,True,False,2462,53,positive,pov_simulated,True
+QRY000009,2026-11-28T12:25:13,U020,Management,QB18,Which air outlet selections exceed the NR limit?,True,False,2435,32,positive,pov_simulated,True
+QRY000010,2026-12-04T17:10:27,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2015,9,positive,pov_simulated,True
+QRY000011,2026-11-25T09:54:36,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,1448,10,none,pov_simulated,True
+QRY000012,2026-11-24T07:53:57,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2867,5,none,pov_simulated,True
+QRY000013,2026-11-29T15:18:13,U006,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1801,8,none,pov_simulated,True
+QRY000014,2026-11-27T12:25:54,U011,Estimation,QB16,What is the average reply time to partners this month?,True,False,1806,4,none,pov_simulated,True
+QRY000015,2026-11-16T16:45:12,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2247,5,none,pov_simulated,True
+QRY000016,2026-11-21T17:33:34,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2423,20,negative,pov_simulated,True
+QRY000017,2026-11-25T08:27:23,U009,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1814,18,positive,pov_simulated,True
+QRY000018,2026-11-18T08:29:27,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3414,10,positive,pov_simulated,True
+QRY000019,2026-11-23T08:48:04,U021,Management,QB02,What is my pipeline of sent quotations by project?,True,False,2273,12,positive,pov_simulated,True
+QRY000020,2026-11-23T18:07:03,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,2560,1,none,pov_simulated,True
+QRY000021,2026-11-11T08:34:33,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1661,3,positive,pov_simulated,True
+QRY000022,2026-11-28T07:44:31,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,3806,7,positive,pov_simulated,True
+QRY000023,2026-12-01T08:35:36,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,4335,18,positive,pov_simulated,True
+QRY000024,2026-11-27T11:52:15,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3105,17,none,pov_simulated,True
+QRY000025,2026-11-17T12:14:11,U010,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,2211,3,positive,pov_simulated,True
+QRY000026,2026-11-16T09:01:01,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,4025,22,positive,pov_simulated,True
+QRY000027,2026-11-16T12:52:41,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,1346,4,positive,pov_simulated,True
+QRY000028,2026-12-01T16:33:02,U009,Sales,QB18,Which air outlet selections exceed the NR limit?,True,False,5773,2,none,pov_simulated,True
+QRY000029,2026-11-16T16:47:59,U002,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,5050,9,positive,pov_simulated,True
+QRY000030,2026-11-12T08:42:21,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1443,10,positive,pov_simulated,True
+QRY000031,2026-11-23T13:33:06,U014,Estimation,QB03,Which quotations did we lose last quarter and why?,True,False,4331,6,positive,pov_simulated,True
+QRY000032,2026-11-30T09:40:21,U005,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2922,22,positive,pov_simulated,True
+QRY000033,2026-12-04T11:40:54,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,4437,6,none,pov_simulated,True
+QRY000034,2026-11-27T11:20:35,U018,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,5027,31,none,pov_simulated,True
+QRY000035,2026-11-15T09:37:35,U002,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,1998,0,none,pov_simulated,True
+QRY000036,2026-11-27T15:29:42,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2270,29,none,pov_simulated,True
+QRY000037,2026-11-20T10:32:44,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,932,12,positive,pov_simulated,True
+QRY000038,2026-11-16T18:13:12,U026,Partner desk,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,6412,18,none,pov_simulated,True
+QRY000039,2026-11-14T10:12:05,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1482,2,positive,pov_simulated,True
+QRY000040,2026-11-23T15:44:39,U019,Management,QB17,How many drawings did the design team process this month?,True,False,3478,24,positive,pov_simulated,True
+QRY000041,2026-11-16T10:27:43,U007,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,4131,0,negative,pov_simulated,True
+QRY000042,2026-11-22T13:00:22,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3439,5,none,pov_simulated,True
+QRY000043,2026-11-16T11:12:33,U019,Management,QB04,What is our win rate by division this year?,True,False,3052,71,none,pov_simulated,True
+QRY000044,2026-11-23T17:06:52,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1752,9,positive,pov_simulated,True
+QRY000045,2026-12-03T15:44:54,U020,Management,QB17,How many drawings did the design team process this month?,True,False,1900,18,positive,pov_simulated,True
+QRY000046,2026-11-15T16:27:58,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,3668,8,positive,pov_simulated,True
+QRY000047,2026-11-23T13:16:43,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,2217,11,negative,pov_simulated,True
+QRY000048,2026-11-17T12:29:36,U007,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,1670,0,none,pov_simulated,True
+QRY000049,2026-11-10T18:28:08,U021,Management,QB17,How many drawings did the design team process this month?,True,False,5281,55,negative,pov_simulated,True
+QRY000050,2026-11-29T10:10:17,U013,Estimation,QB07,What is total receivables by ageing bucket?,True,False,5819,19,positive,pov_simulated,True
+QRY000051,2026-11-25T09:23:18,U017,Finance,QB03,Which quotations did we lose last quarter and why?,True,False,2197,28,positive,pov_simulated,True
+QRY000052,2026-11-29T12:23:03,U013,Estimation,QB05,Which ten customers ordered the most this year?,True,False,2683,19,negative,pov_simulated,True
+QRY000053,2026-11-21T11:15:07,U022,Store,QB10,Which items are below reorder level?,True,False,2404,16,none,pov_simulated,True
+QRY000054,2026-11-27T16:55:13,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3504,10,positive,pov_simulated,True
+QRY000055,2026-11-15T12:29:54,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1254,61,positive,pov_simulated,True
+QRY000056,2026-12-01T10:56:20,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2144,12,positive,pov_simulated,True
+QRY000057,2026-11-25T11:37:54,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3294,44,negative,pov_simulated,True
+QRY000058,2026-11-29T14:36:54,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2814,20,negative,pov_simulated,True
+QRY000059,2026-11-12T09:08:01,U010,Estimation,QB04,What is our win rate by division this year?,False,False,2215,0,none,pov_simulated,True
+QRY000060,2026-11-26T16:34:38,U024,Store,QB07,What is total receivables by ageing bucket?,True,False,2830,4,positive,pov_simulated,True
+QRY000061,2026-12-02T15:26:36,U021,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3184,5,none,pov_simulated,True
+QRY000062,2026-11-18T12:25:47,U002,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,11448,15,none,pov_simulated,True
+QRY000063,2026-11-28T18:08:57,U007,Sales,QB07,What is total receivables by ageing bucket?,False,True,3181,0,negative,pov_simulated,True
+QRY000064,2026-11-26T12:24:38,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1699,20,none,pov_simulated,True
+QRY000065,2026-11-26T08:47:04,U023,Store,QB02,What is my pipeline of sent quotations by project?,True,False,2021,9,positive,pov_simulated,True
+QRY000066,2026-11-29T11:32:44,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,1721,8,positive,pov_simulated,True
+QRY000067,2026-11-21T10:23:41,U009,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,4041,12,positive,pov_simulated,True
+QRY000068,2026-11-30T15:08:19,U027,Procurement,QB11,Which purchase orders are late?,True,False,1509,8,none,pov_simulated,True
+QRY000069,2026-11-11T11:13:02,U024,Store,QB20,Compare HVAC and lighting-control order intake by month,True,False,1701,13,positive,pov_simulated,True
+QRY000070,2026-11-20T14:45:28,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1878,17,positive,pov_simulated,True
+QRY000071,2026-11-17T07:47:37,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,980,23,none,pov_simulated,True
+QRY000072,2026-11-30T15:08:43,U004,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,2495,0,negative,pov_simulated,True
+QRY000073,2026-12-02T10:15:40,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3747,8,none,pov_simulated,True
+QRY000074,2026-12-03T14:56:13,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,2203,4,positive,pov_simulated,True
+QRY000075,2026-11-20T13:56:40,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1203,46,none,pov_simulated,True
+QRY000076,2026-11-26T17:36:12,U017,Finance,QB12,What is the average lead time from Schneider?,True,False,2604,3,positive,pov_simulated,True
+QRY000077,2026-11-29T13:22:55,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1194,33,positive,pov_simulated,True
+QRY000078,2026-11-23T14:01:39,U021,Management,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5361,21,positive,pov_simulated,True
+QRY000079,2026-11-21T13:59:47,U021,Management,QB17,How many drawings did the design team process this month?,True,False,1200,8,positive,pov_simulated,True
+QRY000080,2026-11-10T11:48:02,U003,Sales,QB07,What is total receivables by ageing bucket?,False,True,4833,0,negative,pov_simulated,True
+QRY000081,2026-11-23T17:02:54,U027,Procurement,QB11,Which purchase orders are late?,True,False,2474,4,positive,pov_simulated,True
+QRY000082,2026-12-03T10:14:09,U010,Estimation,QB18,Which air outlet selections exceed the NR limit?,True,False,2062,47,positive,pov_simulated,True
+QRY000083,2026-11-22T09:38:30,U020,Management,QB17,How many drawings did the design team process this month?,True,False,3601,93,none,pov_simulated,True
+QRY000084,2026-11-28T12:54:34,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3096,8,none,pov_simulated,True
+QRY000085,2026-11-13T10:49:37,U011,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,2504,47,positive,pov_simulated,True
+QRY000086,2026-11-26T17:00:52,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3700,5,negative,pov_simulated,True
+QRY000087,2026-11-22T18:09:35,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,False,False,3007,0,none,pov_simulated,True
+QRY000088,2026-11-15T18:02:53,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2876,4,positive,pov_simulated,True
+QRY000089,2026-11-25T11:23:05,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,4683,6,positive,pov_simulated,True
+QRY000090,2026-12-03T18:00:09,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2285,101,positive,pov_simulated,True
+QRY000091,2026-11-14T14:09:43,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,2045,24,positive,pov_simulated,True
+QRY000092,2026-11-24T11:52:55,U002,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2096,17,positive,pov_simulated,True
+QRY000093,2026-11-16T09:22:58,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3176,14,negative,pov_simulated,True
+QRY000094,2026-11-18T07:48:05,U003,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,2439,0,none,pov_simulated,True
+QRY000095,2026-12-01T17:11:02,U002,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,2806,0,negative,pov_simulated,True
+QRY000096,2026-11-22T12:24:44,U017,Finance,QB05,Which ten customers ordered the most this year?,True,False,2682,4,none,pov_simulated,True
+QRY000097,2026-11-18T07:40:12,U002,Sales,QB15,Which partner requests are still missing information?,True,False,2460,11,none,pov_simulated,True
+QRY000098,2026-11-23T11:10:57,U009,Sales,QB04,What is our win rate by division this year?,False,True,4582,0,negative,pov_simulated,True
+QRY000099,2026-11-14T16:06:40,U001,Sales,QB04,What is our win rate by division this year?,False,True,1599,0,none,pov_simulated,True
+QRY000100,2026-11-30T16:55:07,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1955,10,positive,pov_simulated,True
+QRY000101,2026-11-23T14:39:14,U019,Management,QB04,What is our win rate by division this year?,True,False,2567,7,none,pov_simulated,True
+QRY000102,2026-11-20T13:53:17,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,9610,20,positive,pov_simulated,True
+QRY000103,2026-11-22T08:30:29,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,3234,14,positive,pov_simulated,True
+QRY000104,2026-11-25T09:30:18,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,1736,2,positive,pov_simulated,True
+QRY000105,2026-11-10T11:43:04,U004,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,4604,17,negative,pov_simulated,True
+QRY000106,2026-11-24T14:31:59,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,5898,20,positive,pov_simulated,True
+QRY000107,2026-11-24T07:46:17,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1957,10,positive,pov_simulated,True
+QRY000108,2026-11-24T11:39:41,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1856,6,positive,pov_simulated,True
+QRY000109,2026-11-14T17:02:17,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2122,10,none,pov_simulated,True
+QRY000110,2026-11-26T18:13:20,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,1983,0,none,pov_simulated,True
+QRY000111,2026-11-19T14:30:44,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2489,13,positive,pov_simulated,True
+QRY000112,2026-11-16T09:37:53,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1858,4,none,pov_simulated,True
+QRY000113,2026-11-13T13:36:45,U007,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1387,4,positive,pov_simulated,True
+QRY000114,2026-11-14T08:13:31,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,3370,24,positive,pov_simulated,True
+QRY000115,2026-12-02T17:58:40,U023,Store,QB03,Which quotations did we lose last quarter and why?,True,False,7518,6,positive,pov_simulated,True
+QRY000116,2026-11-11T17:37:00,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3139,93,positive,pov_simulated,True
+QRY000117,2026-11-23T12:42:46,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2511,20,positive,pov_simulated,True
+QRY000118,2026-11-30T13:30:49,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2905,36,negative,pov_simulated,True
+QRY000119,2026-12-02T14:04:26,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2522,18,positive,pov_simulated,True
+QRY000120,2026-11-16T09:31:44,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3079,47,positive,pov_simulated,True
+QRY000121,2026-12-03T13:24:01,U019,Management,QB17,How many drawings did the design team process this month?,True,False,4132,4,positive,pov_simulated,True
+QRY000122,2026-11-30T17:27:17,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2746,3,none,pov_simulated,True
+QRY000123,2026-12-02T08:19:23,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,3897,18,positive,pov_simulated,True
+QRY000124,2026-11-22T16:45:19,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2636,25,positive,pov_simulated,True
+QRY000125,2026-11-12T14:00:45,U025,Partner desk,QB18,Which air outlet selections exceed the NR limit?,True,False,4274,3,positive,pov_simulated,True
+QRY000126,2026-11-19T10:34:53,U020,Management,QB05,Which ten customers ordered the most this year?,True,False,1384,2,positive,pov_simulated,True
+QRY000127,2026-11-28T15:43:55,U002,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,4123,17,none,pov_simulated,True
+QRY000128,2026-11-23T12:18:19,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1167,8,none,pov_simulated,True
+QRY000129,2026-11-15T10:43:39,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,2956,5,none,pov_simulated,True
+QRY000130,2026-11-28T12:58:38,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1987,4,positive,pov_simulated,True
+QRY000131,2026-11-21T12:07:08,U007,Sales,QB18,Which air outlet selections exceed the NR limit?,False,False,2331,0,negative,pov_simulated,True
+QRY000132,2026-11-16T16:27:41,U013,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,2770,2,positive,pov_simulated,True
+QRY000133,2026-11-18T09:06:46,U019,Management,QB04,What is our win rate by division this year?,True,False,3334,23,negative,pov_simulated,True
+QRY000134,2026-11-18T09:10:43,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2222,10,negative,pov_simulated,True
+QRY000135,2026-11-22T17:23:50,U027,Procurement,QB11,Which purchase orders are late?,False,False,2230,0,none,pov_simulated,True
+QRY000136,2026-12-02T08:38:31,U007,Sales,QB17,How many drawings did the design team process this month?,True,False,2302,20,none,pov_simulated,True
+QRY000137,2026-11-12T08:02:08,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1699,3,none,pov_simulated,True
+QRY000138,2026-11-18T18:16:43,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1454,22,none,pov_simulated,True
+QRY000139,2026-11-10T08:26:27,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,4866,27,none,pov_simulated,True
+QRY000140,2026-11-27T18:21:50,U005,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2823,4,positive,pov_simulated,True
+QRY000141,2026-11-13T13:45:33,U007,Sales,QB04,What is our win rate by division this year?,False,True,2245,0,negative,pov_simulated,True
+QRY000142,2026-11-14T17:56:31,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1845,11,none,pov_simulated,True
+QRY000143,2026-11-25T08:03:22,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3132,0,none,pov_simulated,True
+QRY000144,2026-11-15T10:29:04,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3042,11,none,pov_simulated,True
+QRY000145,2026-12-03T18:27:48,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,2794,5,none,pov_simulated,True
+QRY000146,2026-12-04T10:20:57,U024,Store,QB02,What is my pipeline of sent quotations by project?,True,False,5309,1,none,pov_simulated,True
+QRY000147,2026-12-02T13:13:10,U015,Finance,QB03,Which quotations did we lose last quarter and why?,True,False,1283,37,positive,pov_simulated,True
+QRY000148,2026-12-04T16:16:12,U008,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1390,1,positive,pov_simulated,True
+QRY000149,2026-11-15T13:53:50,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1517,10,none,pov_simulated,True
+QRY000150,2026-12-03T13:26:55,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,2187,16,positive,pov_simulated,True
+QRY000151,2026-12-04T11:01:11,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,4573,32,none,pov_simulated,True
+QRY000152,2026-11-09T13:20:48,U019,Management,QB14,Show all quotations for project Saffron Heights,True,False,2615,6,none,pov_simulated,True
+QRY000153,2026-11-29T10:45:32,U023,Store,QB10,Which items are below reorder level?,True,False,1915,6,none,pov_simulated,True
+QRY000154,2026-11-23T09:17:45,U014,Estimation,QB03,Which quotations did we lose last quarter and why?,True,False,2603,70,positive,pov_simulated,True
+QRY000155,2026-11-30T15:42:47,U027,Procurement,QB11,Which purchase orders are late?,True,False,2915,22,negative,pov_simulated,True
+QRY000156,2026-11-10T16:23:45,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,5033,7,positive,pov_simulated,True
+QRY000157,2026-11-18T12:25:55,U016,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,666,18,positive,pov_simulated,True
+QRY000158,2026-11-13T12:35:00,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2515,14,positive,pov_simulated,True
+QRY000159,2026-11-09T17:30:44,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,4024,31,positive,pov_simulated,True
+QRY000160,2026-11-12T08:04:56,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,2145,3,positive,pov_simulated,True
+QRY000161,2026-11-11T08:54:53,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3214,12,positive,pov_simulated,True
+QRY000162,2026-11-20T15:49:08,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2228,3,negative,pov_simulated,True
+QRY000163,2026-11-10T09:01:17,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,3011,2,none,pov_simulated,True
+QRY000164,2026-11-26T08:07:22,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1924,34,positive,pov_simulated,True
+QRY000165,2026-11-23T11:43:02,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1619,14,none,pov_simulated,True
+QRY000166,2026-12-03T08:43:37,U004,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,5873,0,negative,pov_simulated,True
+QRY000167,2026-11-23T16:59:08,U021,Management,QB04,What is our win rate by division this year?,True,False,3144,21,positive,pov_simulated,True
+QRY000168,2026-12-01T11:59:44,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1242,8,positive,pov_simulated,True
+QRY000169,2026-11-27T16:07:08,U019,Management,QB04,What is our win rate by division this year?,True,False,1638,28,positive,pov_simulated,True
+QRY000170,2026-11-28T18:15:37,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,4643,8,positive,pov_simulated,True
+QRY000171,2026-11-25T16:02:13,U014,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,1344,0,none,pov_simulated,True
+QRY000172,2026-11-28T17:29:42,U015,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1899,11,positive,pov_simulated,True
+QRY000173,2026-11-27T17:23:04,U009,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,1161,0,negative,pov_simulated,True
+QRY000174,2026-11-25T08:46:42,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,2947,18,negative,pov_simulated,True
+QRY000175,2026-12-04T08:27:13,U010,Estimation,QB10,Which items are below reorder level?,True,False,2329,24,negative,pov_simulated,True
+QRY000176,2026-12-02T10:29:14,U023,Store,QB10,Which items are below reorder level?,True,False,2119,30,positive,pov_simulated,True
+QRY000177,2026-11-23T15:24:14,U007,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1406,94,none,pov_simulated,True
+QRY000178,2026-11-17T10:56:36,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2129,21,negative,pov_simulated,True
+QRY000179,2026-11-26T15:23:30,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2563,28,negative,pov_simulated,True
+QRY000180,2026-11-18T12:13:31,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,2339,10,negative,pov_simulated,True
+QRY000181,2026-11-13T18:24:12,U026,Partner desk,QB14,Show all quotations for project Saffron Heights,True,False,2506,5,positive,pov_simulated,True
+QRY000182,2026-11-18T09:01:18,U022,Store,QB17,How many drawings did the design team process this month?,True,False,4594,3,negative,pov_simulated,True
+QRY000183,2026-11-13T14:24:09,U019,Management,QB04,What is our win rate by division this year?,True,False,4482,11,positive,pov_simulated,True
+QRY000184,2026-12-03T08:28:54,U028,Procurement,QB11,Which purchase orders are late?,True,False,1727,30,positive,pov_simulated,True
+QRY000185,2026-11-09T10:34:51,U022,Store,QB09,How many KNX presence detectors are in stock?,False,False,2131,0,none,pov_simulated,True
+QRY000186,2026-11-26T12:29:14,U016,Finance,QB06,Which invoices are more than 90 days overdue?,False,False,2913,0,none,pov_simulated,True
+QRY000187,2026-11-25T12:38:14,U006,Sales,QB14,Show all quotations for project Saffron Heights,True,False,2801,4,negative,pov_simulated,True
+QRY000188,2026-11-22T11:32:56,U021,Management,QB17,How many drawings did the design team process this month?,True,False,2557,17,positive,pov_simulated,True
+QRY000189,2026-11-16T17:41:37,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3035,41,positive,pov_simulated,True
+QRY000190,2026-11-11T13:29:41,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,4712,18,positive,pov_simulated,True
+QRY000191,2026-11-25T12:15:26,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,2376,3,none,pov_simulated,True
+QRY000192,2026-11-09T14:59:03,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2399,9,positive,pov_simulated,True
+QRY000193,2026-11-27T09:46:33,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3460,4,none,pov_simulated,True
+QRY000194,2026-11-26T13:32:29,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,10006,3,none,pov_simulated,True
+QRY000195,2026-12-04T14:48:24,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2248,1,none,pov_simulated,True
+QRY000196,2026-11-14T14:04:55,U023,Store,QB10,Which items are below reorder level?,True,False,2794,32,positive,pov_simulated,True
+QRY000197,2026-12-03T17:34:54,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,7284,57,positive,pov_simulated,True
+QRY000198,2026-11-16T10:43:08,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3631,21,positive,pov_simulated,True
+QRY000199,2026-11-17T09:35:26,U016,Finance,QB18,Which air outlet selections exceed the NR limit?,True,False,1990,9,positive,pov_simulated,True
+QRY000200,2026-11-22T13:09:30,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1473,16,none,pov_simulated,True
+QRY000201,2026-11-13T07:41:03,U008,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,6998,50,positive,pov_simulated,True
+QRY000202,2026-12-03T11:34:55,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2095,9,positive,pov_simulated,True
+QRY000203,2026-11-29T13:17:37,U008,Sales,QB11,Which purchase orders are late?,True,False,4242,4,none,pov_simulated,True
+QRY000204,2026-11-29T15:55:58,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,4133,22,positive,pov_simulated,True
+QRY000205,2026-11-10T15:07:10,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2523,2,positive,pov_simulated,True
+QRY000206,2026-11-14T09:40:04,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,1953,5,none,pov_simulated,True
+QRY000207,2026-11-25T18:08:51,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2686,10,none,pov_simulated,True
+QRY000208,2026-11-15T15:46:13,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,5057,27,negative,pov_simulated,True
+QRY000209,2026-12-03T08:19:55,U006,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,5299,0,negative,pov_simulated,True
+QRY000210,2026-11-27T12:17:01,U016,Finance,QB02,What is my pipeline of sent quotations by project?,True,False,3658,2,none,pov_simulated,True
+QRY000211,2026-11-21T18:27:27,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,2913,49,none,pov_simulated,True
+QRY000212,2026-12-04T14:18:38,U004,Sales,QB15,Which partner requests are still missing information?,True,False,2808,15,negative,pov_simulated,True
+QRY000213,2026-11-11T17:50:50,U023,Store,QB10,Which items are below reorder level?,True,False,2432,9,none,pov_simulated,True
+QRY000214,2026-11-27T17:11:08,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1792,20,positive,pov_simulated,True
+QRY000215,2026-11-28T16:31:11,U003,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1408,3,none,pov_simulated,True
+QRY000216,2026-11-17T10:54:50,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,2209,99,none,pov_simulated,True
+QRY000217,2026-11-13T14:29:41,U010,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,1991,11,none,pov_simulated,True
+QRY000218,2026-11-10T18:03:09,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,9811,2,positive,pov_simulated,True
+QRY000219,2026-11-10T12:10:02,U005,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2474,1,none,pov_simulated,True
+QRY000220,2026-12-04T18:11:19,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3662,1,positive,pov_simulated,True
+QRY000221,2026-12-03T09:35:11,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2075,11,negative,pov_simulated,True
+QRY000222,2026-11-16T10:34:05,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,2223,10,positive,pov_simulated,True
+QRY000223,2026-12-04T16:12:35,U027,Procurement,QB12,What is the average lead time from Schneider?,False,False,5131,0,negative,pov_simulated,True
+QRY000224,2026-11-15T13:35:45,U017,Finance,QB04,What is our win rate by division this year?,True,False,2941,19,none,pov_simulated,True
+QRY000225,2026-11-16T11:42:54,U019,Management,QB11,Which purchase orders are late?,True,False,1887,8,positive,pov_simulated,True
+QRY000226,2026-11-26T09:40:01,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1592,9,none,pov_simulated,True
+QRY000227,2026-12-01T17:03:43,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,3279,3,none,pov_simulated,True
+QRY000228,2026-11-18T15:36:34,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,2190,6,positive,pov_simulated,True
+QRY000229,2026-12-04T18:02:31,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,5019,39,positive,pov_simulated,True
+QRY000230,2026-11-23T10:21:10,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2740,2,positive,pov_simulated,True
+QRY000231,2026-12-02T16:13:01,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2525,14,positive,pov_simulated,True
+QRY000232,2026-12-03T10:41:50,U004,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1418,49,none,pov_simulated,True
+QRY000233,2026-11-17T11:07:51,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1872,7,positive,pov_simulated,True
+QRY000234,2026-11-15T12:31:59,U008,Sales,QB12,What is the average lead time from Schneider?,True,False,938,12,positive,pov_simulated,True
+QRY000235,2026-11-30T08:43:19,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,3557,67,negative,pov_simulated,True
+QRY000236,2026-11-10T08:21:10,U028,Procurement,QB09,How many KNX presence detectors are in stock?,True,False,2630,7,positive,pov_simulated,True
+QRY000237,2026-11-13T10:34:40,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2754,6,negative,pov_simulated,True
+QRY000238,2026-11-29T08:02:30,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2527,1,positive,pov_simulated,True
+QRY000239,2026-12-04T07:56:15,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,2052,42,positive,pov_simulated,True
+QRY000240,2026-11-26T09:20:28,U009,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1955,84,positive,pov_simulated,True
+QRY000241,2026-11-29T16:15:50,U023,Store,QB10,Which items are below reorder level?,True,False,1167,6,none,pov_simulated,True
+QRY000242,2026-11-22T10:06:51,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3281,13,positive,pov_simulated,True
+QRY000243,2026-11-18T07:41:50,U026,Partner desk,QB18,Which air outlet selections exceed the NR limit?,True,False,2586,26,positive,pov_simulated,True
+QRY000244,2026-11-09T10:29:28,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2650,39,positive,pov_simulated,True
+QRY000245,2026-11-18T08:52:03,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1597,14,positive,pov_simulated,True
+QRY000246,2026-11-14T17:41:32,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,3155,63,positive,pov_simulated,True
+QRY000247,2026-11-27T10:02:53,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1742,22,none,pov_simulated,True
+QRY000248,2026-11-28T15:07:02,U020,Management,QB05,Which ten customers ordered the most this year?,True,False,2381,17,negative,pov_simulated,True
+QRY000249,2026-11-24T10:19:44,U023,Store,QB14,Show all quotations for project Saffron Heights,True,False,1688,20,positive,pov_simulated,True
+QRY000250,2026-11-18T11:54:19,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,3814,5,positive,pov_simulated,True
+QRY000251,2026-12-04T09:13:07,U001,Sales,QB05,Which ten customers ordered the most this year?,False,True,9685,0,negative,pov_simulated,True
+QRY000252,2026-11-28T10:58:07,U027,Procurement,QB12,What is the average lead time from Schneider?,False,False,3856,0,none,pov_simulated,True
+QRY000253,2026-11-21T12:17:47,U003,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,2708,0,none,pov_simulated,True
+QRY000254,2026-11-10T13:20:11,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2604,2,negative,pov_simulated,True
+QRY000255,2026-11-25T18:09:04,U023,Store,QB06,Which invoices are more than 90 days overdue?,True,False,2359,16,positive,pov_simulated,True
+QRY000256,2026-11-22T17:29:15,U018,Finance,QB09,How many KNX presence detectors are in stock?,True,False,2766,4,positive,pov_simulated,True
+QRY000257,2026-11-20T15:08:00,U023,Store,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2607,9,positive,pov_simulated,True
+QRY000258,2026-11-10T17:16:03,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,1788,2,none,pov_simulated,True
+QRY000259,2026-11-13T18:10:01,U028,Procurement,QB08,What margin did we make on won lighting-control orders?,False,True,1854,0,negative,pov_simulated,True
+QRY000260,2026-11-24T13:22:34,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,4199,16,negative,pov_simulated,True
+QRY000261,2026-11-09T14:56:37,U007,Sales,QB11,Which purchase orders are late?,True,False,600,30,none,pov_simulated,True
+QRY000262,2026-12-01T08:24:37,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,4060,6,negative,pov_simulated,True
+QRY000263,2026-11-22T12:40:15,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,5167,12,none,pov_simulated,True
+QRY000264,2026-11-24T14:53:34,U022,Store,QB10,Which items are below reorder level?,True,False,2431,6,positive,pov_simulated,True
+QRY000265,2026-11-19T16:50:07,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3022,24,none,pov_simulated,True
+QRY000266,2026-12-02T09:56:09,U002,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,4196,0,negative,pov_simulated,True
+QRY000267,2026-12-04T16:33:53,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,2563,9,positive,pov_simulated,True
+QRY000268,2026-12-01T14:57:37,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1383,11,positive,pov_simulated,True
+QRY000269,2026-11-25T16:25:06,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2332,11,positive,pov_simulated,True
+QRY000270,2026-11-12T17:44:15,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2481,17,negative,pov_simulated,True
+QRY000271,2026-11-19T17:38:57,U028,Procurement,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2297,69,positive,pov_simulated,True
+QRY000272,2026-11-21T11:33:13,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,1507,3,negative,pov_simulated,True
+QRY000273,2026-12-01T08:43:10,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1299,11,positive,pov_simulated,True
+QRY000274,2026-11-28T13:53:50,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,1495,37,none,pov_simulated,True
+QRY000275,2026-11-26T14:44:35,U021,Management,QB04,What is our win rate by division this year?,True,False,3986,16,none,pov_simulated,True
+QRY000276,2026-11-15T11:56:36,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1831,33,none,pov_simulated,True
+QRY000277,2026-11-09T10:16:48,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3442,9,positive,pov_simulated,True
+QRY000278,2026-12-01T17:20:59,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1029,21,positive,pov_simulated,True
+QRY000279,2026-11-16T09:37:23,U008,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2058,12,none,pov_simulated,True
+QRY000280,2026-11-24T16:13:16,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1832,12,positive,pov_simulated,True
+QRY000281,2026-11-22T13:15:52,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,2540,6,none,pov_simulated,True
+QRY000282,2026-11-27T15:02:22,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1030,13,none,pov_simulated,True
+QRY000283,2026-11-15T16:22:07,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2474,2,none,pov_simulated,True
+QRY000284,2026-11-25T13:00:06,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,6444,6,none,pov_simulated,True
+QRY000285,2026-11-20T14:39:03,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1475,4,positive,pov_simulated,True
+QRY000286,2026-11-23T12:56:10,U001,Sales,QB10,Which items are below reorder level?,True,False,2408,58,negative,pov_simulated,True
+QRY000287,2026-11-27T09:02:14,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1551,24,none,pov_simulated,True
+QRY000288,2026-11-20T09:17:55,U022,Store,QB02,What is my pipeline of sent quotations by project?,True,False,2930,43,negative,pov_simulated,True
+QRY000289,2026-11-26T12:39:28,U019,Management,QB04,What is our win rate by division this year?,True,False,4153,54,none,pov_simulated,True
+QRY000290,2026-11-28T15:45:13,U008,Sales,QB16,What is the average reply time to partners this month?,True,False,2617,16,negative,pov_simulated,True
+QRY000291,2026-11-17T13:36:26,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5384,5,positive,pov_simulated,True
+QRY000292,2026-11-23T16:54:29,U005,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2762,18,none,pov_simulated,True
+QRY000293,2026-11-09T10:50:33,U003,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,7733,5,none,pov_simulated,True
+QRY000294,2026-11-29T10:49:08,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2595,33,negative,pov_simulated,True
+QRY000295,2026-11-29T08:52:16,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,1562,14,positive,pov_simulated,True
+QRY000296,2026-11-10T12:25:44,U027,Procurement,QB12,What is the average lead time from Schneider?,False,False,2113,0,none,pov_simulated,True
+QRY000297,2026-11-19T16:07:30,U016,Finance,QB08,What margin did we make on won lighting-control orders?,False,False,1580,0,negative,pov_simulated,True
+QRY000298,2026-12-04T17:04:37,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1854,2,negative,pov_simulated,True
+QRY000299,2026-11-27T12:53:44,U023,Store,QB10,Which items are below reorder level?,True,False,1944,11,none,pov_simulated,True
+QRY000300,2026-11-19T15:41:24,U020,Management,QB04,What is our win rate by division this year?,True,False,1339,19,positive,pov_simulated,True
+QRY000301,2026-11-19T11:26:09,U006,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1607,11,positive,pov_simulated,True
+QRY000302,2026-11-26T15:59:43,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1365,96,positive,pov_simulated,True
+QRY000303,2026-11-29T09:52:39,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1633,7,positive,pov_simulated,True
+QRY000304,2026-11-10T12:09:55,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1573,85,negative,pov_simulated,True
+QRY000305,2026-11-13T13:13:47,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2242,12,none,pov_simulated,True
+QRY000306,2026-11-26T13:58:35,U026,Partner desk,QB08,What margin did we make on won lighting-control orders?,False,True,2026,0,none,pov_simulated,True
+QRY000307,2026-11-30T09:12:12,U002,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3734,5,positive,pov_simulated,True
+QRY000308,2026-12-04T07:48:49,U019,Management,QB05,Which ten customers ordered the most this year?,False,False,1672,0,negative,pov_simulated,True
+QRY000309,2026-11-13T12:52:01,U026,Partner desk,QB11,Which purchase orders are late?,True,False,1696,61,positive,pov_simulated,True
+QRY000310,2026-11-27T16:43:19,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2781,15,positive,pov_simulated,True
+QRY000311,2026-11-14T16:14:22,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2575,8,positive,pov_simulated,True
+QRY000312,2026-11-28T08:03:49,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,6533,34,none,pov_simulated,True
+QRY000313,2026-12-02T10:07:27,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,2061,9,positive,pov_simulated,True
+QRY000314,2026-11-11T13:48:25,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,5021,13,positive,pov_simulated,True
+QRY000315,2026-11-24T10:27:42,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2212,4,positive,pov_simulated,True
+QRY000316,2026-11-22T14:52:33,U002,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,7636,2,negative,pov_simulated,True
+QRY000317,2026-11-30T10:44:20,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2039,18,negative,pov_simulated,True
+QRY000318,2026-11-14T13:23:48,U019,Management,QB04,What is our win rate by division this year?,True,False,1892,26,positive,pov_simulated,True
+QRY000319,2026-11-09T14:52:49,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2376,90,positive,pov_simulated,True
+QRY000320,2026-11-20T12:24:57,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,3743,20,none,pov_simulated,True
+QRY000321,2026-11-17T08:24:16,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1866,22,positive,pov_simulated,True
+QRY000322,2026-11-21T11:20:03,U017,Finance,QB08,What margin did we make on won lighting-control orders?,False,False,2113,0,none,pov_simulated,True
+QRY000323,2026-11-27T13:42:34,U002,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2553,36,negative,pov_simulated,True
+QRY000324,2026-11-16T17:44:05,U018,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3749,20,none,pov_simulated,True
+QRY000325,2026-11-13T14:05:16,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,982,41,positive,pov_simulated,True
+QRY000326,2026-11-19T08:36:19,U008,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,1328,0,negative,pov_simulated,True
+QRY000327,2026-11-14T14:58:38,U021,Management,QB12,What is the average lead time from Schneider?,True,False,1703,54,none,pov_simulated,True
+QRY000328,2026-12-04T12:37:33,U001,Sales,QB15,Which partner requests are still missing information?,True,False,1149,10,none,pov_simulated,True
+QRY000329,2026-11-09T17:18:14,U019,Management,QB18,Which air outlet selections exceed the NR limit?,True,False,3098,6,negative,pov_simulated,True
+QRY000330,2026-11-13T12:47:33,U017,Finance,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5496,62,none,pov_simulated,True
+QRY000331,2026-12-02T15:18:30,U023,Store,QB10,Which items are below reorder level?,True,False,4601,3,negative,pov_simulated,True
+QRY000332,2026-11-13T15:23:45,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2162,5,positive,pov_simulated,True
+QRY000333,2026-12-02T16:44:54,U010,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,1602,0,negative,pov_simulated,True
+QRY000334,2026-11-28T11:00:50,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3438,24,negative,pov_simulated,True
+QRY000335,2026-11-25T14:09:25,U010,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,1501,8,negative,pov_simulated,True
+QRY000336,2026-11-11T11:36:27,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,2615,3,none,pov_simulated,True
+QRY000337,2026-11-23T08:19:32,U025,Partner desk,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,833,40,positive,pov_simulated,True
+QRY000338,2026-11-25T17:38:29,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,2545,1,negative,pov_simulated,True
+QRY000339,2026-11-20T12:23:23,U010,Estimation,QB02,What is my pipeline of sent quotations by project?,True,False,2005,14,none,pov_simulated,True
+QRY000340,2026-11-25T16:06:36,U023,Store,QB15,Which partner requests are still missing information?,True,False,1949,12,positive,pov_simulated,True
+QRY000341,2026-11-17T16:03:52,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,2252,32,positive,pov_simulated,True
+QRY000342,2026-11-30T16:24:25,U012,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,6833,0,none,pov_simulated,True
+QRY000343,2026-11-20T11:58:58,U005,Sales,QB12,What is the average lead time from Schneider?,True,False,1772,9,none,pov_simulated,True
+QRY000344,2026-11-23T16:32:39,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,2727,19,none,pov_simulated,True
+QRY000345,2026-11-14T08:07:03,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,2548,15,positive,pov_simulated,True
+QRY000346,2026-11-18T10:06:08,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2756,26,none,pov_simulated,True
+QRY000347,2026-11-28T14:50:25,U011,Estimation,QB17,How many drawings did the design team process this month?,False,False,1505,0,none,pov_simulated,True
+QRY000348,2026-11-14T09:03:11,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2933,24,none,pov_simulated,True
+QRY000349,2026-11-25T11:06:20,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,2210,30,positive,pov_simulated,True
+QRY000350,2026-12-04T12:28:05,U020,Management,QB04,What is our win rate by division this year?,True,False,3380,77,none,pov_simulated,True
+QRY000351,2026-12-01T16:05:47,U029,Design,QB16,What is the average reply time to partners this month?,True,False,4024,10,negative,pov_simulated,True
+QRY000352,2026-11-21T10:06:19,U015,Finance,QB12,What is the average lead time from Schneider?,True,False,1932,10,negative,pov_simulated,True
+QRY000353,2026-11-30T16:43:40,U003,Sales,QB16,What is the average reply time to partners this month?,True,False,1794,13,negative,pov_simulated,True
+QRY000354,2026-11-25T07:51:01,U027,Procurement,QB11,Which purchase orders are late?,True,False,1706,13,none,pov_simulated,True
+QRY000355,2026-11-30T10:55:57,U023,Store,QB10,Which items are below reorder level?,True,False,1939,10,positive,pov_simulated,True
+QRY000356,2026-11-20T17:02:02,U013,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,2049,0,negative,pov_simulated,True
+QRY000357,2026-11-28T09:58:33,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3803,15,positive,pov_simulated,True
+QRY000358,2026-11-29T15:15:40,U020,Management,QB17,How many drawings did the design team process this month?,False,False,2563,0,none,pov_simulated,True
+QRY000359,2026-11-23T12:37:25,U019,Management,QB05,Which ten customers ordered the most this year?,False,False,2909,0,none,pov_simulated,True
+QRY000360,2026-11-16T08:03:07,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2920,109,positive,pov_simulated,True
+QRY000361,2026-11-12T17:35:27,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,1992,8,none,pov_simulated,True
+QRY000362,2026-11-16T14:59:37,U001,Sales,QB20,Compare HVAC and lighting-control order intake by month,True,False,3960,9,none,pov_simulated,True
+QRY000363,2026-11-27T09:02:15,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,6222,6,none,pov_simulated,True
+QRY000364,2026-11-14T14:04:40,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1244,33,positive,pov_simulated,True
+QRY000365,2026-11-09T15:49:28,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3612,16,positive,pov_simulated,True
+QRY000366,2026-11-12T12:17:04,U008,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,4006,0,negative,pov_simulated,True
+QRY000367,2026-11-09T13:38:16,U010,Estimation,QB15,Which partner requests are still missing information?,True,False,4085,62,positive,pov_simulated,True
+QRY000368,2026-11-23T09:23:53,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2618,15,none,pov_simulated,True
+QRY000369,2026-12-03T11:21:26,U006,Sales,QB05,Which ten customers ordered the most this year?,False,True,2848,0,none,pov_simulated,True
+QRY000370,2026-11-13T10:54:26,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2697,4,positive,pov_simulated,True
+QRY000371,2026-12-03T12:52:15,U015,Finance,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2439,30,positive,pov_simulated,True
+QRY000372,2026-11-24T16:12:25,U024,Store,QB10,Which items are below reorder level?,True,False,2372,21,none,pov_simulated,True
+QRY000373,2026-11-14T12:00:19,U021,Management,QB08,What margin did we make on won lighting-control orders?,True,False,3555,7,positive,pov_simulated,True
+QRY000374,2026-11-18T16:49:22,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,4054,7,none,pov_simulated,True
+QRY000375,2026-11-22T11:28:05,U022,Store,QB10,Which items are below reorder level?,True,False,1487,28,none,pov_simulated,True
+QRY000376,2026-11-14T08:35:26,U011,Estimation,QB12,What is the average lead time from Schneider?,True,False,3080,8,negative,pov_simulated,True
+QRY000377,2026-11-11T08:31:29,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,5827,17,positive,pov_simulated,True
+QRY000378,2026-11-13T09:50:44,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1972,41,negative,pov_simulated,True
+QRY000379,2026-11-18T15:33:05,U007,Sales,QB10,Which items are below reorder level?,True,False,4259,17,positive,pov_simulated,True
+QRY000380,2026-11-25T16:42:10,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2538,3,positive,pov_simulated,True
+QRY000381,2026-11-18T09:09:50,U012,Estimation,QB07,What is total receivables by ageing bucket?,True,False,2631,7,positive,pov_simulated,True
+QRY000382,2026-11-20T13:02:12,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,5380,3,none,pov_simulated,True
+QRY000383,2026-11-26T10:18:58,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,4245,10,none,pov_simulated,True
+QRY000384,2026-11-28T08:17:13,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,1492,32,negative,pov_simulated,True
+QRY000385,2026-11-22T12:44:46,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3440,32,negative,pov_simulated,True
+QRY000386,2026-11-22T07:55:01,U012,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,2874,0,none,pov_simulated,True
+QRY000387,2026-11-24T15:25:18,U019,Management,QB17,How many drawings did the design team process this month?,True,False,2833,41,positive,pov_simulated,True
+QRY000388,2026-12-03T14:40:04,U023,Store,QB10,Which items are below reorder level?,True,False,3500,5,none,pov_simulated,True
+QRY000389,2026-11-28T15:52:08,U022,Store,QB10,Which items are below reorder level?,True,False,3168,9,positive,pov_simulated,True
+QRY000390,2026-11-30T08:45:37,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,2785,33,positive,pov_simulated,True
+QRY000391,2026-11-15T17:56:25,U027,Procurement,QB03,Which quotations did we lose last quarter and why?,True,False,2427,12,positive,pov_simulated,True
+QRY000392,2026-11-09T13:15:18,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,1996,3,negative,pov_simulated,True
+QRY000393,2026-11-21T08:54:41,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2630,14,none,pov_simulated,True
+QRY000394,2026-11-28T12:46:09,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2470,18,none,pov_simulated,True
+QRY000395,2026-11-13T11:46:12,U020,Management,QB17,How many drawings did the design team process this month?,True,False,4268,91,positive,pov_simulated,True
+QRY000396,2026-12-03T10:04:49,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,4178,0,negative,pov_simulated,True
+QRY000397,2026-11-27T12:30:29,U021,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3723,11,negative,pov_simulated,True
+QRY000398,2026-11-13T13:21:22,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1613,9,none,pov_simulated,True
+QRY000399,2026-11-27T13:12:50,U003,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2348,21,positive,pov_simulated,True
+QRY000400,2026-12-04T09:51:26,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3034,19,none,pov_simulated,True
+QRY000401,2026-12-01T09:37:35,U015,Finance,QB10,Which items are below reorder level?,True,False,4161,5,positive,pov_simulated,True
+QRY000402,2026-11-11T08:23:29,U017,Finance,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1764,10,positive,pov_simulated,True
+QRY000403,2026-11-12T10:55:59,U001,Sales,QB11,Which purchase orders are late?,True,False,3577,36,none,pov_simulated,True
+QRY000404,2026-11-27T18:12:44,U002,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3771,62,none,pov_simulated,True
+QRY000405,2026-11-15T14:13:10,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,3461,6,positive,pov_simulated,True
+QRY000406,2026-11-10T09:39:03,U021,Management,QB03,Which quotations did we lose last quarter and why?,True,False,4110,11,negative,pov_simulated,True
+QRY000407,2026-11-20T14:55:34,U005,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1786,4,positive,pov_simulated,True
+QRY000408,2026-11-10T07:37:01,U016,Finance,QB11,Which purchase orders are late?,True,False,3677,4,positive,pov_simulated,True
+QRY000409,2026-12-04T08:01:09,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3519,6,negative,pov_simulated,True
+QRY000410,2026-11-21T14:04:07,U006,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,2933,0,none,pov_simulated,True
+QRY000411,2026-11-23T11:28:53,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,3550,49,positive,pov_simulated,True
+QRY000412,2026-11-30T11:42:57,U005,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,1421,0,negative,pov_simulated,True
+QRY000413,2026-12-04T13:04:24,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,4444,15,positive,pov_simulated,True
+QRY000414,2026-12-01T12:58:00,U027,Procurement,QB11,Which purchase orders are late?,True,False,3175,3,positive,pov_simulated,True
+QRY000415,2026-11-23T14:32:32,U002,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2210,20,positive,pov_simulated,True
+QRY000416,2026-11-17T07:33:56,U024,Store,QB05,Which ten customers ordered the most this year?,True,False,2281,10,none,pov_simulated,True
+QRY000417,2026-11-14T08:50:40,U024,Store,QB10,Which items are below reorder level?,True,False,1803,10,none,pov_simulated,True
+QRY000418,2026-11-10T08:49:57,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,4319,26,none,pov_simulated,True
+QRY000419,2026-11-13T16:20:35,U003,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2704,13,positive,pov_simulated,True
+QRY000420,2026-11-13T14:08:41,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,2882,42,positive,pov_simulated,True
+QRY000421,2026-11-09T11:20:00,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2216,6,positive,pov_simulated,True
+QRY000422,2026-11-17T13:26:03,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1831,28,positive,pov_simulated,True
+QRY000423,2026-11-20T13:31:31,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3267,17,positive,pov_simulated,True
+QRY000424,2026-11-15T08:55:43,U021,Management,QB17,How many drawings did the design team process this month?,True,False,2669,3,positive,pov_simulated,True
+QRY000425,2026-11-28T08:12:58,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2405,117,negative,pov_simulated,True
+QRY000426,2026-11-26T14:28:22,U010,Estimation,QB16,What is the average reply time to partners this month?,True,False,7443,23,positive,pov_simulated,True
+QRY000427,2026-11-25T14:26:52,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,1711,18,positive,pov_simulated,True
+QRY000428,2026-11-13T08:18:49,U003,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,1329,0,negative,pov_simulated,True
+QRY000429,2026-11-22T17:26:38,U005,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,5057,0,none,pov_simulated,True
+QRY000430,2026-11-27T11:24:37,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3214,12,positive,pov_simulated,True
+QRY000431,2026-11-12T17:16:26,U003,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,4844,73,positive,pov_simulated,True
+QRY000432,2026-11-21T13:14:45,U020,Management,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1458,26,negative,pov_simulated,True
+QRY000433,2026-12-01T13:02:45,U007,Sales,QB14,Show all quotations for project Saffron Heights,True,False,2229,3,none,pov_simulated,True
+QRY000434,2026-11-11T08:12:41,U021,Management,QB08,What margin did we make on won lighting-control orders?,True,False,2368,4,none,pov_simulated,True
+QRY000435,2026-11-22T14:06:46,U009,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,6936,0,negative,pov_simulated,True
+QRY000436,2026-11-14T09:02:24,U023,Store,QB10,Which items are below reorder level?,True,False,3559,22,positive,pov_simulated,True
+QRY000437,2026-11-13T11:58:30,U022,Store,QB10,Which items are below reorder level?,True,False,4854,88,none,pov_simulated,True
+QRY000438,2026-11-27T10:44:16,U026,Partner desk,QB09,How many KNX presence detectors are in stock?,True,False,1865,15,none,pov_simulated,True
+QRY000439,2026-12-01T08:15:28,U019,Management,QB04,What is our win rate by division this year?,True,False,2031,6,positive,pov_simulated,True
+QRY000440,2026-11-28T13:23:20,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1082,24,negative,pov_simulated,True
+QRY000441,2026-11-15T07:51:21,U024,Store,QB10,Which items are below reorder level?,True,False,1880,21,negative,pov_simulated,True
+QRY000442,2026-11-24T17:49:50,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3326,56,negative,pov_simulated,True
+QRY000443,2026-12-01T09:39:20,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3200,70,positive,pov_simulated,True
+QRY000444,2026-11-27T07:47:20,U021,Management,QB04,What is our win rate by division this year?,True,False,3412,16,positive,pov_simulated,True
+QRY000445,2026-11-20T09:37:57,U026,Partner desk,QB15,Which partner requests are still missing information?,False,False,2017,0,none,pov_simulated,True
+QRY000446,2026-12-04T17:12:51,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2652,92,positive,pov_simulated,True
+QRY000447,2026-11-11T11:22:25,U008,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,3022,2,none,pov_simulated,True
+QRY000448,2026-11-10T13:27:41,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,4401,4,negative,pov_simulated,True
+QRY000449,2026-11-30T11:30:31,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,1558,6,positive,pov_simulated,True
+QRY000450,2026-11-25T09:50:31,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,1930,6,positive,pov_simulated,True
+QRY000451,2026-11-25T14:51:53,U018,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1689,14,positive,pov_simulated,True
+QRY000452,2026-11-21T10:17:56,U021,Management,QB10,Which items are below reorder level?,True,False,2279,38,negative,pov_simulated,True
+QRY000453,2026-12-02T07:53:15,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2505,6,positive,pov_simulated,True
+QRY000454,2026-12-02T12:00:46,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2984,10,positive,pov_simulated,True
+QRY000455,2026-12-01T11:24:53,U022,Store,QB10,Which items are below reorder level?,True,False,3787,7,none,pov_simulated,True
+QRY000456,2026-11-17T16:50:21,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,1851,6,none,pov_simulated,True
+QRY000457,2026-12-03T09:30:50,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,1369,21,positive,pov_simulated,True
+QRY000458,2026-11-23T17:12:13,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,4569,27,none,pov_simulated,True
+QRY000459,2026-12-02T10:46:17,U012,Estimation,QB02,What is my pipeline of sent quotations by project?,True,False,1548,32,positive,pov_simulated,True
+QRY000460,2026-11-16T13:14:59,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,2264,6,positive,pov_simulated,True
+QRY000461,2026-12-03T09:04:38,U009,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,1732,0,negative,pov_simulated,True
+QRY000462,2026-11-20T08:32:49,U006,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2292,6,none,pov_simulated,True
+QRY000463,2026-11-19T09:19:13,U016,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,3203,18,positive,pov_simulated,True
+QRY000464,2026-11-09T14:00:57,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,6473,3,positive,pov_simulated,True
+QRY000465,2026-11-22T17:33:22,U002,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1623,13,none,pov_simulated,True
+QRY000466,2026-11-18T10:09:55,U004,Sales,QB05,Which ten customers ordered the most this year?,False,True,1532,0,none,pov_simulated,True
+QRY000467,2026-11-27T14:11:30,U010,Estimation,QB20,Compare HVAC and lighting-control order intake by month,True,False,3754,7,none,pov_simulated,True
+QRY000468,2026-11-12T10:45:18,U025,Partner desk,QB17,How many drawings did the design team process this month?,True,False,3720,1,positive,pov_simulated,True
+QRY000469,2026-11-26T17:00:35,U026,Partner desk,QB02,What is my pipeline of sent quotations by project?,False,False,3349,0,negative,pov_simulated,True
+QRY000470,2026-11-13T10:51:08,U003,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2258,3,positive,pov_simulated,True
+QRY000471,2026-11-23T11:00:43,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,4773,8,negative,pov_simulated,True
+QRY000472,2026-11-18T15:45:07,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,5193,8,none,pov_simulated,True
+QRY000473,2026-11-14T09:57:57,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,4152,4,positive,pov_simulated,True
+QRY000474,2026-11-11T13:34:15,U016,Finance,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2026,53,negative,pov_simulated,True
+QRY000475,2026-11-30T13:04:00,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,4499,11,positive,pov_simulated,True
+QRY000476,2026-11-27T13:38:05,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2726,3,none,pov_simulated,True
+QRY000477,2026-11-28T11:19:18,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,4347,10,positive,pov_simulated,True
+QRY000478,2026-11-09T08:49:36,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,1662,0,none,pov_simulated,True
+QRY000479,2026-12-03T15:32:38,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,4426,9,none,pov_simulated,True
+QRY000480,2026-11-26T07:55:31,U023,Store,QB03,Which quotations did we lose last quarter and why?,False,False,2296,0,none,pov_simulated,True
+QRY000481,2026-11-23T15:32:40,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,2106,35,negative,pov_simulated,True
+QRY000482,2026-11-26T11:14:29,U021,Management,QB17,How many drawings did the design team process this month?,True,False,2074,25,positive,pov_simulated,True
+QRY000483,2026-11-30T16:42:10,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,6490,25,positive,pov_simulated,True
+QRY000484,2026-11-24T11:48:19,U018,Finance,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2998,32,none,pov_simulated,True
+QRY000485,2026-11-10T17:35:19,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1284,23,none,pov_simulated,True
+QRY000486,2026-12-03T16:02:19,U007,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,5153,16,none,pov_simulated,True
+QRY000487,2026-11-18T12:01:13,U018,Finance,QB06,Which invoices are more than 90 days overdue?,False,False,2967,0,none,pov_simulated,True
+QRY000488,2026-11-27T10:55:46,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,3992,17,positive,pov_simulated,True
+QRY000489,2026-11-21T10:27:21,U006,Sales,QB12,What is the average lead time from Schneider?,True,False,2996,13,positive,pov_simulated,True
+QRY000490,2026-11-10T09:17:16,U008,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,4256,0,negative,pov_simulated,True
+QRY000491,2026-11-30T14:11:24,U004,Sales,QB09,How many KNX presence detectors are in stock?,True,False,1488,8,none,pov_simulated,True
+QRY000492,2026-11-22T11:20:26,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2359,25,none,pov_simulated,True
+QRY000493,2026-11-28T09:01:56,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,2995,3,positive,pov_simulated,True
+QRY000494,2026-11-23T15:44:41,U010,Estimation,QB12,What is the average lead time from Schneider?,True,False,3301,26,none,pov_simulated,True
+QRY000495,2026-12-03T11:12:38,U004,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3121,24,positive,pov_simulated,True
+QRY000496,2026-11-14T15:56:27,U021,Management,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3075,21,none,pov_simulated,True
+QRY000497,2026-12-02T09:29:21,U004,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2212,1,none,pov_simulated,True
+QRY000498,2026-11-17T16:27:15,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2503,13,positive,pov_simulated,True
+QRY000499,2026-11-11T15:11:03,U017,Finance,QB02,What is my pipeline of sent quotations by project?,True,False,1938,3,none,pov_simulated,True
+QRY000500,2026-11-16T08:05:27,U007,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,4199,20,positive,pov_simulated,True
+QRY000501,2026-11-20T13:09:41,U021,Management,QB04,What is our win rate by division this year?,True,False,1790,6,positive,pov_simulated,True
+QRY000502,2026-11-11T14:32:02,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,2916,8,negative,pov_simulated,True
+QRY000503,2026-11-25T10:05:21,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,4298,13,none,pov_simulated,True
+QRY000504,2026-11-14T15:30:35,U009,Sales,QB16,What is the average reply time to partners this month?,True,False,1972,5,positive,pov_simulated,True
+QRY000505,2026-11-18T10:53:51,U028,Procurement,QB18,Which air outlet selections exceed the NR limit?,True,False,1487,17,negative,pov_simulated,True
+QRY000506,2026-11-09T09:15:37,U020,Management,QB05,Which ten customers ordered the most this year?,True,False,2307,5,positive,pov_simulated,True
+QRY000507,2026-11-24T10:25:33,U013,Estimation,QB16,What is the average reply time to partners this month?,True,False,3383,11,none,pov_simulated,True
+QRY000508,2026-11-13T07:36:53,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,4226,41,positive,pov_simulated,True
+QRY000509,2026-11-30T14:32:53,U021,Management,QB17,How many drawings did the design team process this month?,True,False,2650,73,positive,pov_simulated,True
+QRY000510,2026-11-18T16:31:50,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1051,68,none,pov_simulated,True
+QRY000511,2026-11-30T11:47:15,U008,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1809,4,positive,pov_simulated,True
+QRY000512,2026-11-17T11:51:08,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,4165,6,positive,pov_simulated,True
+QRY000513,2026-11-17T16:51:47,U002,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2822,9,none,pov_simulated,True
+QRY000514,2026-11-27T13:24:38,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,6386,7,positive,pov_simulated,True
+QRY000515,2026-12-03T14:42:51,U002,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2075,2,positive,pov_simulated,True
+QRY000516,2026-11-13T13:25:57,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,4936,25,none,pov_simulated,True
+QRY000517,2026-11-14T16:31:00,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2188,9,none,pov_simulated,True
+QRY000518,2026-11-21T14:21:01,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1317,11,none,pov_simulated,True
+QRY000519,2026-11-13T10:39:28,U030,Design,QB18,Which air outlet selections exceed the NR limit?,False,False,3014,0,none,pov_simulated,True
+QRY000520,2026-11-13T15:24:13,U007,Sales,QB07,What is total receivables by ageing bucket?,False,True,2525,0,none,pov_simulated,True
+QRY000521,2026-11-22T17:06:27,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,2000,23,positive,pov_simulated,True
+QRY000522,2026-11-12T15:09:47,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3594,19,positive,pov_simulated,True
+QRY000523,2026-11-15T08:37:09,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3510,3,negative,pov_simulated,True
+QRY000524,2026-11-27T17:44:24,U006,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1839,19,positive,pov_simulated,True
+QRY000525,2026-11-25T10:00:56,U029,Design,QB10,Which items are below reorder level?,True,False,2175,61,positive,pov_simulated,True
+QRY000526,2026-12-03T15:57:21,U029,Design,QB20,Compare HVAC and lighting-control order intake by month,True,False,1553,7,positive,pov_simulated,True
+QRY000527,2026-11-11T15:54:35,U004,Sales,QB10,Which items are below reorder level?,True,False,2536,2,positive,pov_simulated,True
+QRY000528,2026-11-28T09:26:38,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1518,7,positive,pov_simulated,True
+QRY000529,2026-11-29T17:40:56,U002,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1707,2,positive,pov_simulated,True
+QRY000530,2026-12-03T11:38:24,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,6412,2,positive,pov_simulated,True
+QRY000531,2026-11-09T17:39:46,U006,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,4824,14,positive,pov_simulated,True
+QRY000532,2026-11-20T13:33:03,U022,Store,QB10,Which items are below reorder level?,True,False,2017,37,positive,pov_simulated,True
+QRY000533,2026-11-23T14:35:11,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5222,22,none,pov_simulated,True
+QRY000534,2026-11-14T10:23:30,U027,Procurement,QB11,Which purchase orders are late?,True,False,1898,14,positive,pov_simulated,True
+QRY000535,2026-12-04T16:43:38,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,1723,50,none,pov_simulated,True
+QRY000536,2026-11-25T11:19:42,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3937,104,positive,pov_simulated,True
+QRY000537,2026-11-13T14:49:34,U009,Sales,QB07,What is total receivables by ageing bucket?,False,True,7306,0,negative,pov_simulated,True
+QRY000538,2026-11-22T17:36:42,U023,Store,QB10,Which items are below reorder level?,True,False,2701,4,positive,pov_simulated,True
+QRY000539,2026-11-20T14:48:18,U019,Management,QB05,Which ten customers ordered the most this year?,False,False,3240,0,negative,pov_simulated,True
+QRY000540,2026-12-04T16:48:19,U013,Estimation,QB17,How many drawings did the design team process this month?,True,False,1485,17,negative,pov_simulated,True
+QRY000541,2026-11-17T08:22:15,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,6577,19,none,pov_simulated,True
+QRY000542,2026-12-04T13:29:45,U009,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1220,20,positive,pov_simulated,True
+QRY000543,2026-11-23T14:54:30,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,2342,36,negative,pov_simulated,True
+QRY000544,2026-11-15T09:20:19,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3085,3,positive,pov_simulated,True
+QRY000545,2026-11-10T14:09:17,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,2474,1,none,pov_simulated,True
+QRY000546,2026-11-22T16:32:31,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1966,2,none,pov_simulated,True
+QRY000547,2026-11-17T14:42:02,U013,Estimation,QB18,Which air outlet selections exceed the NR limit?,True,False,2983,17,positive,pov_simulated,True
+QRY000548,2026-11-23T11:19:27,U027,Procurement,QB11,Which purchase orders are late?,True,False,1802,4,none,pov_simulated,True
+QRY000549,2026-11-26T17:52:52,U005,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2213,4,negative,pov_simulated,True
+QRY000550,2026-11-15T13:14:54,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2869,22,positive,pov_simulated,True
+QRY000551,2026-11-16T08:01:59,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2536,9,positive,pov_simulated,True
+QRY000552,2026-11-09T10:17:04,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,5054,10,none,pov_simulated,True
+QRY000553,2026-11-10T09:17:00,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,5958,15,positive,pov_simulated,True
+QRY000554,2026-11-22T11:24:32,U027,Procurement,QB11,Which purchase orders are late?,True,False,2508,13,positive,pov_simulated,True
+QRY000555,2026-11-09T08:31:51,U012,Estimation,QB07,What is total receivables by ageing bucket?,True,False,3836,1,positive,pov_simulated,True
+QRY000556,2026-11-09T15:20:08,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1178,27,positive,pov_simulated,True
+QRY000557,2026-11-20T12:00:38,U008,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3335,8,negative,pov_simulated,True
+QRY000558,2026-11-22T08:14:05,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1875,21,none,pov_simulated,True
+QRY000559,2026-12-04T18:29:58,U003,Sales,QB14,Show all quotations for project Saffron Heights,True,False,2626,27,positive,pov_simulated,True
+QRY000560,2026-11-25T10:30:39,U020,Management,QB18,Which air outlet selections exceed the NR limit?,True,False,1234,17,positive,pov_simulated,True
+QRY000561,2026-11-22T10:32:32,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2865,2,positive,pov_simulated,True
+QRY000562,2026-11-23T10:39:16,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1701,8,positive,pov_simulated,True
+QRY000563,2026-11-20T16:12:52,U004,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3149,2,positive,pov_simulated,True
+QRY000564,2026-11-16T14:26:22,U015,Finance,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2249,5,positive,pov_simulated,True
+QRY000565,2026-11-23T13:50:24,U016,Finance,QB18,Which air outlet selections exceed the NR limit?,True,False,2289,9,none,pov_simulated,True
+QRY000566,2026-11-11T17:25:40,U022,Store,QB10,Which items are below reorder level?,True,False,2165,37,negative,pov_simulated,True
+QRY000567,2026-11-30T08:36:00,U007,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,2380,0,negative,pov_simulated,True
+QRY000568,2026-11-09T17:45:07,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1559,2,none,pov_simulated,True
+QRY000569,2026-12-04T08:41:52,U019,Management,QB15,Which partner requests are still missing information?,True,False,1895,19,positive,pov_simulated,True
+QRY000570,2026-11-12T10:22:13,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2412,58,none,pov_simulated,True
+QRY000571,2026-11-19T11:35:08,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3221,13,positive,pov_simulated,True
+QRY000572,2026-11-11T16:47:01,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2316,20,positive,pov_simulated,True
+QRY000573,2026-11-19T11:51:10,U002,Sales,QB14,Show all quotations for project Saffron Heights,True,False,2620,11,negative,pov_simulated,True
+QRY000574,2026-11-15T09:06:20,U005,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,2236,0,none,pov_simulated,True
+QRY000575,2026-11-21T17:53:51,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,2242,8,none,pov_simulated,True
+QRY000576,2026-11-09T14:18:01,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,2244,7,none,pov_simulated,True
+QRY000577,2026-11-20T15:07:25,U005,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,4015,0,none,pov_simulated,True
+QRY000578,2026-11-16T12:50:39,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3829,57,none,pov_simulated,True
+QRY000579,2026-11-10T13:57:02,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,2515,70,none,pov_simulated,True
+QRY000580,2026-11-15T07:45:24,U024,Store,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2235,10,positive,pov_simulated,True
+QRY000581,2026-11-14T07:55:41,U025,Partner desk,QB05,Which ten customers ordered the most this year?,False,True,1888,0,none,pov_simulated,True
+QRY000582,2026-11-11T07:36:16,U002,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,1494,0,negative,pov_simulated,True
+QRY000583,2026-11-30T10:19:16,U014,Estimation,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,5172,0,negative,pov_simulated,True
+QRY000584,2026-11-22T17:16:38,U008,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,4749,15,positive,pov_simulated,True
+QRY000585,2026-12-04T09:30:39,U027,Procurement,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2329,23,negative,pov_simulated,True
+QRY000586,2026-11-17T09:07:19,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,2528,3,negative,pov_simulated,True
+QRY000587,2026-11-17T13:22:15,U030,Design,QB02,What is my pipeline of sent quotations by project?,False,False,5194,0,negative,pov_simulated,True
+QRY000588,2026-11-29T08:55:07,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1559,4,none,pov_simulated,True
+QRY000589,2026-11-18T18:06:52,U021,Management,QB17,How many drawings did the design team process this month?,True,False,2694,60,negative,pov_simulated,True
+QRY000590,2026-11-16T12:16:02,U024,Store,QB10,Which items are below reorder level?,True,False,1481,8,positive,pov_simulated,True
+QRY000591,2026-11-18T11:58:19,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,3821,28,positive,pov_simulated,True
+QRY000592,2026-11-24T15:39:06,U001,Sales,QB12,What is the average lead time from Schneider?,True,False,2771,47,negative,pov_simulated,True
+QRY000593,2026-11-11T11:58:17,U008,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2046,5,positive,pov_simulated,True
+QRY000594,2026-11-23T17:10:36,U005,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2794,14,positive,pov_simulated,True
+QRY000595,2026-11-29T13:08:09,U030,Design,QB07,What is total receivables by ageing bucket?,True,False,2761,2,positive,pov_simulated,True
+QRY000596,2026-11-14T08:19:22,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1867,16,positive,pov_simulated,True
+QRY000597,2026-11-28T15:00:29,U018,Finance,QB14,Show all quotations for project Saffron Heights,True,False,2201,2,none,pov_simulated,True
+QRY000598,2026-12-03T08:37:58,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2488,9,negative,pov_simulated,True
+QRY000599,2026-11-29T15:13:00,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,3730,4,none,pov_simulated,True
+QRY000600,2026-11-21T09:09:31,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2986,6,none,pov_simulated,True
+QRY000601,2026-11-20T17:23:12,U022,Store,QB10,Which items are below reorder level?,True,False,4258,5,positive,pov_simulated,True
+QRY000602,2026-11-11T15:21:55,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2479,28,none,pov_simulated,True
+QRY000603,2026-11-12T07:57:35,U028,Procurement,QB11,Which purchase orders are late?,True,False,4271,16,none,pov_simulated,True
+QRY000604,2026-11-12T17:59:42,U015,Finance,QB10,Which items are below reorder level?,True,False,3959,18,positive,pov_simulated,True
+QRY000605,2026-11-11T11:38:02,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3702,9,none,pov_simulated,True
+QRY000606,2026-11-18T08:30:07,U022,Store,QB10,Which items are below reorder level?,True,False,2219,4,positive,pov_simulated,True
+QRY000607,2026-11-17T18:28:57,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,3204,1,positive,pov_simulated,True
+QRY000608,2026-11-17T15:01:18,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,3290,28,negative,pov_simulated,True
+QRY000609,2026-11-11T16:03:19,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2909,10,none,pov_simulated,True
+QRY000610,2026-12-02T15:25:22,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1784,36,positive,pov_simulated,True
+QRY000611,2026-11-10T09:19:26,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3525,11,none,pov_simulated,True
+QRY000612,2026-11-21T17:03:56,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2415,8,none,pov_simulated,True
+QRY000613,2026-11-28T13:19:17,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,2252,9,positive,pov_simulated,True
+QRY000614,2026-11-14T11:06:03,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1421,36,positive,pov_simulated,True
+QRY000615,2026-11-21T14:26:13,U023,Store,QB10,Which items are below reorder level?,True,False,3294,24,none,pov_simulated,True
+QRY000616,2026-11-16T13:46:41,U027,Procurement,QB17,How many drawings did the design team process this month?,True,False,1577,19,negative,pov_simulated,True
+QRY000617,2026-11-12T10:53:36,U022,Store,QB10,Which items are below reorder level?,False,False,2321,0,negative,pov_simulated,True
+QRY000618,2026-11-28T12:58:21,U007,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,3386,0,negative,pov_simulated,True
+QRY000619,2026-11-12T14:32:41,U001,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,3617,0,negative,pov_simulated,True
+QRY000620,2026-11-18T12:25:38,U021,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,6368,24,positive,pov_simulated,True
+QRY000621,2026-11-12T15:07:51,U002,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2966,18,none,pov_simulated,True
+QRY000622,2026-11-10T09:41:03,U028,Procurement,QB11,Which purchase orders are late?,True,False,2240,1,positive,pov_simulated,True
+QRY000623,2026-11-24T12:31:29,U009,Sales,QB12,What is the average lead time from Schneider?,True,False,2613,18,negative,pov_simulated,True
+QRY000624,2026-11-09T08:54:04,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3624,2,positive,pov_simulated,True
+QRY000625,2026-11-09T09:33:44,U013,Estimation,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,2238,0,negative,pov_simulated,True
+QRY000626,2026-12-04T11:38:39,U016,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,3859,7,positive,pov_simulated,True
+QRY000627,2026-11-30T08:59:15,U014,Estimation,QB06,Which invoices are more than 90 days overdue?,True,False,3920,13,positive,pov_simulated,True
+QRY000628,2026-11-13T13:46:13,U024,Store,QB16,What is the average reply time to partners this month?,False,False,1734,0,none,pov_simulated,True
+QRY000629,2026-11-20T12:46:28,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,3809,12,none,pov_simulated,True
+QRY000630,2026-11-11T14:59:00,U002,Sales,QB07,What is total receivables by ageing bucket?,False,True,2272,0,none,pov_simulated,True
+QRY000631,2026-12-04T15:16:27,U023,Store,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2183,42,positive,pov_simulated,True
+QRY000632,2026-11-26T14:46:57,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2163,26,positive,pov_simulated,True
+QRY000633,2026-12-01T16:59:18,U015,Finance,QB19,Which open quotations expire in the next 14 days?,True,False,2137,6,positive,pov_simulated,True
+QRY000634,2026-12-03T07:40:24,U015,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1773,3,positive,pov_simulated,True
+QRY000635,2026-12-03T17:39:34,U013,Estimation,QB11,Which purchase orders are late?,True,False,3307,35,positive,pov_simulated,True
+QRY000636,2026-11-16T13:57:10,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,1070,4,none,pov_simulated,True
+QRY000637,2026-11-12T07:35:53,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2316,2,none,pov_simulated,True
+QRY000638,2026-11-19T09:57:41,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3187,19,positive,pov_simulated,True
+QRY000639,2026-12-02T12:16:15,U010,Estimation,QB20,Compare HVAC and lighting-control order intake by month,True,False,2096,6,none,pov_simulated,True
+QRY000640,2026-11-29T14:34:43,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1245,2,none,pov_simulated,True
+QRY000641,2026-11-29T14:09:30,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1821,1,none,pov_simulated,True
+QRY000642,2026-12-04T13:05:31,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,3993,1,positive,pov_simulated,True
+QRY000643,2026-11-19T10:04:06,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,6076,9,negative,pov_simulated,True
+QRY000644,2026-12-04T13:18:57,U014,Estimation,QB09,How many KNX presence detectors are in stock?,True,False,2688,0,none,pov_simulated,True
+QRY000645,2026-11-28T15:33:15,U024,Store,QB19,Which open quotations expire in the next 14 days?,True,False,6632,14,positive,pov_simulated,True
+QRY000646,2026-11-10T13:12:00,U029,Design,QB18,Which air outlet selections exceed the NR limit?,False,False,3755,0,negative,pov_simulated,True
+QRY000647,2026-12-03T15:54:00,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2294,23,positive,pov_simulated,True
+QRY000648,2026-11-09T10:48:52,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1220,9,negative,pov_simulated,True
+QRY000649,2026-11-17T11:00:45,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1607,144,positive,pov_simulated,True
+QRY000650,2026-11-29T07:40:37,U021,Management,QB04,What is our win rate by division this year?,True,False,1740,2,none,pov_simulated,True
+QRY000651,2026-11-16T15:06:29,U017,Finance,QB15,Which partner requests are still missing information?,False,False,1327,0,negative,pov_simulated,True
+QRY000652,2026-11-22T08:08:39,U008,Sales,QB05,Which ten customers ordered the most this year?,False,True,4079,0,none,pov_simulated,True
+QRY000653,2026-12-03T13:36:19,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,4549,11,negative,pov_simulated,True
+QRY000654,2026-11-21T10:40:21,U020,Management,QB04,What is our win rate by division this year?,True,False,2179,36,none,pov_simulated,True
+QRY000655,2026-11-15T13:40:41,U021,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3041,10,negative,pov_simulated,True
+QRY000656,2026-11-18T10:02:01,U023,Store,QB19,Which open quotations expire in the next 14 days?,True,False,4597,31,negative,pov_simulated,True
+QRY000657,2026-11-18T17:22:41,U027,Procurement,QB11,Which purchase orders are late?,True,False,2451,13,negative,pov_simulated,True
+QRY000658,2026-11-26T08:17:27,U027,Procurement,QB11,Which purchase orders are late?,False,False,5034,0,none,pov_simulated,True
+QRY000659,2026-12-04T08:34:41,U024,Store,QB10,Which items are below reorder level?,True,False,2307,2,none,pov_simulated,True
+QRY000660,2026-12-04T08:02:34,U023,Store,QB10,Which items are below reorder level?,True,False,1566,14,none,pov_simulated,True
+QRY000661,2026-11-12T10:35:02,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2167,12,positive,pov_simulated,True
+QRY000662,2026-11-11T17:43:37,U028,Procurement,QB12,What is the average lead time from Schneider?,False,False,3728,0,negative,pov_simulated,True
+QRY000663,2026-11-22T13:07:41,U030,Design,QB10,Which items are below reorder level?,True,False,2931,3,none,pov_simulated,True
+QRY000664,2026-11-19T15:15:38,U016,Finance,QB18,Which air outlet selections exceed the NR limit?,True,False,1859,18,negative,pov_simulated,True
+QRY000665,2026-11-09T12:38:21,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,6221,10,positive,pov_simulated,True
+QRY000666,2026-11-14T14:44:53,U003,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3132,4,none,pov_simulated,True
+QRY000667,2026-11-28T15:12:37,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,1198,2,positive,pov_simulated,True
+QRY000668,2026-11-26T09:02:06,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3091,22,positive,pov_simulated,True
+QRY000669,2026-11-29T10:10:22,U022,Store,QB10,Which items are below reorder level?,True,False,1225,8,none,pov_simulated,True
+QRY000670,2026-11-27T12:37:28,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1545,3,positive,pov_simulated,True
+QRY000671,2026-11-30T12:10:37,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,3216,8,positive,pov_simulated,True
+QRY000672,2026-11-18T07:51:10,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1185,19,none,pov_simulated,True
+QRY000673,2026-12-04T12:48:35,U027,Procurement,QB18,Which air outlet selections exceed the NR limit?,True,False,3752,26,none,pov_simulated,True
+QRY000674,2026-12-02T08:29:49,U012,Estimation,QB12,What is the average lead time from Schneider?,True,False,1438,17,none,pov_simulated,True
+QRY000675,2026-11-12T13:15:20,U023,Store,QB20,Compare HVAC and lighting-control order intake by month,True,False,6821,8,none,pov_simulated,True
+QRY000676,2026-11-30T10:42:04,U005,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2903,24,positive,pov_simulated,True
+QRY000677,2026-11-13T09:20:15,U021,Management,QB17,How many drawings did the design team process this month?,True,False,1986,106,none,pov_simulated,True
+QRY000678,2026-11-23T13:33:29,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1475,19,negative,pov_simulated,True
+QRY000679,2026-11-23T11:51:08,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,1701,6,positive,pov_simulated,True
+QRY000680,2026-11-22T08:57:40,U002,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1529,13,none,pov_simulated,True
+QRY000681,2026-12-03T09:08:29,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1927,6,positive,pov_simulated,True
+QRY000682,2026-11-20T12:38:01,U004,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2163,2,positive,pov_simulated,True
+QRY000683,2026-12-03T10:04:02,U012,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,2642,0,none,pov_simulated,True
+QRY000684,2026-11-10T13:01:45,U002,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2091,15,positive,pov_simulated,True
+QRY000685,2026-11-11T15:16:35,U004,Sales,QB18,Which air outlet selections exceed the NR limit?,True,False,4131,7,none,pov_simulated,True
+QRY000686,2026-11-12T15:19:23,U016,Finance,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2741,51,none,pov_simulated,True
+QRY000687,2026-11-10T08:33:39,U008,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,4090,14,positive,pov_simulated,True
+QRY000688,2026-12-03T13:47:03,U021,Management,QB09,How many KNX presence detectors are in stock?,True,False,2662,45,positive,pov_simulated,True
+QRY000689,2026-11-29T17:47:29,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1480,18,positive,pov_simulated,True
+QRY000690,2026-11-15T13:33:50,U008,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1934,17,negative,pov_simulated,True
+QRY000691,2026-11-10T09:20:59,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1440,29,positive,pov_simulated,True
+QRY000692,2026-11-24T13:29:18,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3237,29,none,pov_simulated,True
+QRY000693,2026-12-01T08:56:01,U009,Sales,QB18,Which air outlet selections exceed the NR limit?,True,False,841,33,positive,pov_simulated,True
+QRY000694,2026-11-21T09:21:46,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2268,5,negative,pov_simulated,True
+QRY000695,2026-11-27T18:23:04,U022,Store,QB10,Which items are below reorder level?,True,False,2622,13,none,pov_simulated,True
+QRY000696,2026-12-02T09:26:47,U018,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,2145,8,negative,pov_simulated,True
+QRY000697,2026-11-25T11:42:05,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3918,9,none,pov_simulated,True
+QRY000698,2026-11-19T08:27:02,U030,Design,QB04,What is our win rate by division this year?,False,True,4192,0,negative,pov_simulated,True
+QRY000699,2026-11-11T09:22:07,U013,Estimation,QB11,Which purchase orders are late?,False,False,2167,0,none,pov_simulated,True
+QRY000700,2026-12-04T09:45:20,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1394,32,none,pov_simulated,True
+QRY000701,2026-11-18T15:14:26,U004,Sales,QB07,What is total receivables by ageing bucket?,False,True,1480,0,none,pov_simulated,True
+QRY000702,2026-11-20T11:11:32,U003,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,1481,0,none,pov_simulated,True
+QRY000703,2026-11-15T17:52:15,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1053,9,none,pov_simulated,True
+QRY000704,2026-11-13T10:37:46,U019,Management,QB11,Which purchase orders are late?,True,False,2170,2,none,pov_simulated,True
+QRY000705,2026-11-18T09:06:39,U026,Partner desk,QB06,Which invoices are more than 90 days overdue?,False,True,1675,0,none,pov_simulated,True
+QRY000706,2026-11-20T17:36:08,U021,Management,QB09,How many KNX presence detectors are in stock?,True,False,1659,15,positive,pov_simulated,True
+QRY000707,2026-11-18T17:21:40,U013,Estimation,QB04,What is our win rate by division this year?,True,False,1263,19,positive,pov_simulated,True
+QRY000708,2026-12-03T10:16:49,U022,Store,QB10,Which items are below reorder level?,True,False,2236,41,negative,pov_simulated,True
+QRY000709,2026-11-26T10:31:29,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1618,28,positive,pov_simulated,True
+QRY000710,2026-12-03T17:25:43,U020,Management,QB05,Which ten customers ordered the most this year?,True,False,1958,10,positive,pov_simulated,True
+QRY000711,2026-11-13T10:00:12,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3420,27,positive,pov_simulated,True
+QRY000712,2026-11-25T17:07:13,U016,Finance,QB16,What is the average reply time to partners this month?,True,False,2793,20,positive,pov_simulated,True
+QRY000713,2026-11-26T09:45:55,U026,Partner desk,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,2131,0,negative,pov_simulated,True
+QRY000714,2026-11-15T07:45:59,U010,Estimation,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1358,5,none,pov_simulated,True
+QRY000715,2026-11-15T17:08:38,U006,Sales,QB18,Which air outlet selections exceed the NR limit?,True,False,2090,99,positive,pov_simulated,True
+QRY000716,2026-11-27T16:53:31,U008,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1869,5,positive,pov_simulated,True
+QRY000717,2026-11-23T10:22:07,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,2866,0,none,pov_simulated,True
+QRY000718,2026-12-03T15:56:27,U030,Design,QB19,Which open quotations expire in the next 14 days?,True,False,5803,7,none,pov_simulated,True
+QRY000719,2026-11-12T16:18:12,U022,Store,QB12,What is the average lead time from Schneider?,True,False,1667,18,none,pov_simulated,True
+QRY000720,2026-11-22T08:33:10,U025,Partner desk,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3293,4,positive,pov_simulated,True
+QRY000721,2026-12-02T15:56:40,U016,Finance,QB08,What margin did we make on won lighting-control orders?,False,False,2227,0,none,pov_simulated,True
+QRY000722,2026-11-13T16:19:31,U024,Store,QB10,Which items are below reorder level?,True,False,5573,16,none,pov_simulated,True
+QRY000723,2026-12-03T07:39:49,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1998,7,none,pov_simulated,True
+QRY000724,2026-11-25T08:30:22,U027,Procurement,QB11,Which purchase orders are late?,True,False,2744,23,none,pov_simulated,True
+QRY000725,2026-11-25T11:47:52,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1996,26,negative,pov_simulated,True
+QRY000726,2026-11-29T10:17:00,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,False,False,1869,0,none,pov_simulated,True
+QRY000727,2026-11-20T16:05:28,U028,Procurement,QB11,Which purchase orders are late?,True,False,2084,20,positive,pov_simulated,True
+QRY000728,2026-12-02T09:40:01,U021,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,4104,36,none,pov_simulated,True
+QRY000729,2026-11-19T10:33:02,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1787,7,positive,pov_simulated,True
+QRY000730,2026-11-29T07:55:10,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1204,8,negative,pov_simulated,True
+QRY000731,2026-11-24T14:24:28,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3401,41,none,pov_simulated,True
+QRY000732,2026-12-02T10:41:03,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3513,3,negative,pov_simulated,True
+QRY000733,2026-11-16T17:16:47,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1655,8,positive,pov_simulated,True
+QRY000734,2026-11-16T16:00:39,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1905,22,none,pov_simulated,True
+QRY000735,2026-11-13T12:55:20,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3035,7,none,pov_simulated,True
+QRY000736,2026-11-15T11:53:00,U023,Store,QB10,Which items are below reorder level?,True,False,11601,66,none,pov_simulated,True
+QRY000737,2026-11-18T17:54:03,U001,Sales,QB12,What is the average lead time from Schneider?,True,False,872,38,negative,pov_simulated,True
+QRY000738,2026-11-16T13:32:48,U001,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,2007,0,none,pov_simulated,True
+QRY000739,2026-11-25T12:35:35,U002,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,4521,10,negative,pov_simulated,True
+QRY000740,2026-11-18T10:57:48,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,4954,3,positive,pov_simulated,True
+QRY000741,2026-11-23T17:47:00,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,2605,2,none,pov_simulated,True
+QRY000742,2026-11-25T16:03:40,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,3295,13,positive,pov_simulated,True
+QRY000743,2026-11-29T12:08:40,U019,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3327,11,positive,pov_simulated,True
+QRY000744,2026-11-16T13:31:45,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2567,3,none,pov_simulated,True
+QRY000745,2026-11-12T09:54:45,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1970,9,positive,pov_simulated,True
+QRY000746,2026-11-12T13:45:07,U024,Store,QB10,Which items are below reorder level?,True,False,1368,4,none,pov_simulated,True
+QRY000747,2026-11-26T13:06:16,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2743,56,positive,pov_simulated,True
+QRY000748,2026-11-17T14:36:31,U015,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,5231,3,positive,pov_simulated,True
+QRY000749,2026-12-03T16:58:48,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,3105,6,positive,pov_simulated,True
+QRY000750,2026-11-21T18:12:08,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,2112,12,none,pov_simulated,True
+QRY000751,2026-11-19T09:23:15,U020,Management,QB04,What is our win rate by division this year?,True,False,1996,3,positive,pov_simulated,True
+QRY000752,2026-12-03T10:01:17,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3025,29,positive,pov_simulated,True
+QRY000753,2026-11-09T17:14:46,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2816,18,positive,pov_simulated,True
+QRY000754,2026-11-10T13:07:22,U003,Sales,QB15,Which partner requests are still missing information?,True,False,1768,1,none,pov_simulated,True
+QRY000755,2026-11-18T16:22:38,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2134,78,none,pov_simulated,True
+QRY000756,2026-12-04T10:14:16,U024,Store,QB10,Which items are below reorder level?,True,False,6027,65,positive,pov_simulated,True
+QRY000757,2026-11-29T08:00:40,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,2207,81,none,pov_simulated,True
+QRY000758,2026-11-21T16:48:35,U004,Sales,QB04,What is our win rate by division this year?,False,True,3494,0,none,pov_simulated,True
+QRY000759,2026-11-23T17:22:36,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1992,13,positive,pov_simulated,True
+QRY000760,2026-11-15T18:29:39,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3581,6,none,pov_simulated,True
+QRY000761,2026-11-19T16:34:06,U011,Estimation,QB10,Which items are below reorder level?,True,False,3327,9,none,pov_simulated,True
+QRY000762,2026-11-19T14:37:58,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,3038,0,positive,pov_simulated,True
+QRY000763,2026-11-10T13:33:04,U014,Estimation,QB12,What is the average lead time from Schneider?,True,False,5611,24,none,pov_simulated,True
+QRY000764,2026-11-29T17:44:12,U007,Sales,QB10,Which items are below reorder level?,True,False,2639,11,none,pov_simulated,True
+QRY000765,2026-11-15T09:50:42,U004,Sales,QB16,What is the average reply time to partners this month?,True,False,1869,6,positive,pov_simulated,True
+QRY000766,2026-11-20T08:11:47,U011,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,3196,14,positive,pov_simulated,True
+QRY000767,2026-11-15T14:37:16,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,3953,23,negative,pov_simulated,True
+QRY000768,2026-11-29T09:15:03,U021,Management,QB17,How many drawings did the design team process this month?,True,False,1828,13,none,pov_simulated,True
+QRY000769,2026-11-22T11:11:07,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,2226,16,positive,pov_simulated,True
+QRY000770,2026-11-19T14:17:10,U005,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3639,13,positive,pov_simulated,True
+QRY000771,2026-11-16T15:53:53,U016,Finance,QB05,Which ten customers ordered the most this year?,True,False,5287,24,none,pov_simulated,True
+QRY000772,2026-11-12T14:45:45,U015,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,3480,3,none,pov_simulated,True
+QRY000773,2026-11-24T10:12:15,U021,Management,QB18,Which air outlet selections exceed the NR limit?,True,False,2416,8,none,pov_simulated,True
+QRY000774,2026-11-19T09:36:51,U001,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,5453,6,none,pov_simulated,True
+QRY000775,2026-11-16T16:39:43,U019,Management,QB18,Which air outlet selections exceed the NR limit?,True,False,4075,3,positive,pov_simulated,True
+QRY000776,2026-11-24T08:12:02,U016,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,2962,4,none,pov_simulated,True
+QRY000777,2026-11-27T13:42:30,U003,Sales,QB14,Show all quotations for project Saffron Heights,True,False,1990,19,positive,pov_simulated,True
+QRY000778,2026-11-21T16:39:57,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1784,10,negative,pov_simulated,True
+QRY000779,2026-12-04T10:37:03,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,2837,16,none,pov_simulated,True
+QRY000780,2026-11-25T11:48:14,U002,Sales,QB10,Which items are below reorder level?,True,False,2368,8,positive,pov_simulated,True
+QRY000781,2026-11-21T07:37:28,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,2577,1,negative,pov_simulated,True
+QRY000782,2026-11-25T09:27:12,U029,Design,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5219,4,negative,pov_simulated,True
+QRY000783,2026-11-26T10:58:59,U011,Estimation,QB11,Which purchase orders are late?,True,False,3425,6,negative,pov_simulated,True
+QRY000784,2026-12-03T17:55:23,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,1794,18,negative,pov_simulated,True
+QRY000785,2026-11-18T11:54:38,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1288,13,positive,pov_simulated,True
+QRY000786,2026-11-24T12:22:31,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3294,15,positive,pov_simulated,True
+QRY000787,2026-12-03T07:36:37,U005,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,2250,0,none,pov_simulated,True
+QRY000788,2026-11-16T13:25:37,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,4012,19,positive,pov_simulated,True
+QRY000789,2026-11-12T07:41:56,U006,Sales,QB14,Show all quotations for project Saffron Heights,True,False,1851,8,positive,pov_simulated,True
+QRY000790,2026-11-10T11:16:18,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,4513,2,positive,pov_simulated,True
+QRY000791,2026-11-21T11:45:45,U015,Finance,QB16,What is the average reply time to partners this month?,True,False,3211,12,none,pov_simulated,True
+QRY000792,2026-11-22T09:24:10,U026,Partner desk,QB15,Which partner requests are still missing information?,False,False,984,0,negative,pov_simulated,True
+QRY000793,2026-11-14T17:37:14,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2155,11,none,pov_simulated,True
+QRY000794,2026-11-24T09:11:18,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3415,13,positive,pov_simulated,True
+QRY000795,2026-11-24T12:41:20,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,2127,0,negative,pov_simulated,True
+QRY000796,2026-11-16T17:49:53,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,2356,39,negative,pov_simulated,True
+QRY000797,2026-11-18T16:38:58,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1592,9,positive,pov_simulated,True
+QRY000798,2026-11-26T17:57:19,U001,Sales,QB12,What is the average lead time from Schneider?,True,False,4677,6,none,pov_simulated,True
+QRY000799,2026-12-01T10:59:07,U022,Store,QB16,What is the average reply time to partners this month?,True,False,2710,43,none,pov_simulated,True
+QRY000800,2026-11-25T13:16:26,U028,Procurement,QB10,Which items are below reorder level?,True,False,2666,2,positive,pov_simulated,True
+QRY000801,2026-11-11T13:45:41,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1892,7,positive,pov_simulated,True
+QRY000802,2026-11-22T08:25:49,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2427,16,positive,pov_simulated,True
+QRY000803,2026-12-02T17:28:51,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,7237,13,none,pov_simulated,True
+QRY000804,2026-11-27T14:02:25,U011,Estimation,QB04,What is our win rate by division this year?,True,False,3752,19,positive,pov_simulated,True
+QRY000805,2026-11-12T08:01:38,U021,Management,QB18,Which air outlet selections exceed the NR limit?,True,False,6607,4,positive,pov_simulated,True
+QRY000806,2026-11-17T17:02:54,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2712,5,positive,pov_simulated,True
+QRY000807,2026-11-10T10:51:00,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1456,7,positive,pov_simulated,True
+QRY000808,2026-11-23T15:46:43,U023,Store,QB08,What margin did we make on won lighting-control orders?,False,True,2327,0,none,pov_simulated,True
+QRY000809,2026-11-17T14:17:37,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2612,5,positive,pov_simulated,True
+QRY000810,2026-12-02T12:02:32,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,695,1,none,pov_simulated,True
+QRY000811,2026-11-25T10:52:39,U024,Store,QB11,Which purchase orders are late?,False,False,10714,0,negative,pov_simulated,True
+QRY000812,2026-11-30T18:13:08,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1443,9,none,pov_simulated,True
+QRY000813,2026-11-13T08:31:51,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1809,8,negative,pov_simulated,True
+QRY000814,2026-11-13T08:54:09,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1079,28,none,pov_simulated,True
+QRY000815,2026-11-15T16:35:00,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,4056,4,none,pov_simulated,True
+QRY000816,2026-11-23T07:40:55,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,2584,34,none,pov_simulated,True
+QRY000817,2026-12-03T17:16:15,U017,Finance,QB11,Which purchase orders are late?,True,False,2013,3,positive,pov_simulated,True
+QRY000818,2026-11-15T11:42:01,U001,Sales,QB05,Which ten customers ordered the most this year?,False,True,2927,0,negative,pov_simulated,True
+QRY000819,2026-11-15T09:44:34,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2839,7,positive,pov_simulated,True
+QRY000820,2026-11-29T08:18:49,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2373,14,positive,pov_simulated,True
+QRY000821,2026-11-30T16:03:50,U018,Finance,QB04,What is our win rate by division this year?,True,False,4904,17,positive,pov_simulated,True
+QRY000822,2026-11-26T10:39:58,U016,Finance,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2503,5,positive,pov_simulated,True
+QRY000823,2026-11-24T10:35:59,U005,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1098,7,negative,pov_simulated,True
+QRY000824,2026-11-21T10:19:49,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1317,42,positive,pov_simulated,True
+QRY000825,2026-11-24T07:37:33,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,4862,25,negative,pov_simulated,True
+QRY000826,2026-11-28T10:01:22,U028,Procurement,QB11,Which purchase orders are late?,True,False,1864,9,positive,pov_simulated,True
+QRY000827,2026-12-01T10:54:08,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2881,35,negative,pov_simulated,True
+QRY000828,2026-11-10T17:25:49,U020,Management,QB16,What is the average reply time to partners this month?,False,False,2348,0,none,pov_simulated,True
+QRY000829,2026-11-12T11:28:48,U027,Procurement,QB11,Which purchase orders are late?,True,False,1384,7,none,pov_simulated,True
+QRY000830,2026-11-19T11:22:05,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2791,6,none,pov_simulated,True
+QRY000831,2026-11-10T16:43:53,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2072,8,positive,pov_simulated,True
+QRY000832,2026-11-22T13:44:10,U021,Management,QB16,What is the average reply time to partners this month?,True,False,3297,19,negative,pov_simulated,True
+QRY000833,2026-11-30T08:16:03,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3221,7,positive,pov_simulated,True
+QRY000834,2026-12-04T12:08:28,U029,Design,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5506,30,positive,pov_simulated,True
+QRY000835,2026-12-03T11:30:32,U016,Finance,QB20,Compare HVAC and lighting-control order intake by month,True,False,1682,21,negative,pov_simulated,True
+QRY000836,2026-11-20T15:38:08,U005,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,4890,2,none,pov_simulated,True
+QRY000837,2026-12-01T13:45:18,U028,Procurement,QB11,Which purchase orders are late?,True,False,1964,3,positive,pov_simulated,True
+QRY000838,2026-12-03T16:39:20,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,936,14,positive,pov_simulated,True
+QRY000839,2026-11-24T17:44:34,U028,Procurement,QB20,Compare HVAC and lighting-control order intake by month,True,False,871,41,none,pov_simulated,True
+QRY000840,2026-11-12T11:49:34,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,2232,22,none,pov_simulated,True
+QRY000841,2026-11-30T09:46:20,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,4696,18,positive,pov_simulated,True
+QRY000842,2026-11-28T17:38:58,U024,Store,QB04,What is our win rate by division this year?,False,True,2482,0,negative,pov_simulated,True
+QRY000843,2026-11-15T15:26:33,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2050,6,positive,pov_simulated,True
+QRY000844,2026-11-12T14:25:12,U005,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2371,14,positive,pov_simulated,True
+QRY000845,2026-12-03T13:32:24,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,4042,8,negative,pov_simulated,True
+QRY000846,2026-12-04T16:11:22,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,5292,14,none,pov_simulated,True
+QRY000847,2026-11-26T16:01:06,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3380,4,none,pov_simulated,True
+QRY000848,2026-11-11T15:12:07,U016,Finance,QB04,What is our win rate by division this year?,True,False,3786,11,positive,pov_simulated,True
+QRY000849,2026-11-26T09:02:43,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,2378,20,positive,pov_simulated,True
+QRY000850,2026-11-12T12:04:01,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,2371,13,positive,pov_simulated,True
+QRY000851,2026-11-18T08:39:21,U007,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,1744,0,none,pov_simulated,True
+QRY000852,2026-11-17T17:28:24,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",False,False,2855,0,none,pov_simulated,True
+QRY000853,2026-11-27T14:30:45,U004,Sales,QB16,What is the average reply time to partners this month?,True,False,2744,13,positive,pov_simulated,True
+QRY000854,2026-11-14T14:18:32,U018,Finance,QB15,Which partner requests are still missing information?,True,False,2467,18,positive,pov_simulated,True
+QRY000855,2026-12-01T12:26:22,U007,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1827,12,positive,pov_simulated,True
+QRY000856,2026-11-09T09:57:13,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3565,12,positive,pov_simulated,True
+QRY000857,2026-11-23T18:09:08,U023,Store,QB10,Which items are below reorder level?,True,False,1699,1,negative,pov_simulated,True
+QRY000858,2026-11-20T15:57:32,U027,Procurement,QB14,Show all quotations for project Saffron Heights,True,False,3320,7,positive,pov_simulated,True
+QRY000859,2026-11-15T08:49:57,U020,Management,QB11,Which purchase orders are late?,True,False,2617,2,negative,pov_simulated,True
+QRY000860,2026-11-09T09:22:30,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1584,20,none,pov_simulated,True
+QRY000861,2026-12-02T11:10:12,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,4432,27,none,pov_simulated,True
+QRY000862,2026-11-20T10:12:26,U015,Finance,QB07,What is total receivables by ageing bucket?,False,False,3176,0,negative,pov_simulated,True
+QRY000863,2026-11-17T08:45:30,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1178,27,positive,pov_simulated,True
+QRY000864,2026-11-14T16:13:21,U020,Management,QB04,What is our win rate by division this year?,True,False,1998,56,none,pov_simulated,True
+QRY000865,2026-11-12T17:26:31,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2356,56,positive,pov_simulated,True
+QRY000866,2026-11-24T16:23:23,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2682,14,negative,pov_simulated,True
+QRY000867,2026-11-11T12:05:52,U021,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,3268,4,none,pov_simulated,True
+QRY000868,2026-11-12T14:34:22,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1294,15,none,pov_simulated,True
+QRY000869,2026-11-14T09:37:55,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,7738,9,positive,pov_simulated,True
+QRY000870,2026-11-25T11:49:50,U017,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,2362,15,none,pov_simulated,True
+QRY000871,2026-11-12T09:42:05,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,1728,5,positive,pov_simulated,True
+QRY000872,2026-11-15T11:39:56,U002,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,3636,9,negative,pov_simulated,True
+QRY000873,2026-12-01T13:18:41,U003,Sales,QB11,Which purchase orders are late?,True,False,1990,2,none,pov_simulated,True
+QRY000874,2026-11-09T17:17:51,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2648,8,positive,pov_simulated,True
+QRY000875,2026-11-17T17:53:05,U016,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,1975,15,none,pov_simulated,True
+QRY000876,2026-11-17T18:10:20,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2972,23,positive,pov_simulated,True
+QRY000877,2026-11-25T17:23:50,U008,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2055,12,negative,pov_simulated,True
+QRY000878,2026-11-10T09:37:49,U012,Estimation,QB08,What margin did we make on won lighting-control orders?,False,False,3288,0,negative,pov_simulated,True
+QRY000879,2026-11-25T14:59:29,U023,Store,QB10,Which items are below reorder level?,True,False,3232,8,negative,pov_simulated,True
+QRY000880,2026-11-25T10:37:02,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,1823,25,positive,pov_simulated,True
+QRY000881,2026-11-21T17:37:06,U011,Estimation,QB19,Which open quotations expire in the next 14 days?,True,False,1590,1,none,pov_simulated,True
+QRY000882,2026-11-16T11:00:53,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,5504,35,positive,pov_simulated,True
+QRY000883,2026-11-27T10:02:41,U009,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2387,9,none,pov_simulated,True
+QRY000884,2026-11-15T17:24:03,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2057,39,negative,pov_simulated,True
+QRY000885,2026-11-11T15:26:14,U001,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1067,4,negative,pov_simulated,True
+QRY000886,2026-11-10T09:41:25,U008,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2946,1,negative,pov_simulated,True
+QRY000887,2026-11-25T14:04:55,U004,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,3569,6,positive,pov_simulated,True
+QRY000888,2026-11-18T07:35:13,U009,Sales,QB04,What is our win rate by division this year?,False,True,4730,0,none,pov_simulated,True
+QRY000889,2026-11-13T16:57:34,U005,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,2051,0,none,pov_simulated,True
+QRY000890,2026-11-27T09:47:52,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5669,39,negative,pov_simulated,True
+QRY000891,2026-11-26T09:56:36,U004,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3963,18,none,pov_simulated,True
+QRY000892,2026-11-16T13:13:09,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1988,4,positive,pov_simulated,True
+QRY000893,2026-11-12T12:33:35,U022,Store,QB16,What is the average reply time to partners this month?,True,False,1699,7,positive,pov_simulated,True
+QRY000894,2026-11-10T11:40:22,U001,Sales,QB16,What is the average reply time to partners this month?,False,False,4668,0,negative,pov_simulated,True
+QRY000895,2026-11-25T14:14:23,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,5277,5,positive,pov_simulated,True
+QRY000896,2026-11-10T13:08:29,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3011,15,none,pov_simulated,True
+QRY000897,2026-11-28T11:57:40,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,4532,3,positive,pov_simulated,True
+QRY000898,2026-11-19T14:56:25,U026,Partner desk,QB04,What is our win rate by division this year?,False,True,3778,0,none,pov_simulated,True
+QRY000899,2026-12-03T16:45:50,U020,Management,QB17,How many drawings did the design team process this month?,True,False,982,11,none,pov_simulated,True
+QRY000900,2026-11-16T17:33:24,U014,Estimation,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,885,3,positive,pov_simulated,True
+QRY000901,2026-11-29T15:12:26,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,5038,6,positive,pov_simulated,True
+QRY000902,2026-12-04T16:02:43,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1902,2,none,pov_simulated,True
+QRY000903,2026-11-17T15:53:08,U027,Procurement,QB11,Which purchase orders are late?,True,False,4720,6,none,pov_simulated,True
+QRY000904,2026-11-11T16:14:02,U002,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1354,8,negative,pov_simulated,True
+QRY000905,2026-12-03T15:00:21,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3392,158,positive,pov_simulated,True
+QRY000906,2026-12-04T09:16:55,U004,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2882,6,positive,pov_simulated,True
+QRY000907,2026-11-14T17:18:27,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,6338,5,positive,pov_simulated,True
+QRY000908,2026-11-21T18:28:39,U007,Sales,QB16,What is the average reply time to partners this month?,True,False,3344,9,positive,pov_simulated,True
+QRY000909,2026-11-22T15:12:01,U028,Procurement,QB02,What is my pipeline of sent quotations by project?,True,False,1424,18,none,pov_simulated,True
+QRY000910,2026-11-13T10:40:16,U022,Store,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2538,5,negative,pov_simulated,True
+QRY000911,2026-11-15T09:07:21,U028,Procurement,QB11,Which purchase orders are late?,False,False,2898,0,none,pov_simulated,True
+QRY000912,2026-11-12T16:24:15,U002,Sales,QB09,How many KNX presence detectors are in stock?,True,False,3371,2,positive,pov_simulated,True
+QRY000913,2026-11-14T17:52:23,U026,Partner desk,QB20,Compare HVAC and lighting-control order intake by month,True,False,3484,2,negative,pov_simulated,True
+QRY000914,2026-11-22T17:40:42,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3197,5,positive,pov_simulated,True
+QRY000915,2026-11-11T15:05:01,U008,Sales,QB19,Which open quotations expire in the next 14 days?,False,False,3343,0,negative,pov_simulated,True
+QRY000916,2026-11-26T11:21:13,U005,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,1550,16,negative,pov_simulated,True
+QRY000917,2026-12-04T08:29:35,U006,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1172,13,none,pov_simulated,True
+QRY000918,2026-11-25T10:53:08,U023,Store,QB12,What is the average lead time from Schneider?,False,False,2306,0,negative,pov_simulated,True
+QRY000919,2026-11-26T16:22:42,U028,Procurement,QB05,Which ten customers ordered the most this year?,True,False,3157,2,positive,pov_simulated,True
+QRY000920,2026-11-17T14:18:10,U024,Store,QB09,How many KNX presence detectors are in stock?,False,False,3089,0,negative,pov_simulated,True
+QRY000921,2026-11-29T12:40:17,U009,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2318,27,negative,pov_simulated,True
+QRY000922,2026-11-12T14:25:43,U006,Sales,QB04,What is our win rate by division this year?,False,True,3385,0,none,pov_simulated,True
+QRY000923,2026-12-03T13:36:07,U006,Sales,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,4209,4,negative,pov_simulated,True
+QRY000924,2026-11-12T15:49:01,U024,Store,QB09,How many KNX presence detectors are in stock?,False,False,3129,0,none,pov_simulated,True
+QRY000925,2026-11-18T14:26:26,U024,Store,QB17,How many drawings did the design team process this month?,True,False,1625,6,positive,pov_simulated,True
+QRY000926,2026-11-17T15:06:53,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2769,16,positive,pov_simulated,True
+QRY000927,2026-11-15T08:52:00,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,3860,2,negative,pov_simulated,True
+QRY000928,2026-11-26T08:06:31,U020,Management,QB06,Which invoices are more than 90 days overdue?,True,False,2259,14,positive,pov_simulated,True
+QRY000929,2026-11-19T15:13:18,U028,Procurement,QB11,Which purchase orders are late?,False,False,2465,0,negative,pov_simulated,True
+QRY000930,2026-11-09T07:57:23,U027,Procurement,QB11,Which purchase orders are late?,True,False,2356,16,positive,pov_simulated,True
+QRY000931,2026-11-24T17:04:43,U022,Store,QB10,Which items are below reorder level?,True,False,1874,4,positive,pov_simulated,True
+QRY000932,2026-11-14T16:51:31,U020,Management,QB19,Which open quotations expire in the next 14 days?,True,False,2865,13,none,pov_simulated,True
+QRY000933,2026-11-13T13:04:26,U006,Sales,QB02,What is my pipeline of sent quotations by project?,False,False,3779,0,negative,pov_simulated,True
+QRY000934,2026-12-01T16:01:50,U005,Sales,QB11,Which purchase orders are late?,True,False,5509,13,positive,pov_simulated,True
+QRY000935,2026-11-30T14:08:18,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,4132,12,positive,pov_simulated,True
+QRY000936,2026-11-09T12:33:50,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,6164,6,positive,pov_simulated,True
+QRY000937,2026-11-25T15:20:30,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,4070,4,none,pov_simulated,True
+QRY000938,2026-12-02T17:58:43,U002,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,4938,37,negative,pov_simulated,True
+QRY000939,2026-11-18T15:11:32,U013,Estimation,QB08,What margin did we make on won lighting-control orders?,True,False,1757,4,negative,pov_simulated,True
+QRY000940,2026-12-01T08:51:18,U001,Sales,QB10,Which items are below reorder level?,True,False,4867,2,positive,pov_simulated,True
+QRY000941,2026-12-03T11:29:25,U023,Store,QB10,Which items are below reorder level?,True,False,1630,28,positive,pov_simulated,True
+QRY000942,2026-11-10T10:31:55,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,4578,21,positive,pov_simulated,True
+QRY000943,2026-11-27T10:23:25,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1684,21,positive,pov_simulated,True
+QRY000944,2026-11-22T11:50:09,U005,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,5354,10,none,pov_simulated,True
+QRY000945,2026-11-22T10:31:41,U013,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,1826,0,negative,pov_simulated,True
+QRY000946,2026-11-28T14:23:28,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1886,6,positive,pov_simulated,True
+QRY000947,2026-11-17T13:58:53,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,3141,60,none,pov_simulated,True
+QRY000948,2026-11-28T17:57:21,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3357,35,negative,pov_simulated,True
+QRY000949,2026-11-16T17:16:25,U027,Procurement,QB07,What is total receivables by ageing bucket?,True,False,1609,60,none,pov_simulated,True
+QRY000950,2026-11-21T07:55:12,U021,Management,QB04,What is our win rate by division this year?,True,False,1294,22,none,pov_simulated,True
+QRY000951,2026-11-25T17:58:14,U007,Sales,QB16,What is the average reply time to partners this month?,True,False,1588,0,positive,pov_simulated,True
+QRY000952,2026-12-01T11:30:18,U011,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,1210,0,none,pov_simulated,True
+QRY000953,2026-11-19T09:07:52,U010,Estimation,QB19,Which open quotations expire in the next 14 days?,False,False,4898,0,negative,pov_simulated,True
+QRY000954,2026-11-20T08:51:06,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1661,35,positive,pov_simulated,True
+QRY000955,2026-11-13T18:17:34,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,2840,54,none,pov_simulated,True
+QRY000956,2026-11-15T17:58:49,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1804,6,none,pov_simulated,True
+QRY000957,2026-12-01T10:52:52,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,3712,19,positive,pov_simulated,True
+QRY000958,2026-11-24T11:06:49,U013,Estimation,QB08,What margin did we make on won lighting-control orders?,True,False,2468,16,positive,pov_simulated,True
+QRY000959,2026-11-27T09:44:46,U015,Finance,QB15,Which partner requests are still missing information?,True,False,2534,25,none,pov_simulated,True
+QRY000960,2026-11-15T13:44:07,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,2324,1,none,pov_simulated,True
+QRY000961,2026-11-18T08:02:46,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,2006,53,negative,pov_simulated,True
+QRY000962,2026-11-09T18:08:01,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,7627,20,negative,pov_simulated,True
+QRY000963,2026-11-11T15:24:31,U027,Procurement,QB11,Which purchase orders are late?,True,False,3078,17,none,pov_simulated,True
+QRY000964,2026-11-11T09:43:56,U005,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,4231,19,negative,pov_simulated,True
+QRY000965,2026-11-22T16:51:53,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3096,46,positive,pov_simulated,True
+QRY000966,2026-11-25T08:50:16,U023,Store,QB10,Which items are below reorder level?,True,False,4119,19,positive,pov_simulated,True
+QRY000967,2026-11-15T12:44:50,U027,Procurement,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3429,2,none,pov_simulated,True
+QRY000968,2026-11-20T12:42:58,U002,Sales,QB04,What is our win rate by division this year?,False,True,2224,0,none,pov_simulated,True
+QRY000969,2026-11-23T09:56:58,U001,Sales,QB15,Which partner requests are still missing information?,True,False,1175,110,positive,pov_simulated,True
+QRY000970,2026-11-10T10:07:55,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,1993,16,positive,pov_simulated,True
+QRY000971,2026-11-26T09:35:27,U012,Estimation,QB14,Show all quotations for project Saffron Heights,False,False,1253,0,none,pov_simulated,True
+QRY000972,2026-12-04T10:31:17,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1505,4,positive,pov_simulated,True
+QRY000973,2026-11-23T08:04:04,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,2761,14,negative,pov_simulated,True
+QRY000974,2026-11-27T18:06:27,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,2469,19,positive,pov_simulated,True
+QRY000975,2026-11-11T09:55:54,U009,Sales,QB12,What is the average lead time from Schneider?,True,False,3854,46,positive,pov_simulated,True
+QRY000976,2026-11-13T18:07:46,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,2353,31,positive,pov_simulated,True
+QRY000977,2026-12-04T17:57:29,U022,Store,QB10,Which items are below reorder level?,True,False,4047,8,positive,pov_simulated,True
+QRY000978,2026-12-01T07:47:37,U027,Procurement,QB10,Which items are below reorder level?,False,False,1880,0,none,pov_simulated,True
+QRY000979,2026-11-10T13:46:15,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,975,2,positive,pov_simulated,True
+QRY000980,2026-11-24T17:07:50,U019,Management,QB04,What is our win rate by division this year?,True,False,1802,5,positive,pov_simulated,True
+QRY000981,2026-11-22T11:29:51,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,3710,9,positive,pov_simulated,True
+QRY000982,2026-11-11T14:08:58,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2819,5,none,pov_simulated,True
+QRY000983,2026-11-25T16:55:19,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,2453,11,none,pov_simulated,True
+QRY000984,2026-11-17T09:55:47,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1416,4,none,pov_simulated,True
+QRY000985,2026-11-11T08:06:41,U015,Finance,QB18,Which air outlet selections exceed the NR limit?,True,False,2270,42,positive,pov_simulated,True
+QRY000986,2026-11-20T15:10:37,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,2963,11,negative,pov_simulated,True
+QRY000987,2026-11-24T10:20:48,U025,Partner desk,QB04,What is our win rate by division this year?,False,True,1947,0,negative,pov_simulated,True
+QRY000988,2026-12-01T09:44:26,U014,Estimation,QB20,Compare HVAC and lighting-control order intake by month,True,False,2343,66,negative,pov_simulated,True
+QRY000989,2026-11-26T08:32:40,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3134,29,positive,pov_simulated,True
+QRY000990,2026-11-22T14:37:31,U013,Estimation,QB07,What is total receivables by ageing bucket?,True,False,3754,11,none,pov_simulated,True
+QRY000991,2026-11-10T10:18:44,U004,Sales,QB14,Show all quotations for project Saffron Heights,True,False,3068,6,none,pov_simulated,True
+QRY000992,2026-11-11T10:58:39,U027,Procurement,QB12,What is the average lead time from Schneider?,True,False,3605,8,none,pov_simulated,True
+QRY000993,2026-12-04T09:16:17,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,3904,26,none,pov_simulated,True
+QRY000994,2026-11-11T10:58:13,U015,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1460,10,negative,pov_simulated,True
+QRY000995,2026-11-23T15:16:47,U005,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2771,52,positive,pov_simulated,True
+QRY000996,2026-11-29T10:40:09,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,1695,7,positive,pov_simulated,True
+QRY000997,2026-12-04T08:59:54,U021,Management,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1134,20,positive,pov_simulated,True
+QRY000998,2026-11-11T11:35:32,U027,Procurement,QB03,Which quotations did we lose last quarter and why?,True,False,3287,1,positive,pov_simulated,True
+QRY000999,2026-11-14T14:18:41,U023,Store,QB17,How many drawings did the design team process this month?,True,False,3044,2,positive,pov_simulated,True
+QRY001000,2026-11-21T15:03:45,U004,Sales,QB08,What margin did we make on won lighting-control orders?,False,True,1957,0,negative,pov_simulated,True
+QRY001001,2026-12-01T14:34:22,U019,Management,QB17,How many drawings did the design team process this month?,True,False,3093,27,negative,pov_simulated,True
+QRY001002,2026-11-09T16:24:04,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3923,25,none,pov_simulated,True
+QRY001003,2026-11-25T15:47:53,U007,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,2438,0,none,pov_simulated,True
+QRY001004,2026-11-29T14:29:50,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2526,16,none,pov_simulated,True
+QRY001005,2026-11-21T16:54:20,U022,Store,QB05,Which ten customers ordered the most this year?,True,False,1642,16,none,pov_simulated,True
+QRY001006,2026-11-16T12:11:45,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,2583,4,negative,pov_simulated,True
+QRY001007,2026-11-12T14:33:14,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3799,129,positive,pov_simulated,True
+QRY001008,2026-11-29T10:10:47,U020,Management,QB17,How many drawings did the design team process this month?,True,False,3890,6,negative,pov_simulated,True
+QRY001009,2026-11-17T15:57:15,U016,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,4598,14,positive,pov_simulated,True
+QRY001010,2026-11-25T16:51:26,U023,Store,QB04,What is our win rate by division this year?,False,True,2339,0,negative,pov_simulated,True
+QRY001011,2026-11-22T12:11:26,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,6347,11,positive,pov_simulated,True
+QRY001012,2026-11-16T18:02:42,U021,Management,QB09,How many KNX presence detectors are in stock?,True,False,964,3,positive,pov_simulated,True
+QRY001013,2026-11-14T15:20:36,U029,Design,QB15,Which partner requests are still missing information?,True,False,934,10,none,pov_simulated,True
+QRY001014,2026-11-18T09:06:47,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,1470,12,positive,pov_simulated,True
+QRY001015,2026-11-09T14:45:32,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,6282,1,none,pov_simulated,True
+QRY001016,2026-11-25T14:46:22,U026,Partner desk,QB15,Which partner requests are still missing information?,False,False,2410,0,none,pov_simulated,True
+QRY001017,2026-11-19T10:21:06,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,5383,9,positive,pov_simulated,True
+QRY001018,2026-12-03T09:09:07,U003,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,2945,0,negative,pov_simulated,True
+QRY001019,2026-12-02T08:05:41,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,2566,11,none,pov_simulated,True
+QRY001020,2026-12-04T17:39:18,U028,Procurement,QB09,How many KNX presence detectors are in stock?,True,False,2537,35,positive,pov_simulated,True
+QRY001021,2026-11-16T18:14:24,U007,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2344,1,positive,pov_simulated,True
+QRY001022,2026-11-10T16:25:11,U006,Sales,QB02,What is my pipeline of sent quotations by project?,True,False,2799,44,none,pov_simulated,True
+QRY001023,2026-11-11T16:03:33,U023,Store,QB07,What is total receivables by ageing bucket?,True,False,1968,36,none,pov_simulated,True
+QRY001024,2026-11-30T13:28:51,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,2814,4,positive,pov_simulated,True
+QRY001025,2026-11-19T08:15:33,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3377,51,none,pov_simulated,True
+QRY001026,2026-11-19T13:47:12,U003,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,4078,7,none,pov_simulated,True
+QRY001027,2026-11-23T09:37:56,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,1535,3,positive,pov_simulated,True
+QRY001028,2026-11-15T17:46:07,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3016,8,positive,pov_simulated,True
+QRY001029,2026-11-19T15:48:51,U025,Partner desk,QB04,What is our win rate by division this year?,False,True,6327,0,negative,pov_simulated,True
+QRY001030,2026-11-27T12:30:48,U003,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,3196,3,none,pov_simulated,True
+QRY001031,2026-12-01T08:41:29,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1618,15,positive,pov_simulated,True
+QRY001032,2026-11-19T16:45:46,U014,Estimation,QB07,What is total receivables by ageing bucket?,True,False,3721,10,negative,pov_simulated,True
+QRY001033,2026-11-12T10:16:43,U004,Sales,QB16,What is the average reply time to partners this month?,True,False,3370,37,none,pov_simulated,True
+QRY001034,2026-11-09T08:00:05,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,6251,17,none,pov_simulated,True
+QRY001035,2026-11-23T17:37:12,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3105,3,none,pov_simulated,True
+QRY001036,2026-11-25T18:01:10,U017,Finance,QB12,What is the average lead time from Schneider?,False,False,2659,0,none,pov_simulated,True
+QRY001037,2026-11-24T16:38:05,U018,Finance,QB08,What margin did we make on won lighting-control orders?,True,False,2674,8,positive,pov_simulated,True
+QRY001038,2026-11-27T17:06:47,U018,Finance,QB07,What is total receivables by ageing bucket?,True,False,1848,15,positive,pov_simulated,True
+QRY001039,2026-11-13T11:39:24,U002,Sales,QB06,Which invoices are more than 90 days overdue?,False,True,2478,0,none,pov_simulated,True
+QRY001040,2026-11-30T18:11:58,U030,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,1679,17,none,pov_simulated,True
+QRY001041,2026-11-20T17:14:30,U004,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,1138,34,none,pov_simulated,True
+QRY001042,2026-12-02T07:42:51,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1578,6,negative,pov_simulated,True
+QRY001043,2026-11-24T11:16:00,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,2644,0,negative,pov_simulated,True
+QRY001044,2026-11-12T12:01:10,U023,Store,QB10,Which items are below reorder level?,True,False,3884,7,negative,pov_simulated,True
+QRY001045,2026-11-25T10:50:45,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2788,23,positive,pov_simulated,True
+QRY001046,2026-11-10T16:39:26,U022,Store,QB10,Which items are below reorder level?,True,False,2068,20,positive,pov_simulated,True
+QRY001047,2026-11-09T10:42:19,U023,Store,QB10,Which items are below reorder level?,True,False,2167,12,positive,pov_simulated,True
+QRY001048,2026-11-20T13:52:52,U001,Sales,QB20,Compare HVAC and lighting-control order intake by month,True,False,2198,5,positive,pov_simulated,True
+QRY001049,2026-11-13T12:20:57,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,2748,5,none,pov_simulated,True
+QRY001050,2026-11-21T14:36:31,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,2425,34,positive,pov_simulated,True
+QRY001051,2026-11-23T11:08:57,U004,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2598,2,positive,pov_simulated,True
+QRY001052,2026-12-04T17:46:38,U007,Sales,QB17,How many drawings did the design team process this month?,False,False,3713,0,none,pov_simulated,True
+QRY001053,2026-11-23T07:58:48,U021,Management,QB08,What margin did we make on won lighting-control orders?,True,False,1260,10,positive,pov_simulated,True
+QRY001054,2026-11-17T14:56:37,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3491,16,negative,pov_simulated,True
+QRY001055,2026-11-20T08:04:32,U027,Procurement,QB05,Which ten customers ordered the most this year?,True,False,816,6,positive,pov_simulated,True
+QRY001056,2026-12-01T10:46:03,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,982,6,negative,pov_simulated,True
+QRY001057,2026-11-22T14:59:45,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3857,6,positive,pov_simulated,True
+QRY001058,2026-11-27T12:57:58,U004,Sales,QB04,What is our win rate by division this year?,False,True,4837,0,none,pov_simulated,True
+QRY001059,2026-11-30T13:13:51,U026,Partner desk,QB15,Which partner requests are still missing information?,True,False,2186,8,positive,pov_simulated,True
+QRY001060,2026-12-01T14:05:31,U025,Partner desk,QB08,What margin did we make on won lighting-control orders?,False,True,3790,0,none,pov_simulated,True
+QRY001061,2026-11-18T10:49:38,U007,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3477,3,positive,pov_simulated,True
+QRY001062,2026-12-03T09:59:14,U005,Sales,QB10,Which items are below reorder level?,True,False,4275,53,none,pov_simulated,True
+QRY001063,2026-11-12T09:36:39,U028,Procurement,QB08,What margin did we make on won lighting-control orders?,False,True,1270,0,none,pov_simulated,True
+QRY001064,2026-11-14T08:00:01,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,1056,10,none,pov_simulated,True
+QRY001065,2026-11-13T13:45:16,U010,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3281,8,positive,pov_simulated,True
+QRY001066,2026-11-22T16:59:05,U009,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2960,6,positive,pov_simulated,True
+QRY001067,2026-11-16T16:49:20,U024,Store,QB10,Which items are below reorder level?,True,False,1263,12,negative,pov_simulated,True
+QRY001068,2026-11-12T11:50:40,U019,Management,QB04,What is our win rate by division this year?,True,False,4416,16,negative,pov_simulated,True
+QRY001069,2026-11-27T12:05:23,U020,Management,QB04,What is our win rate by division this year?,True,False,1655,8,none,pov_simulated,True
+QRY001070,2026-11-16T07:54:18,U013,Estimation,QB15,Which partner requests are still missing information?,False,False,1916,0,none,pov_simulated,True
+QRY001071,2026-11-19T14:02:47,U003,Sales,QB19,Which open quotations expire in the next 14 days?,False,False,3010,0,negative,pov_simulated,True
+QRY001072,2026-11-30T07:34:03,U030,Design,QB11,Which purchase orders are late?,True,False,2980,101,positive,pov_simulated,True
+QRY001073,2026-11-22T13:28:11,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3107,42,none,pov_simulated,True
+QRY001074,2026-11-22T10:20:10,U011,Estimation,QB12,What is the average lead time from Schneider?,True,False,3866,4,negative,pov_simulated,True
+QRY001075,2026-11-22T08:55:39,U025,Partner desk,QB08,What margin did we make on won lighting-control orders?,False,True,4649,0,none,pov_simulated,True
+QRY001076,2026-11-26T09:52:53,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1333,45,none,pov_simulated,True
+QRY001077,2026-11-26T09:27:51,U006,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3049,7,none,pov_simulated,True
+QRY001078,2026-11-29T16:03:20,U021,Management,QB04,What is our win rate by division this year?,True,False,1740,8,positive,pov_simulated,True
+QRY001079,2026-11-29T12:14:02,U005,Sales,QB18,Which air outlet selections exceed the NR limit?,True,False,1796,14,negative,pov_simulated,True
+QRY001080,2026-11-13T10:16:18,U013,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,7600,12,none,pov_simulated,True
+QRY001081,2026-11-21T12:18:23,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3221,2,positive,pov_simulated,True
+QRY001082,2026-11-20T15:53:30,U022,Store,QB10,Which items are below reorder level?,True,False,2620,14,positive,pov_simulated,True
+QRY001083,2026-11-09T12:11:16,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,5409,43,none,pov_simulated,True
+QRY001084,2026-11-10T10:59:54,U001,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2359,3,negative,pov_simulated,True
+QRY001085,2026-11-29T13:08:34,U003,Sales,QB04,What is our win rate by division this year?,False,True,2234,0,negative,pov_simulated,True
+QRY001086,2026-11-15T13:00:47,U016,Finance,QB20,Compare HVAC and lighting-control order intake by month,True,False,2461,3,positive,pov_simulated,True
+QRY001087,2026-12-04T15:42:58,U019,Management,QB04,What is our win rate by division this year?,True,False,2628,13,positive,pov_simulated,True
+QRY001088,2026-11-13T11:03:20,U025,Partner desk,QB15,Which partner requests are still missing information?,True,False,3056,25,positive,pov_simulated,True
+QRY001089,2026-11-16T15:03:52,U027,Procurement,QB11,Which purchase orders are late?,True,False,2373,64,negative,pov_simulated,True
+QRY001090,2026-11-12T08:49:11,U020,Management,QB04,What is our win rate by division this year?,True,False,1510,6,none,pov_simulated,True
+QRY001091,2026-12-01T14:12:46,U028,Procurement,QB11,Which purchase orders are late?,True,False,3459,18,positive,pov_simulated,True
+QRY001092,2026-12-02T16:17:29,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,4835,3,positive,pov_simulated,True
+QRY001093,2026-11-10T17:39:47,U022,Store,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2104,5,none,pov_simulated,True
+QRY001094,2026-11-28T08:07:53,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3029,31,positive,pov_simulated,True
+QRY001095,2026-12-01T10:11:20,U008,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1926,7,none,pov_simulated,True
+QRY001096,2026-11-15T16:46:54,U019,Management,QB04,What is our win rate by division this year?,True,False,3034,6,none,pov_simulated,True
+QRY001097,2026-11-10T13:00:30,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,False,False,3321,0,negative,pov_simulated,True
+QRY001098,2026-11-11T15:58:10,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2480,33,negative,pov_simulated,True
+QRY001099,2026-11-18T16:01:14,U009,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,2116,4,none,pov_simulated,True
+QRY001100,2026-11-16T14:19:00,U014,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,3059,31,negative,pov_simulated,True
+QRY001101,2026-11-11T13:31:37,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,5427,11,negative,pov_simulated,True
+QRY001102,2026-11-18T12:53:55,U016,Finance,QB08,What margin did we make on won lighting-control orders?,False,False,2095,0,negative,pov_simulated,True
+QRY001103,2026-11-11T17:10:19,U024,Store,QB09,How many KNX presence detectors are in stock?,True,False,1923,11,negative,pov_simulated,True
+QRY001104,2026-11-26T10:26:50,U025,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1805,15,negative,pov_simulated,True
+QRY001105,2026-11-30T14:12:40,U016,Finance,QB05,Which ten customers ordered the most this year?,True,False,3479,23,negative,pov_simulated,True
+QRY001106,2026-11-20T11:43:04,U003,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,4972,5,positive,pov_simulated,True
+QRY001107,2026-12-04T17:08:30,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,4806,6,none,pov_simulated,True
+QRY001108,2026-11-24T09:01:26,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,1617,10,none,pov_simulated,True
+QRY001109,2026-11-19T10:34:15,U023,Store,QB05,Which ten customers ordered the most this year?,True,False,3165,90,positive,pov_simulated,True
+QRY001110,2026-11-18T08:34:53,U025,Partner desk,QB04,What is our win rate by division this year?,False,True,1384,0,none,pov_simulated,True
+QRY001111,2026-11-09T12:24:02,U022,Store,QB10,Which items are below reorder level?,True,False,2849,18,positive,pov_simulated,True
+QRY001112,2026-11-21T08:07:26,U028,Procurement,QB12,What is the average lead time from Schneider?,True,False,6355,2,none,pov_simulated,True
+QRY001113,2026-11-28T14:16:37,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,8056,7,none,pov_simulated,True
+QRY001114,2026-11-19T12:51:46,U023,Store,QB09,How many KNX presence detectors are in stock?,True,False,1333,7,none,pov_simulated,True
+QRY001115,2026-11-26T12:19:56,U022,Store,QB09,How many KNX presence detectors are in stock?,True,False,2248,22,none,pov_simulated,True
+QRY001116,2026-11-14T12:05:21,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,5955,8,positive,pov_simulated,True
+QRY001117,2026-11-28T18:02:14,U009,Sales,QB09,How many KNX presence detectors are in stock?,True,False,2299,18,negative,pov_simulated,True
+QRY001118,2026-11-30T08:52:11,U013,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,1694,11,positive,pov_simulated,True
+QRY001119,2026-11-11T09:17:22,U013,Estimation,QB16,What is the average reply time to partners this month?,True,False,1264,10,positive,pov_simulated,True
+QRY001120,2026-11-30T12:01:28,U019,Management,QB12,What is the average lead time from Schneider?,True,False,1795,9,none,pov_simulated,True
+QRY001121,2026-12-04T12:33:05,U019,Management,QB05,Which ten customers ordered the most this year?,True,False,3861,8,none,pov_simulated,True
+QRY001122,2026-11-16T13:50:15,U021,Management,QB11,Which purchase orders are late?,True,False,2224,5,none,pov_simulated,True
+QRY001123,2026-11-15T15:16:59,U005,Sales,QB03,Which quotations did we lose last quarter and why?,False,False,4100,0,none,pov_simulated,True
+QRY001124,2026-11-28T18:18:52,U026,Partner desk,QB16,What is the average reply time to partners this month?,True,False,1970,9,positive,pov_simulated,True
+QRY001125,2026-11-25T16:09:54,U009,Sales,QB01,"Which quotations above AED 100,000 are waiting for approval?",True,False,1980,5,none,pov_simulated,True
+QRY001126,2026-11-20T13:20:53,U009,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,3748,9,negative,pov_simulated,True
+QRY001127,2026-11-29T16:59:04,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,1463,12,positive,pov_simulated,True
+QRY001128,2026-11-11T16:49:08,U020,Management,QB04,What is our win rate by division this year?,True,False,2179,8,positive,pov_simulated,True
+QRY001129,2026-11-15T16:10:05,U017,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3035,8,negative,pov_simulated,True
+QRY001130,2026-11-21T15:35:11,U014,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2843,82,none,pov_simulated,True
+QRY001131,2026-11-12T10:44:58,U011,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2547,57,none,pov_simulated,True
+QRY001132,2026-11-09T16:46:49,U017,Finance,QB07,What is total receivables by ageing bucket?,True,False,2421,2,negative,pov_simulated,True
+QRY001133,2026-11-21T11:57:54,U020,Management,QB20,Compare HVAC and lighting-control order intake by month,True,False,2018,14,positive,pov_simulated,True
+QRY001134,2026-11-19T08:15:27,U023,Store,QB09,How many KNX presence detectors are in stock?,False,False,1989,0,negative,pov_simulated,True
+QRY001135,2026-11-20T15:24:10,U019,Management,QB02,What is my pipeline of sent quotations by project?,True,False,3072,2,none,pov_simulated,True
+QRY001136,2026-11-30T08:02:14,U016,Finance,QB07,What is total receivables by ageing bucket?,True,False,1432,41,negative,pov_simulated,True
+QRY001137,2026-11-24T11:51:26,U011,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,2196,5,positive,pov_simulated,True
+QRY001138,2026-11-21T16:12:18,U001,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,5031,33,positive,pov_simulated,True
+QRY001139,2026-11-17T13:40:31,U016,Finance,QB06,Which invoices are more than 90 days overdue?,True,False,3601,13,positive,pov_simulated,True
+QRY001140,2026-12-02T12:35:16,U026,Partner desk,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3970,4,positive,pov_simulated,True
+QRY001141,2026-11-15T18:28:06,U001,Sales,QB19,Which open quotations expire in the next 14 days?,False,False,2364,0,none,pov_simulated,True
+QRY001142,2026-11-23T11:19:44,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,2553,7,positive,pov_simulated,True
+QRY001143,2026-11-21T12:13:46,U012,Estimation,QB13,What did we quote per presence detector on the last five lighting jobs?,True,False,3487,10,none,pov_simulated,True
+QRY001144,2026-11-18T16:43:38,U015,Finance,QB07,What is total receivables by ageing bucket?,True,False,2269,29,none,pov_simulated,True
+QRY001145,2026-11-20T11:20:59,U029,Design,QB18,Which air outlet selections exceed the NR limit?,True,False,2867,20,none,pov_simulated,True
+QRY001146,2026-11-13T13:15:54,U012,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,4010,79,positive,pov_simulated,True
+QRY001147,2026-11-10T09:05:29,U007,Sales,QB03,Which quotations did we lose last quarter and why?,True,False,2700,6,positive,pov_simulated,True
+QRY001148,2026-11-18T09:27:34,U010,Estimation,QB14,Show all quotations for project Saffron Heights,True,False,2920,53,positive,pov_simulated,True
+QRY001149,2026-11-12T17:47:04,U021,Management,QB05,Which ten customers ordered the most this year?,True,False,1755,26,negative,pov_simulated,True
+QRY001150,2026-11-28T16:35:57,U005,Sales,QB19,Which open quotations expire in the next 14 days?,True,False,1311,1,positive,pov_simulated,True

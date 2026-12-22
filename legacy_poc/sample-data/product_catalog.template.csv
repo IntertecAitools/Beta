@@ -1,0 +1,2 @@
+product_code,description,airflow_min,airflow_max,max_velocity,nc_rating,max_pressure_drop,throw_min,throw_max
+EXAMPLE-OUTLET,Replace with approved catalogue data,0,0,0,0,0,0,0

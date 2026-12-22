@@ -1,0 +1,39 @@
+scope,field,times_missing_in_ptl_request_missing_field,source
+Fans and ventilation,Required delivery date,5,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Acoustic limit (NC/NR),4,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Airflow per outlet,4,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Consultant name,3,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Finish / RAL colour,3,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,BOQ or schedule,2,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Drawings (DWG or PDF),2,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Number of floors,2,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Fans and ventilation,Preferred brand,1,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Required delivery date,17,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Acoustic limit (NC/NR),16,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Finish / RAL colour,12,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,BOQ or schedule,11,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Preferred brand,10,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Airflow per outlet,7,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Consultant name,6,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Drawings (DWG or PDF),6,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Number of floors,4,Derived by Intertec from the observed missing fields; Beta's list not supplied
+HVAC air outlets,Project location,2,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Required delivery date,13,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,BOQ or schedule,6,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Acoustic limit (NC/NR),5,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Preferred brand,5,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Airflow per outlet,4,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Drawings (DWG or PDF),4,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Number of floors,4,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Finish / RAL colour,3,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Lighting control,Project location,2,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Airflow per outlet,8,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Required delivery date,7,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,BOQ or schedule,6,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Finish / RAL colour,6,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Drawings (DWG or PDF),3,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Number of floors,3,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Consultant name,2,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Acoustic limit (NC/NR),1,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Preferred brand,1,Derived by Intertec from the observed missing fields; Beta's list not supplied
+Mixed,Project location,1,Derived by Intertec from the observed missing fields; Beta's list not supplied

@@ -1,0 +1,4 @@
+item_code,quantity,class,source
+LC-PD360-8M,513,beta_data,"BRD v1.1, use case 2 demo story: '462 presence and stair detectors scheduled against 513 priced' (Beta's costing sheet)"
+LC-HB360-10M,159,beta_data,"BRD v1.1, use case 2 demo story: 'plus 159 high-bay detectors'; 1A story: 'the costing sheet priced 159 high-bay presence detectors'"
+LC-BRT-TMP,2,demo_default,"Demo default, source unverified (decision Q1, D-01). Equals the SCH light_sensor column with 5% spare (1 -> 2)."

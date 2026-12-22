@@ -1,0 +1,352 @@
+table,column,trino_type,nulls_pct,example,description,origin
+ref_perf_ceiling_diffuser,perf_id,VARCHAR,0.0,CD-0001,Performance row key,Beta's file
+ref_perf_ceiling_diffuser,source_page,BIGINT,0.0,1,Page in Beta's PDF,Beta's file
+ref_perf_ceiling_diffuser,model,VARCHAR,0.0,4WSAD-4WRAD,Beta model code(s) covered by the table,Beta's file
+ref_perf_ceiling_diffuser,duty,VARCHAR,0.0,SUPPLY,Supply or return,Beta's file
+ref_perf_ceiling_diffuser,size_mm,VARCHAR,0.0,150x150,Neck size W x H in mm,Beta's file
+ref_perf_ceiling_diffuser,neck_area_m2,DOUBLE,0.0,0.023,Neck area An (m2),Beta's file
+ref_perf_ceiling_diffuser,effective_area_m2,DOUBLE,0.0,0.009,Effective area Ak (m2),Beta's file
+ref_perf_ceiling_diffuser,neck_velocity_ms,DOUBLE,0.0,1.016,Neck velocity in m/s,Beta's file
+ref_perf_ceiling_diffuser,airflow_lps,DOUBLE,0.0,24.0,Airflow per diffuser (L/s),Beta's file
+ref_perf_ceiling_diffuser,total_pressure_pa,DOUBLE,0.0,3.24,Total pressure in pascals,Beta's file
+ref_perf_ceiling_diffuser,throw_m_low,DOUBLE,0.0,0.9,Throw (m) at the lowest terminal velocity,Beta's file
+ref_perf_ceiling_diffuser,throw_m_mid,DOUBLE,0.0,1.2,Throw (m) at the middle terminal velocity,Beta's file
+ref_perf_ceiling_diffuser,throw_m_high,DOUBLE,0.0,2.4,Throw (m) at the highest terminal velocity,Beta's file
+ref_perf_ceiling_diffuser,nc,BIGINT,0.0,15,Noise criteria value (<15 stored as 15),Beta's file
+ref_perf_ceiling_diffuser,nc_text,VARCHAR,0.0,<15,Noise criteria as printed (<15 kept as text),Beta's file
+ref_perf_linear_grille,perf_id,VARCHAR,0.0,LG-0001,Performance row key,Beta's file
+ref_perf_linear_grille,model,VARCHAR,0.0,SLR/SLG/RLR/RLG,Beta model code(s) covered by the table,Beta's file
+ref_perf_linear_grille,spacing_mm,BIGINT,0.0,12,Blade spacing (mm),Beta's file
+ref_perf_linear_grille,deflection_deg,BIGINT,0.0,0,Blade deflection (deg),Beta's file
+ref_perf_linear_grille,width_in,BIGINT,0.0,4,"Width (inches, as catalogued)",Beta's file
+ref_perf_linear_grille,width_mm,BIGINT,0.0,102,Width (mm),Beta's file
+ref_perf_linear_grille,neck_area_sqft_per_ft,DOUBLE,0.0,0.333,Neck area An (sq ft per ft),Beta's file
+ref_perf_linear_grille,effective_area_sqft_per_ft,DOUBLE,0.0,0.243,Effective area Ak (sq ft per ft),Beta's file
+ref_perf_linear_grille,cfm_per_ft,BIGINT,0.0,90,"Airflow (CFM per ft, as catalogued)",Beta's file
+ref_perf_linear_grille,airflow_lps_per_m,DOUBLE,0.0,139.4,Airflow (L/s per metre),Beta's file
+ref_perf_linear_grille,neck_velocity_fpm,BIGINT,0.0,270,"Neck velocity (fpm, as catalogued)",Beta's file
+ref_perf_linear_grille,neck_velocity_ms,DOUBLE,0.0,1.37,Neck velocity in m/s,Beta's file
+ref_perf_linear_grille,total_pressure_inwg,DOUBLE,0.0,0.024,"Total pressure (in. w.g., as catalogued)",Beta's file
+ref_perf_linear_grille,total_pressure_pa,DOUBLE,0.0,6.0,Total pressure in pascals,Beta's file
+ref_perf_linear_grille,nc,BIGINT,0.0,16,Noise criteria value (<15 stored as 15),Beta's file
+erp_item_master,item_id,BIGINT,0.0,1001,Numeric item id,Synthetic or mixed (see is_synthetic)
+erp_item_master,item_code,VARCHAR,0.0,GR-SAR-150X150,Item key in the item master,Synthetic or mixed (see is_synthetic)
+erp_item_master,description,VARCHAR,0.0,"Supply air register, double deflection with OBD 150x150 mm, ",Item description,Synthetic or mixed (see is_synthetic)
+erp_item_master,division,VARCHAR,0.0,Manufacture,"Manufacture, Trade or Supply",Synthetic or mixed (see is_synthetic)
+erp_item_master,category,VARCHAR,0.0,Grilles & Registers,Catalogue category,Synthetic or mixed (see is_synthetic)
+erp_item_master,family,VARCHAR,0.0,Grilles & Registers,Product family,Synthetic or mixed (see is_synthetic)
+erp_item_master,brand,VARCHAR,0.0,Beta,Brand,Synthetic or mixed (see is_synthetic)
+erp_item_master,model_code,VARCHAR,0.0,SAR,Model code,Synthetic or mixed (see is_synthetic)
+erp_item_master,size,VARCHAR,16.9,150x150,Size or neck,Synthetic or mixed (see is_synthetic)
+erp_item_master,uom,VARCHAR,0.0,EA,Unit of measure,Synthetic or mixed (see is_synthetic)
+erp_item_master,origin,VARCHAR,0.0,Local,"Local, Imported or Local purchase",Synthetic or mixed (see is_synthetic)
+erp_item_master,supplier_list_price_aed,"DECIMAL(18,2)",83.1,520.0,"Supplier list price (AED), bought-in items",Synthetic or mixed (see is_synthetic)
+erp_item_master,supplier_discount_pct,DOUBLE,83.1,0.35,Supplier discount (fraction),Synthetic or mixed (see is_synthetic)
+erp_item_master,customs_pct,DOUBLE,83.1,0.05,Customs duty (fraction),Synthetic or mixed (see is_synthetic)
+erp_item_master,std_cost_aed,"DECIMAL(18,2)",0.0,48.65,Standard or landed cost (AED),Synthetic or mixed (see is_synthetic)
+erp_item_master,list_price_aed,"DECIMAL(18,2)",0.0,90.45,Selling list price (AED),Synthetic or mixed (see is_synthetic)
+erp_item_master,lead_time_days,BIGINT,0.0,10,Lead time (days),Synthetic or mixed (see is_synthetic)
+erp_item_master,price_source,VARCHAR,0.0,synthetic,Beta costing sheet or synthetic,Synthetic or mixed (see is_synthetic)
+erp_item_master,active,BOOLEAN,0.0,True,Item active,Synthetic or mixed (see is_synthetic)
+erp_salesrep,salesrep_id,VARCHAR,0.0,SR01,Sales rep key,Synthetic or mixed (see is_synthetic)
+erp_salesrep,name,VARCHAR,0.0,Sales Rep 01,Placeholder name,Synthetic or mixed (see is_synthetic)
+erp_salesrep,team,VARCHAR,0.0,HVAC Projects,Sales team,Synthetic or mixed (see is_synthetic)
+erp_salesrep,region,VARCHAR,0.0,Dubai,Region covered,Synthetic or mixed (see is_synthetic)
+erp_customer,customer_id,VARCHAR,0.0,C0001,Customer key,Synthetic or mixed (see is_synthetic)
+erp_customer,customer_name,VARCHAR,0.0,Zarqa Vale MEP Contracting LLC,Fictional customer name,Synthetic or mixed (see is_synthetic)
+erp_customer,customer_type,VARCHAR,0.0,MEP Contractor,Contractor or reseller type,Synthetic or mixed (see is_synthetic)
+erp_customer,country,VARCHAR,0.0,UAE,Country,Synthetic or mixed (see is_synthetic)
+erp_customer,city,VARCHAR,0.0,Sharjah,City,Synthetic or mixed (see is_synthetic)
+erp_customer,segment,VARCHAR,0.0,Domestic,Domestic or Export,Synthetic or mixed (see is_synthetic)
+erp_customer,credit_limit_aed,"DECIMAL(18,2)",0.0,2000000,Credit limit (AED),Synthetic or mixed (see is_synthetic)
+erp_customer,payment_terms_days,BIGINT,0.0,90,Payment terms (days),Synthetic or mixed (see is_synthetic)
+erp_customer,salesrep_id,VARCHAR,0.0,SR03,Sales rep key,Synthetic or mixed (see is_synthetic)
+erp_customer,created_date,DATE,0.0,2016-05-14,Customer since,Synthetic or mixed (see is_synthetic)
+erp_customer,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+erp_project,project_id,VARCHAR,0.0,SP-01,"Project key (SP-* = Beta sample pack, PR* = fictional project)",Synthetic or mixed (see is_synthetic)
+erp_project,project_name,VARCHAR,0.0,"Sample tower B+G+3P+41 (Beta sample pack, Oct 2026)","Project name (fictional, or sample-pack description)",Synthetic or mixed (see is_synthetic)
+erp_project,project_type,VARCHAR,0.0,Residential tower,Building type,Synthetic or mixed (see is_synthetic)
+erp_project,floors,BIGINT,0.0,41,Floors above ground,Synthetic or mixed (see is_synthetic)
+erp_project,basements,BIGINT,0.0,1,Basement levels,Synthetic or mixed (see is_synthetic)
+erp_project,podiums,BIGINT,0.0,3,Podium levels,Synthetic or mixed (see is_synthetic)
+erp_project,city,VARCHAR,0.0,Dubai,City,Synthetic or mixed (see is_synthetic)
+erp_project,country,VARCHAR,0.0,UAE,Country,Synthetic or mixed (see is_synthetic)
+erp_project,consultant,VARCHAR,0.0,(from Beta's sample pack),Design consultant (fictional),Synthetic or mixed (see is_synthetic)
+erp_project,mep_customer_id,VARCHAR,7.4,C0024,MEP contractor customer,Synthetic or mixed (see is_synthetic)
+erp_project,stage,VARCHAR,0.0,Sample pack,Project stage,Synthetic or mixed (see is_synthetic)
+erp_project,start_date,DATE,0.0,2026-10-01,Project start,Synthetic or mixed (see is_synthetic)
+erp_project,is_sample_pack,BOOLEAN,0.0,True,True for drawings or projects from Beta's own sample packs,Synthetic or mixed (see is_synthetic)
+erp_project,is_synthetic,BOOLEAN,0.0,False,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+erp_quotation_header,quote_id,VARCHAR,0.0,Q2501-0001,Quotation key,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,revision,BIGINT,0.0,1,Revision number,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,project_id,VARCHAR,0.0,PR0079,"Project key (SP-* = Beta sample pack, PR* = fictional project)",Synthetic or mixed (see is_synthetic)
+erp_quotation_header,customer_id,VARCHAR,0.0,C0040,Customer key,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,salesrep_id,VARCHAR,0.0,SR07,Sales rep key,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,scope,VARCHAR,0.0,HVAC air outlets,Product scope of the request or quotation,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,source_channel,VARCHAR,0.0,Direct,"Direct, Tender or Partner portal",Synthetic or mixed (see is_synthetic)
+erp_quotation_header,drawing_received_date,DATE,0.0,2025-01-16,Date drawings arrived,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,quote_date,DATE,0.0,2025-01-22,Date the quotation was ready,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,sent_date,DATE,1.4,2025-01-23,Date sent to the customer,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,status,VARCHAR,0.0,Lost,Workflow status,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,decision_date,DATE,6.2,2025-02-13,"Date won, lost or expired",Synthetic or mixed (see is_synthetic)
+erp_quotation_header,lost_reason,VARCHAR,52.2,Price,Reason if lost,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,currency,VARCHAR,0.0,AED,Currency,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,subtotal_aed,"DECIMAL(18,2)",0.0,273777.96,Sum of line values (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_header,tc_allowance_aed,"DECIMAL(18,2)",0.0,0,T&C allowance added (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_header,total_value_aed,"DECIMAL(18,2)",0.0,273777.96,Quotation total (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_header,total_cost_aed,"DECIMAL(18,2)",0.0,216903.28,Total cost (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_header,margin_pct,DOUBLE,0.0,0.2077,Margin on price (fraction),Synthetic or mixed (see is_synthetic)
+erp_quotation_header,customer_discount_pct,DOUBLE,0.0,0.05,Discount given to the customer (fraction),Synthetic or mixed (see is_synthetic)
+erp_quotation_header,prep_effort_hours,DOUBLE,0.0,7.9,Estimator hours spent preparing,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,prep_working_days,BIGINT,0.0,4,Working days from drawings to ready quotation,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,approval_role,VARCHAR,0.0,GM Sales,Approver by value band,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,approval_hours,DOUBLE,0.5,14.5,Hours waiting for approval,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,prepared_with,VARCHAR,0.0,Manual,Manual (baseline) or AI-assisted,Synthetic or mixed (see is_synthetic)
+erp_quotation_header,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+erp_quotation_line,quote_id,VARCHAR,0.0,Q2501-0001,Quotation key,Synthetic or mixed (see is_synthetic)
+erp_quotation_line,line_no,BIGINT,0.0,1,Line number within its document,Synthetic or mixed (see is_synthetic)
+erp_quotation_line,item_code,VARCHAR,0.0,GR-SAR-200X150,Item key in the item master,Synthetic or mixed (see is_synthetic)
+erp_quotation_line,qty,BIGINT,0.0,45,Quantity,Synthetic or mixed (see is_synthetic)
+erp_quotation_line,unit_cost_aed,"DECIMAL(18,2)",0.0,59.92,Unit cost (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_line,unit_price_aed,"DECIMAL(18,2)",0.0,79.61,Unit price before customer discount (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_line,discount_pct,DOUBLE,0.0,0.05,Customer discount (fraction),Synthetic or mixed (see is_synthetic)
+erp_quotation_line,line_value_aed,"DECIMAL(18,2)",0.0,3403.33,Line value after discount (AED),Synthetic or mixed (see is_synthetic)
+erp_quotation_line,line_cost_aed,"DECIMAL(18,2)",0.0,2696.4,Line cost (AED),Synthetic or mixed (see is_synthetic)
+erp_sales_order,so_id,VARCHAR,0.0,SO00001,Sales order key,Synthetic or mixed (see is_synthetic)
+erp_sales_order,quote_id,VARCHAR,0.0,Q2501-0007,Quotation key,Synthetic or mixed (see is_synthetic)
+erp_sales_order,customer_id,VARCHAR,0.0,C0053,Customer key,Synthetic or mixed (see is_synthetic)
+erp_sales_order,project_id,VARCHAR,0.0,PR0018,"Project key (SP-* = Beta sample pack, PR* = fictional project)",Synthetic or mixed (see is_synthetic)
+erp_sales_order,order_date,DATE,0.0,2025-01-27,Order date,Synthetic or mixed (see is_synthetic)
+erp_sales_order,order_value_aed,"DECIMAL(18,2)",0.0,31269.28,Order value (AED),Synthetic or mixed (see is_synthetic)
+erp_sales_order,scope,VARCHAR,0.0,HVAC air outlets,Product scope of the request or quotation,Synthetic or mixed (see is_synthetic)
+erp_sales_order,status,VARCHAR,0.0,Closed,Workflow status,Synthetic or mixed (see is_synthetic)
+erp_sales_order,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+erp_invoice,invoice_id,VARCHAR,0.0,INV000001,Invoice key,Synthetic or mixed (see is_synthetic)
+erp_invoice,so_id,VARCHAR,0.0,SO00001,Sales order key,Synthetic or mixed (see is_synthetic)
+erp_invoice,customer_id,VARCHAR,0.0,C0053,Customer key,Synthetic or mixed (see is_synthetic)
+erp_invoice,invoice_date,DATE,0.0,2025-02-23,Invoice date,Synthetic or mixed (see is_synthetic)
+erp_invoice,due_date,DATE,0.0,2025-06-23,Due date,Synthetic or mixed (see is_synthetic)
+erp_invoice,amount_aed,"DECIMAL(18,2)",0.0,15634.64,Invoice amount (AED),Synthetic or mixed (see is_synthetic)
+erp_invoice,paid_date,DATE,25.7,2025-07-02,"Date paid, empty if open",Synthetic or mixed (see is_synthetic)
+erp_invoice,status,VARCHAR,0.0,Paid,Workflow status,Synthetic or mixed (see is_synthetic)
+erp_invoice,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,item_code,VARCHAR,0.0,GR-SAR-150X150,Item key in the item master,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,warehouse_id,VARCHAR,0.0,WH-RAK,Warehouse key,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,warehouse_name,VARCHAR,0.0,Ras Al Khor factory store,Warehouse,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,qty_on_hand,BIGINT,0.0,16,Quantity on hand,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,qty_reserved,BIGINT,0.0,4,Quantity reserved for orders,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,reorder_level,BIGINT,0.0,8,Reorder level,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,avg_monthly_usage,DOUBLE,0.0,8.6,Average monthly usage (last 6 months),Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,last_receipt_date,DATE,0.0,2026-08-20,Last goods receipt,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,snapshot_date,DATE,0.0,2026-11-30,Snapshot date,Synthetic or mixed (see is_synthetic)
+erp_stock_on_hand,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+erp_purchase_order,po_id,VARCHAR,0.0,PO00001,Purchase order key,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,supplier,VARCHAR,0.0,Schneider,Supplier brand,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,item_code,VARCHAR,0.0,LC-KNX-PS640,Item key in the item master,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,qty,BIGINT,0.0,259,Quantity,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,unit_cost_aed,"DECIMAL(18,2)",0.0,472.5,Unit cost (AED),Synthetic or mixed (see is_synthetic)
+erp_purchase_order,order_date,DATE,0.0,2026-05-16,Order date,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,eta_date,DATE,0.0,2026-06-29,Expected arrival,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,received_date,DATE,6.8,2026-06-28,Date received,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,status,VARCHAR,0.0,Received,Workflow status,Synthetic or mixed (see is_synthetic)
+erp_purchase_order,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+ptl_partner,partner_id,VARCHAR,0.0,PT001,Partner key,Synthetic or mixed (see is_synthetic)
+ptl_partner,partner_name,VARCHAR,0.0,Partner KSA-01,Placeholder partner name,Synthetic or mixed (see is_synthetic)
+ptl_partner,country,VARCHAR,0.0,KSA,Country,Synthetic or mixed (see is_synthetic)
+ptl_partner,partner_type,VARCHAR,0.0,MEP Contractor,"Reseller, contractor or distributor",Synthetic or mixed (see is_synthetic)
+ptl_partner,onboarded_date,DATE,0.0,2023-02-23,Partner since,Synthetic or mixed (see is_synthetic)
+ptl_partner,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+ptl_request,request_id,VARCHAR,0.0,PRQ00001,Partner request key,Synthetic or mixed (see is_synthetic)
+ptl_request,partner_id,VARCHAR,0.0,PT023,Partner key,Synthetic or mixed (see is_synthetic)
+ptl_request,received_at,TIMESTAMP(0),0.0,2025-12-16T17:02,Received timestamp,Synthetic or mixed (see is_synthetic)
+ptl_request,channel,VARCHAR,0.0,Portal,Portal or email,Synthetic or mixed (see is_synthetic)
+ptl_request,country,VARCHAR,0.0,Kenya,Country,Synthetic or mixed (see is_synthetic)
+ptl_request,scope,VARCHAR,0.0,HVAC air outlets,Product scope of the request or quotation,Synthetic or mixed (see is_synthetic)
+ptl_request,attachments,BIGINT,0.0,5,Files attached,Synthetic or mixed (see is_synthetic)
+ptl_request,fields_missing_count,BIGINT,0.0,0,Required fields missing on arrival,Synthetic or mixed (see is_synthetic)
+ptl_request,completeness_pct,DOUBLE,0.0,100.0,Share of required fields present (%),Synthetic or mixed (see is_synthetic)
+ptl_request,first_response_hours,DOUBLE,0.0,28.4,Hours to first reply,Synthetic or mixed (see is_synthetic)
+ptl_request,info_request_cycles,BIGINT,0.0,0,Times Beta had to ask for more information,Synthetic or mixed (see is_synthetic)
+ptl_request,days_to_quote,DOUBLE,0.6,5.2,Days from request to quotation,Synthetic or mixed (see is_synthetic)
+ptl_request,status,VARCHAR,0.0,Quoted,Workflow status,Synthetic or mixed (see is_synthetic)
+ptl_request,handled_by,VARCHAR,0.0,Sales Rep 06,Desk or rep handling it,Synthetic or mixed (see is_synthetic)
+ptl_request,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+ptl_request_missing_field,request_id,VARCHAR,0.0,PRQ00004,Partner request key,Synthetic or mixed (see is_synthetic)
+ptl_request_missing_field,missing_field,VARCHAR,0.0,Airflow per outlet,Required field that was missing,Synthetic or mixed (see is_synthetic)
+dsg_rule,rule_id,VARCHAR,0.0,CORR-01,Placement rule applied,Synthetic or mixed (see is_synthetic)
+dsg_rule,applies_to,VARCHAR,0.0,Corridor,Space type the rule covers,Synthetic or mixed (see is_synthetic)
+dsg_rule,detector,VARCHAR,0.0,P,"Detector type placed (P, C, HB)",Synthetic or mixed (see is_synthetic)
+dsg_rule,formula,VARCHAR,0.0,"n = ceil(L / (2*sqrt(R^2 - (w/2)^2))), evenly spaced on the ",How the count is worked out,Synthetic or mixed (see is_synthetic)
+dsg_rule,parameters,VARCHAR,0.0,"{""coverage_diameter_m"": 8}",Rule parameters (JSON),Synthetic or mixed (see is_synthetic)
+dsg_rule,status,VARCHAR,0.0,Draft - confirm with Beta,Workflow status,Synthetic or mixed (see is_synthetic)
+dsg_drawing,drawing_id,VARCHAR,0.0,DWG-0001,Drawing key,Synthetic or mixed (see is_synthetic)
+dsg_drawing,project_id,VARCHAR,0.0,SP-01,"Project key (SP-* = Beta sample pack, PR* = fictional project)",Synthetic or mixed (see is_synthetic)
+dsg_drawing,file_name,VARCHAR,0.0,Sensor layout original qty.dwg,File name,Synthetic or mixed (see is_synthetic)
+dsg_drawing,discipline,VARCHAR,0.0,Electrical - lighting,Discipline,Synthetic or mixed (see is_synthetic)
+dsg_drawing,level_type,VARCHAR,0.0,Typical,"Typical, Amenity, Roof, Basement or Podium",Synthetic or mixed (see is_synthetic)
+dsg_drawing,level_name,VARCHAR,0.0,Typical floor 7th (consultant original),Level,Synthetic or mixed (see is_synthetic)
+dsg_drawing,author,VARCHAR,0.0,Consultant,Consultant or Beta,Synthetic or mixed (see is_synthetic)
+dsg_drawing,file_format,VARCHAR,0.0,DWG (AutoCAD 2018) + PDF,File format,Synthetic or mixed (see is_synthetic)
+dsg_drawing,received_date,DATE,0.0,2026-10-28,Date received,Synthetic or mixed (see is_synthetic)
+dsg_drawing,status,VARCHAR,0.0,Approved,Workflow status,Synthetic or mixed (see is_synthetic)
+dsg_drawing,devices_detected,BIGINT,0.9,100.0,Device blocks read from the drawing,Synthetic or mixed (see is_synthetic)
+dsg_drawing,is_sample_pack,BOOLEAN,0.0,True,True for drawings or projects from Beta's own sample packs,Synthetic or mixed (see is_synthetic)
+dsg_space,space_id,VARCHAR,0.0,SPC000001,Space key,Synthetic or mixed (see is_synthetic)
+dsg_space,drawing_id,VARCHAR,0.0,DWG-0001,Drawing key,Synthetic or mixed (see is_synthetic)
+dsg_space,space_type,VARCHAR,0.0,Corridor,"Corridor, lobby, stair, room or car park zone",Synthetic or mixed (see is_synthetic)
+dsg_space,length_m,DOUBLE,0.0,37.59,Length (m),Synthetic or mixed (see is_synthetic)
+dsg_space,width_m,DOUBLE,0.0,1.88,Width (m),Synthetic or mixed (see is_synthetic)
+dsg_space,area_m2,DOUBLE,0.0,70.6,Area (m2),Synthetic or mixed (see is_synthetic)
+dsg_space,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+dsg_detected_device,device_id,VARCHAR,0.0,DEV0000001,Device key,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,drawing_id,VARCHAR,0.0,DWG-0001,Drawing key,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,space_id,VARCHAR,0.0,SPC000001,Space key,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,device_class,VARCHAR,0.0,Luminaire - downlight,Device type,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,block_name,VARCHAR,0.0,LT-DL,CAD block name,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,x_m,DOUBLE,0.0,34.73,X position in metres from the space origin,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,y_m,DOUBLE,0.0,0.04,Y position in metres from the space origin,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,layer,VARCHAR,0.0,E-LIGHTING,CAD layer,Synthetic or mixed (see is_synthetic)
+dsg_detected_device,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,proposal_id,VARCHAR,0.0,LAY00001,Layout proposal key,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,drawing_id,VARCHAR,0.0,DWG-0001,Drawing key,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,version,BIGINT,0.0,1,Layout version,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,rule_set,VARCHAR,0.0,DRAFT-2026-12,Rule set version,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,coverage_diameter_m,BIGINT,0.0,8,Detector coverage diameter used (m),Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,ai_presence_P,BIGINT,0.0,9,Presence detectors proposed,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,ai_stair_C,BIGINT,0.0,2,Stair (type C) detectors proposed,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,ai_highbay_HB,BIGINT,0.0,0,High-bay detectors proposed,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,engineer_final_P,BIGINT,0.0,9,Presence detectors after engineer review,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,engineer_final_C,BIGINT,0.0,2,Stair detectors after review,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,engineer_final_HB,BIGINT,0.0,0,High-bay detectors after review,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,edits_count,BIGINT,0.0,0,Edits the engineer made,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,coverage_pct,DOUBLE,0.0,99.3,Share of floor area covered (%),Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,proposed_at,TIMESTAMP(0),0.0,2026-10-28T00:08,When the layout was proposed,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,approved_at,TIMESTAMP(0),0.0,2026-10-28T08:41,When it was approved,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,approved_by,VARCHAR,0.0,Design engineer,Approver role,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,scenario,VARCHAR,0.0,sample_pack_result,baseline = manual history; pov_simulated = simulated proof-of-value run; sample_pack_result = real result on Beta's sample,Synthetic or mixed (see is_synthetic)
+dsg_layout_proposal,is_synthetic,BOOLEAN,0.0,False,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,placement_id,VARCHAR,0.0,PLC0000001,Placement key,Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,proposal_id,VARCHAR,0.0,LAY00001,Layout proposal key,Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,detector_type,VARCHAR,0.0,P,"P, C or HB",Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,item_code,VARCHAR,0.0,LC-PD360-8M,Item key in the item master,Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,space_id,VARCHAR,0.0,SPC000001,Space key,Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,rule_id,VARCHAR,0.0,CORR-01,Placement rule applied,Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,x_m,DOUBLE,0.0,0.0,X position in metres from the space origin,Synthetic or mixed (see is_synthetic)
+dsg_sensor_placement,y_m,DOUBLE,0.0,0.0,Y position in metres from the space origin,Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,project_id,VARCHAR,0.0,SP-01,"Project key (SP-* = Beta sample pack, PR* = fictional project)",Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,floor_group,VARCHAR,0.0,4TH-6TH,Floor group as in Beta's SCH tab,Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,floors_in_group,BIGINT,0.0,3,Floors in the group,Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,light_sensor,BIGINT,0.0,0,Light sensors,Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,corridor_lobby_P,BIGINT,0.0,18,Corridor and lobby presence detectors (P),Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,stair_C,BIGINT,0.0,8,Stair detectors (C),Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,garbage_P,BIGINT,0.0,3,Garbage room detectors (P),Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,gym_toilet_P,BIGINT,0.0,2,Gym and toilet detectors (P),Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,highbay_HB,BIGINT,0.0,0,High-bay detectors (car park),Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,source,VARCHAR,0.0,Beta SCH tab (real),Where the row came from,Synthetic or mixed (see is_synthetic)
+dsg_floor_schedule,is_synthetic,BOOLEAN,0.0,False,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+sel_selection_line,selection_line_id,VARCHAR,0.0,SEL3-00001,Selection line key,Beta's file
+sel_selection_line,source,VARCHAR,0.0,Specimen 3,Where the row came from,Beta's file
+sel_selection_line,project_ref,VARCHAR,0.0,SP-07,Project key of the sample pack,Beta's file
+sel_selection_line,level,VARCHAR,0.0,B2,Building level (sheet name in the specimen),Beta's file
+sel_selection_line,line_no,BIGINT,0.0,1,Line number within its document,Beta's file
+sel_selection_line,fcu_ref,VARCHAR,0.0,-,Fan coil unit reference,Beta's file
+sel_selection_line,location,VARCHAR,0.0,B2-/lift lobby,Room or area,Beta's file
+sel_selection_line,consultant_type,VARCHAR,0.0,SLBG,Outlet type as written by the consultant,Beta's file
+sel_selection_line,specified_size,VARCHAR,0.0,1500x100,Size as specified by the consultant,Beta's file
+sel_selection_line,qty,BIGINT,0.1,5.0,Quantity,Beta's file
+sel_selection_line,airflow_lps,DOUBLE,0.0,52.0,Airflow in litres per second,Beta's file
+sel_selection_line,beta_model,VARCHAR,0.0,SLRB16,Beta model selected,Beta's file
+sel_selection_line,velocity_ms,DOUBLE,0.9,0.35,Face or neck velocity (m/s),Beta's file
+sel_selection_line,nc_text,VARCHAR,0.9,<15,Noise criteria as printed (<15 kept as text),Beta's file
+sel_selection_line,nc,BIGINT,0.9,15.0,Noise criteria value (<15 stored as 15),Beta's file
+sel_selection_line,pressure_drop_pa,DOUBLE,4.2,0.0,Pressure drop (Pa),Beta's file
+sel_selection_line,acoustic_limit,VARCHAR,0.0,NR 35-38,Project acoustic limit (NR band),Beta's file
+sel_selection_line,nr_upper,BIGINT,0.0,38,Upper NR value used for the check,Beta's file
+sel_selection_line,basis,VARCHAR,0.0,Existing Catalogue Basis,Selection basis or discharge pattern,Beta's file
+sel_selection_line,proposed_size,VARCHAR,97.4,225x225,"Larger size Beta proposed, if any",Beta's file
+sel_selection_line,proposed_velocity_ms,DOUBLE,97.4,2.11,Velocity at the proposed size,Beta's file
+sel_selection_line,proposed_nc,BIGINT,97.4,16.0,NC at the proposed size,Beta's file
+sel_selection_line,proposed_pressure_drop_pa,DOUBLE,97.4,13.2,Pressure drop at the proposed size,Beta's file
+sel_selection_line,meets_acoustic_limit,BOOLEAN,0.9,True,NC within the NR limit at the specified size,Beta's file
+sel_selection_line,resized,BOOLEAN,0.0,False,Beta proposed a different size,Beta's file
+sel_outlet_schedule,schedule_line_id,VARCHAR,0.0,SEL1-00001,Schedule line key,Beta's file
+sel_outlet_schedule,source,VARCHAR,0.0,Specimen 1,Where the row came from,Beta's file
+sel_outlet_schedule,project_ref,VARCHAR,0.0,SP-05,Project key of the sample pack,Beta's file
+sel_outlet_schedule,sheet,VARCHAR,0.0,LEVEL-09-12,Sheet in specimen 1,Beta's file
+sel_outlet_schedule,section,VARCHAR,0.0,TOWER-B LEVEL-09 TYPICAL-12,Section heading,Beta's file
+sel_outlet_schedule,tower,VARCHAR,0.0,B,Tower,Beta's file
+sel_outlet_schedule,line_no,BIGINT,0.0,1,Line number within its document,Beta's file
+sel_outlet_schedule,apartment,VARCHAR,0.0,3BR-TYP-A,Apartment type,Beta's file
+sel_outlet_schedule,equipment_ref,VARCHAR,0.0,FCU-TB-L09-03,Fan coil or AHU reference,Beta's file
+sel_outlet_schedule,area_served,VARCHAR,0.0,LIVING / DINING,Room served,Beta's file
+sel_outlet_schedule,beta_model,VARCHAR,0.0,SLRB12 / SLG12 (hidden frame),Beta model selected,Beta's file
+sel_outlet_schedule,duty,VARCHAR,0.0,SA+RA,"SA, RA, EA or combination",Beta's file
+sel_outlet_schedule,overall_len_mm,BIGINT,0.0,3550.0,Overall length or neck width (mm),Beta's file
+sel_outlet_schedule,neck_mm,BIGINT,1.6,100.0,"Neck height, width or diameter (mm)",Beta's file
+sel_outlet_schedule,supply_len_mm,BIGINT,25.1,1150.0,Supply length (mm),Beta's file
+sel_outlet_schedule,return_len_mm,BIGINT,25.1,1150.0,Return or extract length (mm),Beta's file
+sel_outlet_schedule,dummy_len_mm,BIGINT,25.1,1250.0,Dummy length (mm),Beta's file
+sel_outlet_schedule,airflow_lps,DOUBLE,0.0,187.0,Airflow in litres per second,Beta's file
+sel_outlet_schedule,qty,BIGINT,0.0,2.0,Quantity,Beta's file
+sel_request_line,request_line_id,VARCHAR,0.0,REQ2-00001,Request line key,Beta's file
+sel_request_line,source,VARCHAR,0.0,Specimen 2,Where the row came from,Beta's file
+sel_request_line,project_ref,VARCHAR,0.0,SP-06,Project key of the sample pack,Beta's file
+sel_request_line,excel_ref,VARCHAR,0.0,5 / 48,Reference in the consultant's sheet,Beta's file
+sel_request_line,location,VARCHAR,0.0,1ST FLOOR CORRIDOR & LOBBYS,Room or area,Beta's file
+sel_request_line,consultant_type,VARCHAR,0.0,SLD/R (2-SLOT),Outlet type as written by the consultant,Beta's file
+sel_request_line,specified_size,VARCHAR,0.0,1.5m-2 slot-25mm,Size as specified by the consultant,Beta's file
+sel_request_line,airflow_lps_each,BIGINT,0.0,95.0,Airflow per outlet (L/s),Beta's file
+sel_request_line,qty,BIGINT,0.0,34.0,Quantity,Beta's file
+sel_request_line,ral_zone,VARCHAR,0.0,9016 / BOH,RAL colour and zone (FOH/BOH),Beta's file
+sel_model_map,consultant_type,VARCHAR,0.0,RD,Outlet type as written by the consultant,Beta's file
+sel_model_map,beta_model,VARCHAR,0.0,RAD,Beta model selected,Beta's file
+sel_model_map,lines,BIGINT,0.0,22,Selection lines with this mapping,Beta's file
+sel_model_map,share_of_type,BIGINT,0.0,1.0,Share of that consultant type mapped to this model,Beta's file
+ast_user,user_id,VARCHAR,0.0,U001,Assistant user key,Synthetic or mixed (see is_synthetic)
+ast_user,role,VARCHAR,0.0,Sales,User role,Synthetic or mixed (see is_synthetic)
+ast_user,display_name,VARCHAR,0.0,Sales user 1,Placeholder name,Synthetic or mixed (see is_synthetic)
+ast_user,can_see_margin,BOOLEAN,0.0,False,May see cost and margin,Synthetic or mixed (see is_synthetic)
+ast_user,can_see_all_customers,BOOLEAN,0.0,False,"May see all customers, not only own",Synthetic or mixed (see is_synthetic)
+ast_user,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+ast_question_bank,question_id,VARCHAR,0.0,QB01,Benchmark question key,Synthetic or mixed (see is_synthetic)
+ast_question_bank,primary_role,VARCHAR,0.0,Sales,Role that asks it most,Synthetic or mixed (see is_synthetic)
+ast_question_bank,question,VARCHAR,0.0,"Which quotations above AED 100,000 are waiting for approval?",Question in plain English,Synthetic or mixed (see is_synthetic)
+ast_question_bank,main_table,VARCHAR,0.0,erp_quotation_header,Main table that answers it,Synthetic or mixed (see is_synthetic)
+ast_question_bank,logic,VARCHAR,0.0,status = 'Pending approval' AND total_value_aed > 100000,Filter or logic used,Synthetic or mixed (see is_synthetic)
+ast_query_log,query_id,VARCHAR,0.0,QRY000001,Query key,Synthetic or mixed (see is_synthetic)
+ast_query_log,asked_at,TIMESTAMP(0),0.0,2026-11-25T16:40:50,Timestamp,Synthetic or mixed (see is_synthetic)
+ast_query_log,user_id,VARCHAR,0.0,U022,Assistant user key,Synthetic or mixed (see is_synthetic)
+ast_query_log,role,VARCHAR,0.0,Store,User role,Synthetic or mixed (see is_synthetic)
+ast_query_log,question_id,VARCHAR,0.0,QB10,Benchmark question key,Synthetic or mixed (see is_synthetic)
+ast_query_log,question_text,VARCHAR,0.0,Which items are below reorder level?,Question asked,Synthetic or mixed (see is_synthetic)
+ast_query_log,answered,BOOLEAN,0.0,True,Answer returned,Synthetic or mixed (see is_synthetic)
+ast_query_log,blocked_by_access_rule,BOOLEAN,0.0,False,Refused because of the user's role,Synthetic or mixed (see is_synthetic)
+ast_query_log,latency_ms,BIGINT,0.0,1724,Response time (ms),Synthetic or mixed (see is_synthetic)
+ast_query_log,rows_returned,BIGINT,0.0,4,Rows behind the answer,Synthetic or mixed (see is_synthetic)
+ast_query_log,feedback,VARCHAR,0.0,none,User feedback,Synthetic or mixed (see is_synthetic)
+ast_query_log,scenario,VARCHAR,0.0,pov_simulated,baseline = manual history; pov_simulated = simulated proof-of-value run; sample_pack_result = real result on Beta's sample,Synthetic or mixed (see is_synthetic)
+ast_query_log,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+ops_ai_run,run_id,VARCHAR,0.0,RUN000001,Run key,Synthetic or mixed (see is_synthetic)
+ops_ai_run,use_case,VARCHAR,0.0,1A Sensor layout,Use case,Synthetic or mixed (see is_synthetic)
+ops_ai_run,reference_id,VARCHAR,0.0,LAY00001,"Drawing, level, quotation or request the run worked on",Synthetic or mixed (see is_synthetic)
+ops_ai_run,started_at,TIMESTAMP(0),0.0,2026-11-27T09:03:04,Start timestamp,Synthetic or mixed (see is_synthetic)
+ops_ai_run,duration_seconds,BIGINT,0.0,176,Run time in seconds,Synthetic or mixed (see is_synthetic)
+ops_ai_run,manual_baseline_minutes,BIGINT,0.0,110,Estimated minutes for the same task by hand,Synthetic or mixed (see is_synthetic)
+ops_ai_run,outcome,VARCHAR,0.0,Accepted,"Accepted, edited or routed",Synthetic or mixed (see is_synthetic)
+ops_ai_run,llm_model,VARCHAR,0.0,Qwen family via ModelArts Studio MaaS (assumed),Language model used,Synthetic or mixed (see is_synthetic)
+ops_ai_run,tokens_in,BIGINT,0.0,39250,Input tokens,Synthetic or mixed (see is_synthetic)
+ops_ai_run,tokens_out,BIGINT,0.0,2924,Output tokens,Synthetic or mixed (see is_synthetic)
+ops_ai_run,scenario,VARCHAR,0.0,pov_simulated,baseline = manual history; pov_simulated = simulated proof-of-value run; sample_pack_result = real result on Beta's sample,Synthetic or mixed (see is_synthetic)
+ops_ai_run,is_synthetic,BOOLEAN,0.0,True,"True when the row is generated demo data, false when it comes from Beta's files",Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,job_name,VARCHAR,0.0,nifi_ingest_erp_extract,Pipeline job,Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,layer,VARCHAR,0.0,bronze,Medallion layer,Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,started_at,TIMESTAMP(0),0.0,2026-11-09T02:25,Start timestamp,Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,duration_seconds,BIGINT,0.0,126,Run time in seconds,Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,rows_written,BIGINT,0.0,9542,Rows written,Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,status,VARCHAR,0.0,Succeeded,Workflow status,Synthetic or mixed (see is_synthetic)
+ops_pipeline_run,scenario,VARCHAR,0.0,pov_simulated,baseline = manual history; pov_simulated = simulated proof-of-value run; sample_pack_result = real result on Beta's sample,Synthetic or mixed (see is_synthetic)
+ops_dq_result,table_name,VARCHAR,0.0,erp_quotation_header,Table checked,Synthetic or mixed (see is_synthetic)
+ops_dq_result,rule,VARCHAR,0.0,quote_id unique,Data quality rule,Synthetic or mixed (see is_synthetic)
+ops_dq_result,checked_at,TIMESTAMP(0),0.0,2026-12-04T02:40,Check timestamp,Synthetic or mixed (see is_synthetic)
+ops_dq_result,rows_checked,BIGINT,0.0,437,Rows checked,Synthetic or mixed (see is_synthetic)
+ops_dq_result,pass_rate_pct,DOUBLE,0.0,99.47,Rows passing (%),Synthetic or mixed (see is_synthetic)

@@ -1,0 +1,13 @@
+table_name,rule,checked_at,rows_checked,pass_rate_pct
+erp_quotation_header,quote_id unique,2026-12-04T02:40,437,99.47
+erp_quotation_header,total_value_aed = sum(lines) + tc_allowance,2026-12-04T02:40,437,99.98
+erp_quotation_line,item_code exists in item master,2026-12-04T02:40,4956,99.65
+erp_item_master,list_price_aed > std_cost_aed,2026-12-04T02:40,130,98.85
+erp_invoice,due_date >= invoice_date,2026-12-04T02:40,210,99.63
+erp_stock_on_hand,qty_reserved <= qty_on_hand,2026-12-04T02:40,238,99.86
+dsg_layout_proposal,every drawing has at most one approved layout,2026-12-04T02:40,109,100.0
+dsg_detected_device,device inside a known space,2026-12-04T02:40,20510,99.13
+sel_selection_line,airflow_lps > 0,2026-12-04T02:40,1974,99.94
+sel_selection_line,beta_model in item master families,2026-12-04T02:40,1974,98.7
+ptl_request,received_at not in future,2026-12-04T02:40,330,99.83
+ast_query_log,role matches user,2026-12-04T02:40,1150,99.14

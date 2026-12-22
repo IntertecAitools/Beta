@@ -1,0 +1,31 @@
+user_id,role,display_name,can_see_margin,can_see_all_customers,is_synthetic
+U001,Sales,Sales user 1,False,False,True
+U002,Sales,Sales user 2,False,False,True
+U003,Sales,Sales user 3,False,False,True
+U004,Sales,Sales user 4,False,False,True
+U005,Sales,Sales user 5,False,False,True
+U006,Sales,Sales user 6,False,False,True
+U007,Sales,Sales user 7,False,False,True
+U008,Sales,Sales user 8,False,False,True
+U009,Sales,Sales user 9,False,False,True
+U010,Estimation,Estimation user 1,True,True,True
+U011,Estimation,Estimation user 2,True,True,True
+U012,Estimation,Estimation user 3,True,True,True
+U013,Estimation,Estimation user 4,True,True,True
+U014,Estimation,Estimation user 5,True,True,True
+U015,Finance,Finance user 1,True,True,True
+U016,Finance,Finance user 2,True,True,True
+U017,Finance,Finance user 3,True,True,True
+U018,Finance,Finance user 4,True,True,True
+U019,Management,Management user 1,True,True,True
+U020,Management,Management user 2,True,True,True
+U021,Management,Management user 3,True,True,True
+U022,Store,Store user 1,False,True,True
+U023,Store,Store user 2,False,True,True
+U024,Store,Store user 3,False,True,True
+U025,Partner desk,Partner desk user 1,False,False,True
+U026,Partner desk,Partner desk user 2,False,False,True
+U027,Procurement,Procurement user 1,False,True,True
+U028,Procurement,Procurement user 2,False,True,True
+U029,Design,Design user 1,False,True,True
+U030,Design,Design user 2,False,True,True

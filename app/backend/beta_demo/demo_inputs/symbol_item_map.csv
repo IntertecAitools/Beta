@@ -1,0 +1,8 @@
+symbol,item_code,qty_per_symbol,status,note
+PD,LC-PD360-8M,1,proposed,KNX presence detector 360 deg 8 m (legend PD)
+HB,LC-HB360-10M,1,proposed,High-bay presence detector (legend HB)
+MS,LC-ESY-MD-SA,1,proposed,Motion sensor (legend MS): standalone motion sensor
+KP,LC-PB4G,1,proposed,Keypad (legend KP): 4G push button
+KP,LC-FR1G,1,proposed,Keypad frame
+LC,LC-KNX-ACT8,1,proposed,Lighting control module (legend LC): KNX switch actuator 8 channel
+LCP,LC-LCP-IP65,1,proposed,Lighting control panel (legend LCP)

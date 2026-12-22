@@ -1,0 +1,7 @@
+sch_column,description,detector_family,item_code,mapping,spare_applies,basis
+light_sensor,Light sensor (landscape),sensor,LC-BRT-TMP,INT-04,yes,"Decision Q5 (D-05); to confirm with Beta"
+corridor_lobby_P,Corridor and lobby presence detectors (type P),P+C,LC-PD360-8M,INT-05,yes,"Item master description 'type P+C'; decision Q5"
+stair_C,Stair detectors (type C),P+C,LC-PD360-8M,INT-05,yes,"Item master description 'type P+C'; meaning of type C is BRD Q2"
+garbage_P,Garbage room presence detectors (type P),P+C,LC-PD360-8M,INT-05,yes,"Item master description 'type P+C'; decision Q5"
+gym_toilet_P,Gym and toilet presence detectors (type P),P+C,LC-PD360-8M,INT-05,yes,"Item master description 'type P+C'; decision Q5"
+highbay_HB,High-bay presence detectors (car park),HB,LC-HB360-10M,INT-12,yes,"Item master description 'High Bay Presence Detector'; whether spare applies to high-bay and basement/podium rows is open (BRD Q4)"

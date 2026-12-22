@@ -1,0 +1,8 @@
+rule_id,applies_to,detector,formula,parameters,status
+CORR-01,Corridor,P,"n = ceil(L / (2*sqrt(R^2 - (w/2)^2))), evenly spaced on the centre line","{""coverage_diameter_m"": 8}",Draft - confirm with Beta
+LOBBY-01,Lift lobby / service lobby,P,add detectors until every 0.5 m grid point is within R and in sight,"{""coverage_diameter_m"": 8, ""grid_m"": 0.5}",Draft - confirm with Beta
+ROOM-01,"Enclosed room (garbage, gym, toilet)",P,cover the room on its own; walls block detection,"{""coverage_diameter_m"": 8}",Draft - confirm with Beta
+STAIR-01,Stair,C,one type C detector per stair per floor,{},Draft - confirm with Beta
+CARPARK-01,Car park zone / drive aisle,HB,"n = ceil(area / A), A = floor area one high-bay detector covers, mounted on the aisle centre line","{""coverage_diameter_m"": 10, ""area_per_detector_m2"": 100}",Draft - calibrate on Beta's car park drawings
+RAMP-01,Ramp,HB,"one high-bay detector per 25 m of ramp length, minimum 1","{""spacing_m"": 25}",Draft - confirm with Beta
+TECH-EXCL,"Technical rooms (electrical, telecom, plumbing)",-,no detector,{},Draft - confirm with Beta

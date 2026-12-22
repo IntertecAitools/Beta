@@ -1,0 +1,7 @@
+setting,value,class,costing_field,source
+margin_pct,0.15,beta_data,Margin %,"costing_fields.csv 'Default 15% (sample)'; BRD use case 3: '15% margin on price'"
+tc_allowance_aed,40000,beta_data,T&C allowance,"costing_fields.csv '40,000 on the sample; rule to confirm with Beta'"
+vat_pct,0.05,stand_in,VAT,"costing_fields.csv '5% UAE VAT where applicable'"
+vat_enabled,no,stand_in,VAT,"Off by default; VAT is shown separately and excluded from the approval value (INT-06)"
+currency,AED,stand_in,Currency,"costing_fields.csv 'AED assumed until Beta confirms' (BRD Q5)"
+spare_pct,0.05,beta_data,Quantity,"BRD FR-2-03: 'default 5%, rounded up per column'"

@@ -1,0 +1,10 @@
+item,proposed_limit,evidence,note
+One DWG file,50 MB,Beta's samples: largest DWG 9.26 MB,About 5 times the largest sample
+One PDF file,90 MB,Largest sample PDF 1.59 MB; 80 to 90 MB suggested in the meeting,Covers scanned A0 sheets
+One schedule (Excel or CSV),20 MB,Specimen schedules are well under 1 MB,
+One building set in a single upload,500 MB and up to 80 files,One drawing per level; a 60-level tower fits,Zip or multi-select
+One upload session,800 MB,Upper figure discussed in the meeting,Larger sets go in two sessions
+Transfer method,"Resumable, 8 MB chunks, background",Meeting: uploads must run in the background,"A dropped line resumes, not restarts"
+Bandwidth use,Up to 50% of the line by default,Meeting: a 5 GB upload would choke a shared internet line,"500 MB takes about 3.3 min on a 20 Mbit/s line at full speed, about 6.7 min at 50%"
+Parallel uploads per user,2,Keeps the line usable for others,
+Retention of uploaded originals,Per Beta policy; 12 months suggested,Originals stay in the bronze zone,

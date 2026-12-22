@@ -1,0 +1,18 @@
+symbol,description,building_total_both_sheets
+BL,LED bollard 700 mm,0
+BT,"LED batten 1200 mm, 36 W, IP65",89
+BT-EM,LED batten 1200 mm with 3 h emergency,19
+DL,"LED downlight 12 W, 3000 K",88
+DL-EM,LED downlight 12 W with 3 h emergency battery,13
+DL-IP,"LED downlight 10 W, IP65 (wet areas)",13
+EX,"Exit sign, LED, maintained, 3 h",9
+HB,"KNX high-bay presence detector, 10 m",22
+KP,"KNX keypad, 4 buttons",3
+LC,Lighting control module (KNX switch actuator),5
+LCP,Lighting control panel,2
+LP,"Linear LED profile 1200 mm, 18 W/m",14
+MS,"Motion sensor, ceiling PIR 360 deg",13
+PD,"KNX presence detector 360 deg, 8 m",5
+SW1,"Light switch, 1 gang",31
+SW2,"Light switch, 2 gang",10
+WL,"LED wall light 8 W, IP54",10

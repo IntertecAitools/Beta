@@ -1,0 +1,96 @@
+project_id,project_name,project_type,floors,basements,podiums,city,country,consultant,mep_customer_id,stage,start_date,is_sample_pack,is_synthetic
+SP-01,"Sample tower B+G+3P+41 (Beta sample pack, Oct 2026)",Residential tower,41,1,3,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+SP-02,"Residential tower, basement 1 lighting E30-B1-00 (sample pack)",Residential tower,37,2,3,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+SP-03,"Residential building, basement B2 F109-ARG-DWG-EL-11000 (sample pack)",Residential tower,16,2,0,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+SP-04,Podium parking 2023006-SEC-DWG-POD-EL-1003 (sample pack),Mixed use,20,1,3,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+SP-05,"Air outlet selection, Tower B levels 09-14 (specimen 1)",Residential tower,14,0,0,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+SP-06,"Air outlet schedule, level 1 (specimen 2)",Residential tower,20,0,0,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+SP-07,"Air outlet selection, B2 to roof (specimen 3)",Residential tower,16,2,0,Dubai,UAE,(from Beta's sample pack),,Sample pack,2026-10-01,True,False
+PR0001,Saffron Heights,School,11,1,4,Dubai,UAE,Consultant E (fictional),C0024,Tender,2023-11-03,False,True
+PR0002,Coral Point,Hospital,9,2,3,Nairobi,Kenya,Consultant D (fictional),C0039,Execution,2024-02-01,False,True
+PR0003,Azure Park,Residential tower,49,3,0,Nairobi,Kenya,Consultant E (fictional),C0038,Execution,2023-11-29,False,True
+PR0004,Lumen Gardens,Villa community,6,0,0,Riyadh,KSA,Consultant A (fictional),C0005,Awarded,2025-08-13,False,True
+PR0005,Harbor Court,Residential tower,34,1,1,Abu Dhabi,UAE,Consultant B (fictional),C0021,Execution,2025-04-06,False,True
+PR0006,Juniper Residences,Residential tower,27,3,4,Dar es Salaam,Tanzania,Consultant E (fictional),C0040,Awarded,2026-07-22,False,True
+PR0007,Sable Square,Villa community,10,1,0,Abu Dhabi,UAE,Consultant B (fictional),C0036,Closed,2024-12-17,False,True
+PR0008,Ivory Terraces,Residential tower,27,0,4,Dubai,UAE,Consultant F (fictional),C0013,Awarded,2025-01-12,False,True
+PR0009,Onyx Tower,Mixed use,3,0,0,Muscat,Oman,Consultant B (fictional),C0056,Closed,2024-02-21,False,True
+PR0010,Topaz Plaza,Residential tower,52,2,0,Amman,Jordan,Consultant A (fictional),C0022,Tender,2025-03-02,False,True
+PR0011,Willow Vista,Villa community,2,0,0,Dubai,UAE,Consultant B (fictional),C0008,Execution,2024-11-20,False,True
+PR0012,Cedar Bay Villas,Residential tower,24,3,2,Sharjah,UAE,Consultant D (fictional),C0019,Execution,2023-12-05,False,True
+PR0013,Indigo Heights,Hospital,5,0,0,Amman,Jordan,Consultant B (fictional),C0003,Execution,2026-06-08,False,True
+PR0014,Amber Point,Office tower,26,2,0,Dubai,UAE,Consultant B (fictional),C0023,Awarded,2026-03-09,False,True
+PR0015,Halo Park,Office tower,41,3,1,Nairobi,Kenya,Consultant D (fictional),C0043,Awarded,2025-04-09,False,True
+PR0016,Meridian Gardens,Residential tower,38,0,1,Dubai,UAE,Consultant D (fictional),C0024,Awarded,2024-06-20,False,True
+PR0017,Basalt Court,Hotel,15,1,3,Nairobi,Kenya,Consultant F (fictional),C0039,Awarded,2024-09-24,False,True
+PR0018,Copper Residences,School,5,0,0,Dubai,UAE,Consultant E (fictional),C0053,Execution,2024-09-23,False,True
+PR0019,Opal Square,Residential tower,48,3,2,Abu Dhabi,UAE,Consultant F (fictional),C0055,Tender,2024-08-10,False,True
+PR0020,Granite Terraces,Residential tower,16,1,4,Kigali,Rwanda,Consultant D (fictional),C0035,Awarded,2026-02-02,False,True
+PR0021,Verdant Tower,Residential tower,23,2,1,Muscat,Oman,Consultant E (fictional),C0056,Tender,2023-08-05,False,True
+PR0022,Cobalt Plaza,Mall / retail,8,0,0,Muscat,Oman,Consultant D (fictional),C0056,Execution,2023-08-30,False,True
+PR0023,Pearl Vista,Residential tower,56,1,0,Lagos,Nigeria,Consultant B (fictional),C0002,Tender,2026-06-06,False,True
+PR0024,Falcon Bay Villas,Residential tower,43,1,1,Dubai,UAE,Consultant C (fictional),C0048,Execution,2025-09-30,False,True
+PR0025,Marsa Heights,Villa community,10,0,2,Kigali,Rwanda,Consultant E (fictional),C0037,Awarded,2026-04-22,False,True
+PR0026,Saffron Point Phase 2,Hospital,9,0,4,Dubai,UAE,Consultant D (fictional),C0012,Tender,2025-06-02,False,True
+PR0027,Coral Park Phase 2,Mixed use,2,0,0,Dubai,UAE,Consultant F (fictional),C0017,Awarded,2024-07-04,False,True
+PR0028,Azure Gardens Phase 2,Residential tower,35,0,2,Dar es Salaam,Tanzania,Consultant F (fictional),C0040,Closed,2025-11-07,False,True
+PR0029,Lumen Court Phase 2,Residential tower,16,2,4,Dubai,UAE,Consultant C (fictional),C0053,Execution,2026-02-13,False,True
+PR0030,Harbor Residences Phase 2,Villa community,6,0,0,Muscat,Oman,Consultant B (fictional),C0056,Closed,2023-11-10,False,True
+PR0031,Juniper Square Phase 2,Villa community,8,0,0,Abu Dhabi,UAE,Consultant D (fictional),C0014,Tender,2023-12-07,False,True
+PR0032,Sable Terraces Phase 2,Villa community,6,0,0,Dubai,UAE,Consultant E (fictional),C0024,Execution,2024-01-24,False,True
+PR0033,Ivory Tower Phase 2,Mall / retail,5,0,0,Amman,Jordan,Consultant E (fictional),C0054,Closed,2023-12-04,False,True
+PR0034,Onyx Plaza Phase 2,Mall / retail,10,1,2,Dubai,UAE,Consultant F (fictional),C0050,Tender,2024-03-07,False,True
+PR0035,Topaz Vista Phase 2,Villa community,3,0,0,Dubai,UAE,Consultant F (fictional),C0007,Execution,2026-02-18,False,True
+PR0036,Willow Bay Villas Phase 2,Mixed use,11,0,1,Riyadh,KSA,Consultant C (fictional),C0005,Execution,2026-03-17,False,True
+PR0037,Cedar Heights Phase 2,Residential tower,40,2,2,Lagos,Nigeria,Consultant B (fictional),C0002,Execution,2026-06-18,False,True
+PR0038,Indigo Point Phase 2,Mall / retail,2,0,0,Doha,Qatar,Consultant E (fictional),C0042,Execution,2025-05-10,False,True
+PR0039,Amber Park Phase 2,Residential tower,17,1,0,Amman,Jordan,Consultant C (fictional),C0022,Closed,2025-11-22,False,True
+PR0040,Halo Gardens Phase 2,School,11,1,1,Doha,Qatar,Consultant A (fictional),C0016,Execution,2024-05-19,False,True
+PR0041,Meridian Court Phase 2,Villa community,3,0,0,Dubai,UAE,Consultant D (fictional),C0006,Execution,2024-07-05,False,True
+PR0042,Basalt Residences Phase 2,Villa community,5,0,0,Dubai,UAE,Consultant C (fictional),C0048,Tender,2026-09-29,False,True
+PR0043,Copper Square Phase 2,Residential tower,38,2,4,Doha,Qatar,Consultant E (fictional),C0042,Execution,2024-06-27,False,True
+PR0044,Opal Terraces Phase 2,Office tower,38,0,2,Abu Dhabi,UAE,Consultant E (fictional),C0036,Closed,2026-06-15,False,True
+PR0045,Granite Tower Phase 2,School,7,0,0,Riyadh,KSA,Consultant B (fictional),C0004,Awarded,2026-07-27,False,True
+PR0046,Verdant Plaza Phase 2,Mixed use,5,0,0,Sharjah,UAE,Consultant F (fictional),C0041,Awarded,2024-05-10,False,True
+PR0047,Cobalt Vista Phase 2,School,9,1,4,Riyadh,KSA,Consultant E (fictional),C0005,Tender,2025-08-26,False,True
+PR0048,Pearl Bay Villas Phase 2,Hospital,3,0,0,Dubai,UAE,Consultant A (fictional),C0059,Awarded,2025-03-19,False,True
+PR0049,Falcon Heights Phase 2,Residential tower,46,1,2,Amman,Jordan,Consultant C (fictional),C0003,Execution,2024-07-07,False,True
+PR0050,Marsa Point Phase 2,Hospital,6,0,0,Dubai,UAE,Consultant A (fictional),C0051,Closed,2025-12-15,False,True
+PR0051,Saffron Park Phase 3,Office tower,21,1,1,Jeddah,KSA,Consultant F (fictional),C0010,Execution,2024-10-23,False,True
+PR0052,Coral Gardens Phase 3,Mall / retail,2,0,0,Dubai,UAE,Consultant A (fictional),C0052,Tender,2024-11-20,False,True
+PR0053,Azure Court Phase 3,Mall / retail,8,0,0,Riyadh,KSA,Consultant F (fictional),C0005,Closed,2024-05-09,False,True
+PR0054,Lumen Residences Phase 3,Residential tower,54,2,2,Abu Dhabi,UAE,Consultant D (fictional),C0036,Awarded,2026-05-24,False,True
+PR0055,Harbor Square Phase 3,Residential tower,23,1,3,Abu Dhabi,UAE,Consultant E (fictional),C0036,Execution,2025-10-19,False,True
+PR0056,Juniper Terraces Phase 3,Mixed use,10,2,0,Abu Dhabi,UAE,Consultant E (fictional),C0030,Awarded,2026-07-12,False,True
+PR0057,Sable Tower Phase 3,Hotel,57,3,3,Dubai,UAE,Consultant D (fictional),C0024,Execution,2025-06-15,False,True
+PR0058,Ivory Plaza Phase 3,Residential tower,25,2,3,Doha,Qatar,Consultant A (fictional),C0018,Closed,2023-12-22,False,True
+PR0059,Onyx Vista Phase 3,Hotel,44,2,0,Dubai,UAE,Consultant F (fictional),C0017,Tender,2023-10-25,False,True
+PR0060,Topaz Bay Villas Phase 3,Villa community,2,0,0,Nairobi,Kenya,Consultant D (fictional),C0038,Closed,2023-11-04,False,True
+PR0061,Willow Heights Phase 3,Mall / retail,4,0,0,Dubai,UAE,Consultant C (fictional),C0013,Awarded,2023-09-11,False,True
+PR0062,Cedar Point Phase 3,Office tower,27,3,0,Dubai,UAE,Consultant B (fictional),C0027,Closed,2023-12-15,False,True
+PR0063,Indigo Park Phase 3,Residential tower,49,2,1,Abu Dhabi,UAE,Consultant B (fictional),C0014,Closed,2024-12-16,False,True
+PR0064,Amber Gardens Phase 3,Office tower,20,3,2,Riyadh,KSA,Consultant D (fictional),C0004,Closed,2024-10-08,False,True
+PR0065,Halo Court Phase 3,Mall / retail,7,0,0,Dubai,UAE,Consultant C (fictional),C0013,Closed,2023-06-26,False,True
+PR0066,Meridian Residences Phase 3,Office tower,22,2,0,Abu Dhabi,UAE,Consultant F (fictional),C0015,Closed,2023-09-22,False,True
+PR0067,Basalt Square Phase 3,Hospital,8,0,0,Amman,Jordan,Consultant E (fictional),C0022,Closed,2025-05-10,False,True
+PR0068,Copper Terraces Phase 3,Villa community,9,3,1,Kigali,Rwanda,Consultant B (fictional),C0037,Execution,2023-08-07,False,True
+PR0069,Opal Tower Phase 3,Hospital,10,3,4,Sharjah,UAE,Consultant B (fictional),C0041,Execution,2025-06-09,False,True
+PR0070,Granite Plaza Phase 3,Hotel,20,1,3,Abu Dhabi,UAE,Consultant E (fictional),C0044,Tender,2026-08-18,False,True
+PR0071,Verdant Vista Phase 3,Residential tower,25,0,2,Dar es Salaam,Tanzania,Consultant F (fictional),C0040,Closed,2023-09-05,False,True
+PR0072,Cobalt Bay Villas Phase 3,Mixed use,6,0,0,Kigali,Rwanda,Consultant F (fictional),C0037,Execution,2025-10-13,False,True
+PR0073,Pearl Heights Phase 3,Hotel,20,1,1,Abu Dhabi,UAE,Consultant A (fictional),C0036,Closed,2025-09-01,False,True
+PR0074,Falcon Point Phase 3,Residential tower,48,0,2,Dubai,UAE,Consultant B (fictional),C0025,Tender,2025-05-03,False,True
+PR0075,Marsa Park Phase 3,School,5,0,0,Nairobi,Kenya,Consultant F (fictional),C0043,Execution,2025-01-27,False,True
+PR0076,Saffron Gardens Phase 4,Mall / retail,6,0,0,Dubai,UAE,Consultant F (fictional),C0008,Execution,2025-02-02,False,True
+PR0077,Coral Court Phase 4,Villa community,11,0,1,Dubai,UAE,Consultant F (fictional),C0032,Closed,2026-09-09,False,True
+PR0078,Azure Residences Phase 4,Mixed use,3,0,0,Muscat,Oman,Consultant F (fictional),C0056,Execution,2025-03-02,False,True
+PR0079,Lumen Square Phase 4,Hotel,37,0,1,Dar es Salaam,Tanzania,Consultant B (fictional),C0040,Closed,2026-03-22,False,True
+PR0080,Harbor Terraces Phase 4,Residential tower,36,3,2,Lagos,Nigeria,Consultant F (fictional),C0002,Awarded,2024-05-05,False,True
+PR0081,Juniper Tower Phase 4,Mixed use,10,1,3,Dar es Salaam,Tanzania,Consultant B (fictional),C0040,Execution,2025-11-23,False,True
+PR0082,Sable Plaza Phase 4,Residential tower,34,1,3,Dubai,UAE,Consultant C (fictional),C0024,Execution,2023-09-08,False,True
+PR0083,Ivory Vista Phase 4,Residential tower,24,3,2,Amman,Jordan,Consultant E (fictional),C0022,Execution,2025-07-28,False,True
+PR0084,Onyx Bay Villas Phase 4,Office tower,49,3,2,Abu Dhabi,UAE,Consultant F (fictional),C0036,Tender,2024-11-17,False,True
+PR0085,Topaz Heights Phase 4,Office tower,56,0,0,Dubai,UAE,Consultant C (fictional),C0025,Execution,2024-10-12,False,True
+PR0086,Willow Point Phase 4,Villa community,4,0,0,Riyadh,KSA,Consultant E (fictional),C0047,Execution,2026-03-20,False,True
+PR0087,Cedar Park Phase 4,Hospital,7,0,0,Nairobi,Kenya,Consultant F (fictional),C0043,Execution,2026-07-03,False,True
+PR0088,Indigo Gardens Phase 4,Villa community,10,0,4,Nairobi,Kenya,Consultant F (fictional),C0043,Closed,2024-12-21,False,True

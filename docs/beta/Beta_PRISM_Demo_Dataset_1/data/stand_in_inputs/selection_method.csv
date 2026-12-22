@@ -1,0 +1,7 @@
+step,rule,detail
+1,Nearest match,Pick the tested row of the chosen model and size whose airflow is closest to the duty point; report it as Tested if equal.
+2,Interpolation,"If the duty airflow lies between two tested airflows, interpolate each output separately and linearly: velocity, total pressure, each throw value, NC."
+3,Extrapolation above the range,"If the duty airflow is above the highest tested airflow, extend each output linearly from the last two tested points; label Extrapolated."
+4,Engineering scaling below the range,"If the airflow is below the lowest tested point or the size is not tested, scale by ratio (for example airflow per metre times length); label Estimated."
+5,Size suggestion,"Try sizes from small to large and return the smallest whose NC, velocity and pressure drop meet the user's limits."
+6,Labelling,"Every output carries its basis: Tested, Interpolated, Extrapolated or Estimated, so the engineer sees what is certified."

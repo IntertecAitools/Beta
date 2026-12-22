@@ -1,0 +1,166 @@
+/* Design tokens. The only place colours, fonts and sizes are defined; style.css uses these variables.
+ *
+ * docs/brand/ does not exist, so no Beta Industrial logo, colour or font is used or guessed.
+ * Layout follows the product owner's mockup (dark sidebar, one colour per use case, cards); no logo or photo from it,
+ * because none exists in docs/brand/. System fonts only (nothing is loaded from the network).
+ * Text pairs meet WCAG AA (4.5:1); app/backend/tests/test_fe_theme.py computes every pair listed there.
+ * Status colours (danger, warn, ok, info) and the data-class badge colours carry meaning, not branding.
+ */
+:root {
+  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+  --fs-base: 14px;
+  --fs-small: 12px;
+  --fs-xs: 11px;
+  --fs-h1: 22px;
+  --fs-h2: 16px;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.06), 0 4px 14px rgba(16, 24, 40, 0.07);
+  --radius-pill: 10px;
+
+  /* Neutrals */
+  --c-text: #1d2733;
+  --c-text-muted: #4f5d6b;
+  --c-bg: #f3f6fb;
+  --c-surface: #ffffff;
+  --c-surface-alt: #eef1f5;
+  --c-line: #dfe4ea;
+  --c-line-strong: #b6c2cf;
+  --c-chrome: #16243a;          /* sidebar */
+  --c-chrome-text: #ffffff;
+  --c-chrome-muted: #b8c6d9;
+  --c-chrome-chip: #24385a;
+  --c-chrome-line: #2b3d58;
+
+  /* Accent (navigation, links, primary buttons) */
+  --c-accent: #1d5bd0;
+  --c-accent-text: #ffffff;
+  --c-accent-soft: #e8effc;
+  --c-focus: #9cc0e8;
+
+  /* One colour per use case (cards and their Start buttons) */
+  --c-uc1a: #1d5bd0;  --c-uc1a-soft: #e8effc;
+  --c-uc1b: #12753c;  --c-uc1b-soft: #e5f4eb;
+  --c-uc2: #5b34c2;   --c-uc2-soft: #efeafb;
+  --c-uc3: #b93f0b;   --c-uc3-soft: #fdeee4;
+  --c-uc4: #0b6b77;   --c-uc4-soft: #e3f3f5;
+  --c-uc5: #8a2c6d;   --c-uc5-soft: #f7e8f2;
+
+  /* Sidebar (light, as the product owner's second mockup) */
+  --c-side-bg: #ffffff;
+  --c-side-text: #1d2733;
+  --c-side-muted: #4f5d6b;
+  --c-side-line: #dfe4ea;
+  --c-side-active-bg: #e8effc;
+  --c-side-active-text: #1a4fb5;
+  --c-hero-a: #eaf2ff;
+  --c-hero-b: #ffffff;
+  --c-glow: rgba(37, 99, 235, 0.18);
+  --c-wire: #2f6fd6;
+
+  /* Chart series: slots 1 and 2 of the validated reference palette (dataviz skill, light mode, white surface).
+     Orange is under 3:1 on white, so every chart that uses it carries a legend and a table view. */
+  --c-series-1: #257de0;
+  --c-series-2: #f47230;
+  --c-series-1-wash: rgba(37, 125, 224, 0.1);
+
+  /* Status */
+  --c-danger-text: #8a1f11;
+  --c-danger-bg: #fdecea;
+  --c-danger-line: #e7a29a;
+  --c-danger-strong: #b42318;
+  --c-warn-text: #6d5300;
+  --c-warn-bg: #fff8e1;
+  --c-warn-line: #e0c15a;
+  --c-ok-text: #1e5b2c;
+  --c-ok-bg: #e6f4ea;
+  --c-ok-line: #8cc79a;
+  --c-info-text: #1f4b85;
+  --c-info-bg: #e8f0fb;
+  --c-info-line: #95b4de;
+
+  /* Data-class badges (Beta-certified, Intertec-derived, Stand-in, Synthetic, ...) */
+  --c-cls-certified-text: #1e5b2c;   --c-cls-certified-bg: #e6f4ea;   --c-cls-certified-line: #8cc79a;
+  --c-cls-fromcert-text: #2f6b3c;    --c-cls-fromcert-bg: #f1f8f2;    --c-cls-fromcert-line: #b5d9bc;
+  --c-cls-betadata-text: #1f4b85;    --c-cls-betadata-bg: #e8f0fb;    --c-cls-betadata-line: #95b4de;
+  --c-cls-derived-text: #7a4a0c;     --c-cls-derived-bg: #fff1e0;     --c-cls-derived-line: #e8b06a;
+  --c-cls-standin-text: #4b3485;     --c-cls-standin-bg: #f1ecfa;     --c-cls-standin-line: #b9a5e0;
+  --c-cls-synthetic-text: #3d3d3d;   --c-cls-synthetic-bg: #f0f0f0;   --c-cls-synthetic-line: #a8a8a8;
+  --c-cls-illustr-text: #8a1f11;     --c-cls-illustr-bg: #fdecea;     --c-cls-illustr-line: #e7a29a;
+  --c-cls-default-text: #6d5300;     --c-cls-default-bg: #fff8e1;     --c-cls-default-line: #e0c15a;
+
+  /* Illustrative SCH rows */
+  --c-illustr-row-bg: #fdf3ef;
+  --c-illustr-row-text: #5e4034;
+}
+
+/* Dark theme (the switch in the top bar). Same token names; text pairs checked by test_fe_theme.py too.
+   Chart series use the reference palette's dark-mode slots 1 and 2. */
+/* Landing page: always dark (product owner's mockup) */
+:root {
+  --l-bg: #070b10; --l-text: #eef2f6; --l-muted: #9aa8b6; --l-blue: #3d8bfd; --l-line: #1c2631; --l-panel: #0d141c;
+  --l-glow: #0f2238; --l-on-blue: #ffffff; --l-cta: #2563eb; --l-wire: #6fb1ff; --l-wire-glow: #2f7de0;
+  --shadow-float: 0 8px 24px rgba(29, 91, 208, 0.35);
+  --l-nav-bg: #ffffff; --l-nav-text: #1f2937; --l-nav-cta: #0b0f14; --l-nav-cta-text: #ffffff;
+  --l-field: #0a1424; --l-field-line: #26364f; --l-error: #ffb4a9; --l-error-bg: #3a1612;
+  --c-nt-review-bg: #e8efff; --c-nt-review-text: #1a4fb5;
+  --c-nt-ok-bg: #e3f6e9; --c-nt-ok-text: #17663a;
+  --c-nt-bad-bg: #fde8e6; --c-nt-bad-text: #a2281d;
+  --c-nt-count: #e5484d; --c-nt-count-text: #ffffff;
+  --shadow-pop: 0 18px 48px rgba(3, 10, 22, 0.45);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 14px rgba(0, 0, 0, 0.35);
+  --c-text: #e8eef8;
+  --c-text-muted: #a5b4ca;
+  --c-bg: #060f1c;
+  --c-surface: #0b1728;
+  --c-surface-alt: #102036;
+  --c-line: #1b2d47;
+  --c-line-strong: #2b4468;
+  --c-chrome: #dce6f2;
+  --c-chrome-text: #0b1117;
+  --c-chrome-muted: #2f3d4c;
+  --c-chrome-chip: #b8c6d9;
+  --c-chrome-line: #9fb0c3;
+  --c-accent: #4d94ff;
+  --c-accent-text: #050d18;
+  --c-accent-soft: #12284a;
+  --c-focus: #3f6fb5;
+  --c-side-bg: #07142a;
+  --c-side-text: #dbe5f4;
+  --c-side-muted: #9aabc4;
+  --c-side-line: #172a48;
+  --c-side-active-bg: #15386e;
+  --c-side-active-text: #e3edff;
+  --c-hero-a: #0d2546;
+  --c-hero-b: #071326;
+  --c-glow: rgba(77, 148, 255, 0.35);
+  --c-wire: #7fb4ff;
+  --c-uc1a: #5b9bff;  --c-uc1a-soft: #16263d;
+  --c-uc1b: #4cc38a;  --c-uc1b-soft: #10301c;
+  --c-uc2: #a58bf0;   --c-uc2-soft: #231a3a;
+  --c-uc3: #f08a57;   --c-uc3-soft: #33200f;
+  --c-uc4: #3fc1cf;   --c-uc4-soft: #0d2b30;
+  --c-uc5: #e07ab8;   --c-uc5-soft: #33162a;
+  --c-series-1: #338ced;
+  --c-series-2: #e76624;
+  --c-series-1-wash: rgba(51, 140, 237, 0.16);
+  --c-danger-text: #ffb4a9;  --c-danger-bg: #3a1612;  --c-danger-line: #8a3a30;  --c-danger-strong: #f2555a;
+  --c-warn-text: #ffd970;    --c-warn-bg: #33290a;    --c-warn-line: #8a6d1a;
+  --c-ok-text: #9be2ad;      --c-ok-bg: #10301c;      --c-ok-line: #3f9a5a;
+  --c-info-text: #a9c8ff;    --c-info-bg: #132743;    --c-info-line: #3f6fb5;
+  --c-cls-certified-text: #9be2ad;   --c-cls-certified-bg: #10301c;   --c-cls-certified-line: #3f9a5a;
+  --c-cls-fromcert-text: #b5e3bf;    --c-cls-fromcert-bg: #132a19;    --c-cls-fromcert-line: #4c8a5a;
+  --c-cls-betadata-text: #a9c8ff;    --c-cls-betadata-bg: #132743;    --c-cls-betadata-line: #3f6fb5;
+  --c-cls-derived-text: #ffc98a;     --c-cls-derived-bg: #33220c;     --c-cls-derived-line: #8a5e1f;
+  --c-cls-standin-text: #cdbaf5;     --c-cls-standin-bg: #231a3a;     --c-cls-standin-line: #6a55a8;
+  --c-cls-synthetic-text: #d0d0d0;   --c-cls-synthetic-bg: #2a2a2a;   --c-cls-synthetic-line: #6a6a6a;
+  --c-cls-illustr-text: #ffb4a9;     --c-cls-illustr-bg: #3a1612;     --c-cls-illustr-line: #8a3a30;
+  --c-cls-default-text: #ffd970;     --c-cls-default-bg: #33290a;     --c-cls-default-line: #8a6d1a;
+  --c-illustr-row-bg: #2d1c16;
+  --c-illustr-row-text: #f3d3c6;
+}

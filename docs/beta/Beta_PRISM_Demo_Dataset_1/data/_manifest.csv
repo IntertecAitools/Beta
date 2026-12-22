@@ -1,0 +1,33 @@
+table,folder,rows,columns,real_data,source,grain,description
+ref_perf_ceiling_diffuser,reference_catalogue,252,15,True,Beta catalogue PDF (Performance Data - Ceiling Diffusers),model x size x neck velocity,"Tested supply performance of 4WSAD/4WRAD ceiling diffusers: airflow, total pressure, throw and NC at nine neck velocities per size."
+ref_perf_linear_grille,reference_catalogue,33,15,True,Beta catalogue PDF (Performance Data - Linear Grilles),width x airflow per foot,"Tested supply performance of SLR/SLG/RLR/RLG linear grilles, 12 mm spacing, 0 deg deflection, converted to SI."
+erp_item_master,adam_erp,130,19,False,ADaM ERP (simulated extract),one row per item,Item master for the three divisions. Lighting-control rates are Beta's own costing-sheet rates; all other prices are synthetic.
+erp_salesrep,adam_erp,8,4,False,ADaM ERP (simulated extract),one row per sales rep,Sales reps with team and region (placeholder names).
+erp_customer,adam_erp,60,11,False,ADaM ERP (simulated extract),one row per customer,"Customers: MEP, main and electrical contractors and resellers in the UAE, GCC, Jordan and East and West Africa. Names are fictional."
+erp_project,adam_erp,95,14,False,ADaM ERP (simulated extract),one row per project,Construction projects Beta quotes for. SP-01 to SP-07 are the projects in Beta's sample packs; PR* projects are fictional.
+erp_quotation_header,adam_erp,437,26,False,ADaM ERP (simulated extract),one row per quotation,"Quotation history Jan 2025 to Nov 2026, prepared manually (the baseline). Values, statuses and effort are synthetic but follow Beta's costing pattern."
+erp_quotation_line,adam_erp,4956,9,False,ADaM ERP (simulated extract),one row per quotation line,"Lines of each quotation with cost, price and discount."
+erp_sales_order,adam_erp,120,9,False,ADaM ERP (simulated extract),one row per sales order,Orders created from won quotations.
+erp_invoice,adam_erp,210,9,False,ADaM ERP (simulated extract),one row per invoice,"Invoices with due and paid dates, used for receivables ageing."
+erp_stock_on_hand,adam_erp,238,10,False,ADaM ERP (simulated extract),"item x warehouse, snapshot 30 Nov 2026","Stock on hand, reserved, reorder level and usage."
+erp_purchase_order,adam_erp,220,10,False,ADaM ERP (simulated extract),one row per purchase order line,Purchase orders for imported traded and supplied items.
+ptl_partner,partner_portal,24,6,False,Partner portal (simulated),one row per partner,Registered partners and contractors who send requests through the portal.
+ptl_request,partner_portal,330,15,False,Partner portal (simulated),one row per partner request,"Requests to quote received from partners, with completeness, response time and outcome (baseline, manual handling)."
+ptl_request_missing_field,partner_portal,201,2,False,Partner portal (simulated),request x missing field,Which required fields were missing on arrival.
+dsg_rule,design_1a,7,6,False,AI design service (rules catalogue),one row per rule,Placement rules used by use case 1A. Parameters are our draft until Beta confirms them.
+dsg_drawing,design_1a,114,12,False,AI design service,one row per drawing,Drawings received for sensor layout. DWG-0001 to DWG-0005 are Beta's real sample-pack files; the rest are fictional.
+dsg_space,design_1a,2072,7,False,AI design service (DWG parser),one row per space found on a drawing,"Corridors, lobbies, rooms, stairs and car park zones with their size."
+dsg_detected_device,design_1a,20510,9,False,AI design service (DWG parser),one row per device block found,Devices read from each drawing. For DWG-0001 the count (100) matches what we read from Beta's file; classes and positions are synthetic.
+dsg_layout_proposal,design_1a,109,18,False,AI design service,one row per proposed layout,Detector counts proposed by the rules and the engineer's final counts. LAY00001 is the real sample result (9 P + 2 C); others are simulated.
+dsg_sensor_placement,design_1a,4502,8,False,AI design service,one row per proposed detector,Each proposed detector with its space and rule.
+dsg_floor_schedule,design_1a,20,11,False,AI design service (SCH output),project x floor group,Floor schedule in Beta's SCH format. Rows marked real reproduce Beta's SCH tab (totals 312 / 84 / 40 / 2 / 1); podium and basement rows are illustrative.
+sel_selection_line,selection_1b,1974,25,True,Beta specimen 3 (real),one row per outlet selection line,"Beta's completed air outlet selections for B2 to roof: model, velocity, NC, pressure drop against the NR limit, and a proposed size where needed."
+sel_outlet_schedule,selection_1b,367,19,True,Beta specimen 1 (real),one row per outlet in the schedule,"Beta's outlet schedule for Tower B levels 09 to 14: apartment, area served, Beta model, duty, lengths and airflow."
+sel_request_line,selection_1b,128,10,True,Beta specimen 2 (real),one row per outlet requested,A consultant's outlet schedule for level 1 before selection: the input use case 1B starts from.
+sel_model_map,selection_1b,14,4,True,Derived from Beta specimen 3,consultant type x Beta model,"How Beta maps the consultant's outlet type to a Beta model, learned from its own selections."
+ast_user,erp_assistant,30,6,False,ERP assistant (simulated),one row per user,Assistant users with the access rules applied to every answer.
+ast_question_bank,erp_assistant,20,5,False,ERP assistant (test set),one row per benchmark question,Twenty benchmark questions in Beta's words (to be replaced by Beta's own list) with the table and logic that answer them.
+ast_query_log,erp_assistant,1150,13,False,ERP assistant (simulated),one row per question asked,"Simulated four-week proof-of-value usage (9 Nov to 4 Dec 2026): who asked what, whether it was answered or blocked by an access rule, speed and feedback."
+ops_ai_run,platform_ops,329,12,False,PRISM AI services (simulated),one row per AI run,"Simulated runs during the proof of value, with duration against the manual baseline. Used for the impact dashboard; replace with real runs in the PoV."
+ops_pipeline_run,platform_ops,208,7,False,PRISM orchestration (simulated),one row per job run,Nightly NiFi and Spark job runs by medallion layer.
+ops_dq_result,platform_ops,12,5,False,PRISM data quality (simulated),one row per rule check,Data quality rule results on the silver layer.

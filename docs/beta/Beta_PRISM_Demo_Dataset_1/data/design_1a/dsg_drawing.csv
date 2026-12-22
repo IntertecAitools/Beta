@@ -1,0 +1,115 @@
+drawing_id,project_id,file_name,discipline,level_type,level_name,author,file_format,received_date,status,devices_detected,is_sample_pack
+DWG-0001,SP-01,Sensor layout original qty.dwg,Electrical - lighting,Typical,Typical floor 7th (consultant original),Consultant,DWG (AutoCAD 2018) + PDF,2026-10-28,Approved,100,True
+DWG-0002,SP-01,Sensor layout revised qty as per our design.dwg,Electrical - lighting,Typical,Typical floor 7th (Beta revised design),Beta,DWG (AutoCAD 2018) + PDF,2026-10-28,Approved,,True
+DWG-0003,SP-04,2023006-SEC-DWG-POD-EL-1003.dwg,Electrical - lighting,Podium,Podium parking lighting layout,Consultant,DWG (AutoCAD 2018) + PDF,2026-12-01,Received,284,True
+DWG-0004,SP-02,E30-B1-00.dwg,Electrical - lighting,Basement,Basement 1 overall lighting layout,Consultant,DWG (AutoCAD 2018) + PDF,2026-12-01,Received,223,True
+DWG-0005,SP-03,F109-ARG-DWG-EL-11000.dwg,Electrical - lighting,Basement,Basement B2 overall lighting layout,Consultant,DWG (AutoCAD 2018) + PDF,2026-12-01,Received,446,True
+DWG-0006,PR0071,PR0071-EL-TYP-0006.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-03-31,Approved,53,False
+DWG-0007,PR0071,PR0071-EL-AME-0007.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-04-08,Approved,93,False
+DWG-0008,PR0071,PR0071-EL-POD-0008.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-05-30,Approved,253,False
+DWG-0009,PR0071,PR0071-EL-POD-0009.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-02-25,Approved,244,False
+DWG-0010,PR0071,PR0071-EL-ROO-0010.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-06-18,Approved,59,False
+DWG-0011,PR0081,PR0081-EL-TYP-0011.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-05-12,Approved,107,False
+DWG-0012,PR0081,PR0081-EL-BAS-0012.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-02-11,Approved,216,False
+DWG-0013,PR0081,PR0081-EL-POD-0013.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-05-05,Approved,204,False
+DWG-0014,PR0081,PR0081-EL-POD-0014.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-02-19,Approved,302,False
+DWG-0015,PR0081,PR0081-EL-ROO-0015.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-05-17,Approved,92,False
+DWG-0016,PR0037,PR0037-EL-TYP-0016.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-07-13,Approved,97,False
+DWG-0017,PR0037,PR0037-EL-AME-0017.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2026-04-30,Approved,105,False
+DWG-0018,PR0037,PR0037-EL-BAS-0018.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-04-25,Approved,250,False
+DWG-0019,PR0037,PR0037-EL-BAS-0019.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2026-05-12,Approved,258,False
+DWG-0020,PR0037,PR0037-EL-POD-0020.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-10-14,Approved,359,False
+DWG-0021,PR0037,PR0037-EL-POD-0021.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-09-20,Approved,213,False
+DWG-0022,PR0037,PR0037-EL-ROO-0022.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-11-10,Approved,94,False
+DWG-0023,PR0017,PR0017-EL-TYP-0023.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-02-19,Approved,67,False
+DWG-0024,PR0017,PR0017-EL-BAS-0024.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-10-30,Approved,336,False
+DWG-0025,PR0017,PR0017-EL-POD-0025.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-04-22,Approved,197,False
+DWG-0026,PR0017,PR0017-EL-POD-0026.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-03-18,Approved,276,False
+DWG-0027,PR0017,PR0017-EL-ROO-0027.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-11-24,Approved,98,False
+DWG-0028,PR0016,PR0016-EL-TYP-0028.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-03-05,Approved,87,False
+DWG-0029,PR0016,PR0016-EL-POD-0029.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-08-07,Approved,333,False
+DWG-0030,PR0016,PR0016-EL-ROO-0030.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-11-12,Approved,81,False
+DWG-0031,PR0063,PR0063-EL-TYP-0031.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-02-23,Approved,116,False
+DWG-0032,PR0063,PR0063-EL-AME-0032.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-12-06,Approved,85,False
+DWG-0033,PR0063,PR0063-EL-BAS-0033.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-10-28,Approved,217,False
+DWG-0034,PR0063,PR0063-EL-BAS-0034.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2025-04-08,Approved,304,False
+DWG-0035,PR0063,PR0063-EL-POD-0035.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-07-12,Approved,277,False
+DWG-0036,PR0063,PR0063-EL-ROO-0036.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-11-02,Approved,96,False
+DWG-0037,PR0028,PR0028-EL-TYP-0037.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-08-02,Approved,85,False
+DWG-0038,PR0028,PR0028-EL-POD-0038.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-12-12,Approved,389,False
+DWG-0039,PR0028,PR0028-EL-POD-0039.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-02-08,Approved,195,False
+DWG-0040,PR0028,PR0028-EL-ROO-0040.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-04-17,Approved,88,False
+DWG-0041,PR0077,PR0077-EL-TYP-0041.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-11-30,Approved,74,False
+DWG-0042,PR0077,PR0077-EL-AME-0042.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-06-04,Approved,94,False
+DWG-0043,PR0077,PR0077-EL-POD-0043.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-09-17,Approved,245,False
+DWG-0044,PR0077,PR0077-EL-ROO-0044.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-12-11,Approved,84,False
+DWG-0045,PR0073,PR0073-EL-TYP-0045.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-05-28,Approved,68,False
+DWG-0046,PR0073,PR0073-EL-BAS-0046.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2026-06-20,Approved,221,False
+DWG-0047,PR0073,PR0073-EL-POD-0047.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-04-09,Approved,260,False
+DWG-0048,PR0073,PR0073-EL-ROO-0048.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-01-28,Approved,68,False
+DWG-0049,PR0055,PR0055-EL-TYP-0049.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-06-23,Approved,100,False
+DWG-0050,PR0055,PR0055-EL-BAS-0050.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2026-06-13,Approved,333,False
+DWG-0051,PR0055,PR0055-EL-POD-0051.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-07-27,Approved,350,False
+DWG-0052,PR0055,PR0055-EL-POD-0052.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2026-10-21,Parsed,301,False
+DWG-0053,PR0055,PR0055-EL-ROO-0053.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-06-09,Approved,93,False
+DWG-0054,PR0021,PR0021-EL-TYP-0054.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-03-21,Approved,75,False
+DWG-0055,PR0021,PR0021-EL-AME-0055.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2026-09-07,Approved,71,False
+DWG-0056,PR0021,PR0021-EL-BAS-0056.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-10-19,Approved,298,False
+DWG-0057,PR0021,PR0021-EL-BAS-0057.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2026-09-16,Approved,325,False
+DWG-0058,PR0021,PR0021-EL-POD-0058.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-06-26,Approved,342,False
+DWG-0059,PR0021,PR0021-EL-ROO-0059.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-02-19,Approved,84,False
+DWG-0060,PR0056,PR0056-EL-TYP-0060.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-06-04,Approved,59,False
+DWG-0061,PR0056,PR0056-EL-AME-0061.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-07-04,Approved,113,False
+DWG-0062,PR0056,PR0056-EL-BAS-0062.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-10-23,Approved,344,False
+DWG-0063,PR0056,PR0056-EL-BAS-0063.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2026-01-27,Approved,295,False
+DWG-0064,PR0056,PR0056-EL-ROO-0064.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-07-26,Approved,56,False
+DWG-0065,PR0036,PR0036-EL-TYP-0065.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-04-28,Approved,61,False
+DWG-0066,PR0036,PR0036-EL-AME-0066.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-05-08,Approved,107,False
+DWG-0067,PR0036,PR0036-EL-POD-0067.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-02-14,Approved,201,False
+DWG-0068,PR0036,PR0036-EL-ROO-0068.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-07-21,Approved,99,False
+DWG-0069,PR0079,PR0079-EL-TYP-0069.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-03-17,Approved,65,False
+DWG-0070,PR0079,PR0079-EL-POD-0070.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-01-02,Approved,289,False
+DWG-0071,PR0079,PR0079-EL-ROO-0071.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-06-05,Approved,94,False
+DWG-0072,PR0088,PR0088-EL-TYP-0072.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-07-10,Approved,79,False
+DWG-0073,PR0088,PR0088-EL-AME-0073.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2026-05-10,Approved,103,False
+DWG-0074,PR0088,PR0088-EL-POD-0074.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-08-26,Approved,231,False
+DWG-0075,PR0088,PR0088-EL-POD-0075.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-10-22,Approved,317,False
+DWG-0076,PR0088,PR0088-EL-ROO-0076.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-11-05,Approved,70,False
+DWG-0077,PR0064,PR0064-EL-TYP-0077.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-12-30,Approved,102,False
+DWG-0078,PR0064,PR0064-EL-AME-0078.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2026-03-11,Approved,75,False
+DWG-0079,PR0064,PR0064-EL-BAS-0079.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2026-07-16,Approved,311,False
+DWG-0080,PR0064,PR0064-EL-BAS-0080.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2025-07-25,Approved,330,False
+DWG-0081,PR0064,PR0064-EL-BAS-0081.dwg,Electrical - lighting,Basement,Basement 3,Consultant,DWG (AutoCAD 2018),2025-05-04,Approved,356,False
+DWG-0082,PR0064,PR0064-EL-POD-0082.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-09-24,Approved,306,False
+DWG-0083,PR0064,PR0064-EL-POD-0083.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-02-06,Approved,352,False
+DWG-0084,PR0064,PR0064-EL-ROO-0084.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-09-19,Approved,97,False
+DWG-0085,PR0006,PR0006-EL-TYP-0085.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2026-08-26,Approved,108,False
+DWG-0086,PR0006,PR0006-EL-BAS-0086.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-06-05,Approved,286,False
+DWG-0087,PR0006,PR0006-EL-BAS-0087.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2025-12-25,Approved,325,False
+DWG-0088,PR0006,PR0006-EL-BAS-0088.dwg,Electrical - lighting,Basement,Basement 3,Consultant,DWG (AutoCAD 2018),2025-11-22,Approved,262,False
+DWG-0089,PR0006,PR0006-EL-POD-0089.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2026-01-20,Approved,278,False
+DWG-0090,PR0006,PR0006-EL-POD-0090.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-07-06,Approved,186,False
+DWG-0091,PR0006,PR0006-EL-ROO-0091.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-09-02,Approved,87,False
+DWG-0092,PR0039,PR0039-EL-TYP-0092.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-03-24,Approved,70,False
+DWG-0093,PR0039,PR0039-EL-BAS-0093.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2026-09-22,Approved,182,False
+DWG-0094,PR0039,PR0039-EL-ROO-0094.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-08-05,Approved,91,False
+DWG-0095,PR0001,PR0001-EL-TYP-0095.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-04-07,Approved,87,False
+DWG-0096,PR0001,PR0001-EL-AME-0096.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2026-09-26,Approved,74,False
+DWG-0097,PR0001,PR0001-EL-BAS-0097.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-07-09,Approved,264,False
+DWG-0098,PR0001,PR0001-EL-POD-0098.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-03-03,Approved,274,False
+DWG-0099,PR0001,PR0001-EL-POD-0099.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2025-12-19,Approved,267,False
+DWG-0100,PR0001,PR0001-EL-ROO-0100.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2026-08-02,Approved,81,False
+DWG-0101,PR0014,PR0014-EL-TYP-0101.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-03-31,Approved,105,False
+DWG-0102,PR0014,PR0014-EL-AME-0102.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-09-22,Approved,68,False
+DWG-0103,PR0014,PR0014-EL-BAS-0103.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-07-05,Approved,280,False
+DWG-0104,PR0014,PR0014-EL-BAS-0104.dwg,Electrical - lighting,Basement,Basement 2,Consultant,DWG (AutoCAD 2018),2025-12-18,Approved,250,False
+DWG-0105,PR0014,PR0014-EL-ROO-0105.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-09-10,Approved,60,False
+DWG-0106,PR0085,PR0085-EL-TYP-0106.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-11-04,Approved,96,False
+DWG-0107,PR0085,PR0085-EL-AME-0107.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2026-07-17,Approved,91,False
+DWG-0108,PR0085,PR0085-EL-ROO-0108.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-07-26,Approved,81,False
+DWG-0109,PR0070,PR0070-EL-TYP-0109.dwg,Electrical - lighting,Typical,Typical floor,Consultant,DWG (AutoCAD 2018),2025-06-18,Approved,89,False
+DWG-0110,PR0070,PR0070-EL-AME-0110.dwg,Electrical - lighting,Amenity,Amenity floor,Consultant,DWG (AutoCAD 2018),2025-05-17,Approved,78,False
+DWG-0111,PR0070,PR0070-EL-BAS-0111.dwg,Electrical - lighting,Basement,Basement 1,Consultant,DWG (AutoCAD 2018),2025-07-09,Approved,311,False
+DWG-0112,PR0070,PR0070-EL-POD-0112.dwg,Electrical - lighting,Podium,Podium 1,Consultant,DWG (AutoCAD 2018),2025-10-13,Approved,351,False
+DWG-0113,PR0070,PR0070-EL-POD-0113.dwg,Electrical - lighting,Podium,Podium 2,Consultant,DWG (AutoCAD 2018),2026-08-08,Approved,299,False
+DWG-0114,PR0070,PR0070-EL-ROO-0114.dwg,Electrical - lighting,Roof,Roof,Consultant,DWG (AutoCAD 2018),2025-12-11,Approved,52,False
